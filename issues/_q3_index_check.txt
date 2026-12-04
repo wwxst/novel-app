@@ -1,0 +1,62 @@
+index.md 采集总表行数: 25 (期望 25 = 010-034)
+磁盘截图目录数: 36
+
+[逐条核对 index 行] idx | dir | sha_ok | size | file
+  010 010-home-recommend             OK    (1080, 2400) 1750141
+  011 011-home-recommend-scrolled    OK    (1080, 2400) 2200888
+  012 012-channel-novel              OK    (1080, 2400) 2538033
+  013 013-tab-series                 OK    (1080, 2400) 1372083
+  014 014-tab-bookshelf              OK    (1080, 2400) 1579255
+  015 015-tab-mine                   OK    (1080, 2400) 1696160
+  016 016-mine-scrolled              OK    (1080, 2400) 2765425
+  017 017-search-entry               OK    (1080, 2400) 1049453
+  018 018-search-suggest             OK    (1080, 2400) 243693
+  019 019-search-results             OK    (1080, 2400) 2707909
+  020 020-search-empty               OK    (1080, 2400) 669954
+  021 021-reader-coverpage           OK    (1080, 2400) 732338
+  022 022-reader-page                OK    (1080, 2400) 232596
+  023 023-reader-menu                OK    (1080, 2400) 243223
+  024 024-reader-catalog             OK    (1080, 2400) 265068
+  025 025-reader-settings            OK    (1080, 2400) 268017
+  026 026-reader-spacing             OK    (1080, 2400) 231069
+  027 027-series-player              OK    (1080, 2400) 1734201
+  028 028-detail-top                 OK    (1080, 2400) 753631
+  029 029-home-before-nav            OK    (1080, 2400) 2465821
+  030 030-home-after-return          OK    (1080, 2400) 1814854
+  031 031-rank-full                  OK    (1080, 2400) 938743
+  032 032-home-after-rank-return     OK    (1080, 2400) 1814854
+  033 033-search-history             OK    (1080, 2400) 1227438
+  034 034-mine-scrolled2             OK    (1080, 2400) 2752551
+
+[索引未登记的截图目录 010-036 范围]
+  001-cold-start                 sha=9e533ddac3643b12… size=(720, 1280) bytes=851348
+  002-first-run-permission       sha=2b70ddf8b77c2cd5… size=(720, 1280) bytes=124534
+  003-after-permission           sha=75f14a5888aecc51… size=(720, 1280) bytes=185539
+  004-after-agegate              sha=f82dd7e9fd9ff6ea… size=(720, 1280) bytes=170518
+  005-home                       sha=7a01a50ba0d475be… size=(720, 1280) bytes=138529
+  006-interest-dialog            sha=5d0ff0cf5eb42ea9… size=(720, 1280) bytes=164702
+  007-home-clean                 sha=f1e0005e26c7e950… size=(720, 1280) bytes=574372
+  008-home-411dp                 sha=76c8af8999583d7c… size=(1080, 2400) bytes=1832559
+  009-rank-swiped                sha=e5fe1b2f919bb0ec… size=(1080, 2400) bytes=1837857
+  035-reader-baseline            sha=b1fe1b81ffd1a440… size=(1080, 2400) bytes=241076
+  036-reader-settings-fresh      sha=ff55a21a57deb5c5… size=(1080, 2400) bytes=244696
+
+captures.jsonl 条数: 25
+  jsonl 有但 index 无: []
+  index 有但 jsonl 无: []
+  jsonl vs index 字段不一致: 无
+  evidence_id 不一致: 无
+  bytes 不一致: 无
+  captures.jsonl 缺 captured_at 的条目: ['010']
+  采集时间记录范围: ('011', '2026-11-23T15:22:34.2607455+08:00') .. ('034', '2026-11-23T15:37:29.6586239+08:00')（24 条）
+  时间戳单调递增: True
+
+[SHA 重复组（index 声称同帧）]
+  ['030', '032'] → 894d32c4c5b5dc9c92ca… 自洽=True
+
+[摘要]
+  索引行缺文件: []
+  SHA 不符: 0 []
+  尺寸不符: []
+  目录名与序号不符: []
+  索引未登记目录: ['001-cold-start', '002-first-run-permission', '003-after-permission', '004-after-agegate', '005-home', '006-interest-dialog', '007-home-clean', '008-home-411dp', '009-rank-swiped', '035-reader-baseline', '036-reader-settings-fresh']

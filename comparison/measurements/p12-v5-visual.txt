@@ -1,0 +1,92 @@
+# P12 / task-31 v5 视觉指标原文（impl-final2，2026-11-23 19:36–19:40 +08:00）
+# APK: implementation/android/app/build/outputs/apk/debug/app-debug.apk
+#      8,259,817 B  SHA-256 F221CD6120694A5C73B511A6D6DACDD25A49ADE62A60FBE5417FEE69EACEAE84
+# 设备: MuMu Android 15 / 1080x2400 @420dpi / font_scale 1.0 / 通道 MuMuManager sh -v 0 (root)
+# 安装: host http.server 8000 -> guest busybox wget -> pm install -r -t -> pm clear -> COLD 439ms
+# 设备内 sha256sum /data/local/tmp/p12.apk = f221cd6120694a5c73b511a6d6dacdd25a49ade62a60fbe5417fee69eaceae84
+
+=== A. imgdiff（python tools/imgdiff.py diff <orig> <replica> <out>）===
+
+[A1] 023-reader-menu vs 901-p12-reader-tts-ball（after）
+size_match=True a=(1080, 2400) b=(1080, 2400) compared=1080x2400
+changed_px=271400 (10.47%) changed_gt8=260281 (10.04%)
+mean_abs_diff=15.332 max_diff=255
+diff_bbox=(0, 13, 1080, 2340)
+hottest_32px_rows(y, changed_px): [(1152, 15013), (1472, 14015), (1600, 13325), (992, 13247), (1024, 12848)]
+
+[A1-before] 023-reader-menu vs 815-final-reader-menu（P11 before）
+changed_px=332272 (12.82%) changed_gt8=320197 (12.35%)
+
+[A2] 015-tab-mine vs 903-p12-mine（after）
+changed_px=2070807 (79.89%) changed_gt8=1635260 (63.09%)
+mean_abs_diff=57.356 max_diff=255
+
+[A2-before] 015-tab-mine vs 820-final-mine（P11 before）
+changed_px=2095409 (80.84%) changed_gt8=1664126 (64.20%)
+
+[A3] 025-reader-settings vs 904-p12-reader-settings（after）
+changed_px=1723497 (66.49%) changed_gt8=1690611 (65.22%)
+mean_abs_diff=53.219 max_diff=240
+
+[A3-before-v2] 025-reader-settings vs 538-final-reader-settings（v2 baseline）
+changed_gt8=64.78%   # v2 报告 §1 第 11 行同值
+[A3-before-P11] 025-reader-settings vs 891-p12-before-reader-settings
+changed_gt8=99.61%   # 注：P11 帧含既有护眼遮罩色偏（整页 +8~10/channel），仅用于控件色对照
+
+[A4] 028-detail-top vs 905-p12-detail（after）
+changed_px=1105219 (42.64%) changed_gt8=677972 (26.16%)
+mean_abs_diff=19.613 max_diff=255
+
+[A4-before] 028-detail-top vs 606-v3-detail（v3 before）
+changed_px=1561853 (60.26%) changed_gt8=1137470 (43.88%)
+
+=== B. 子区域 changed_gt8%（max-channel > 8）===
+
+菜单球体区域（x860-1060, y1850-2040）：before 48.06% -> after 7.66%
+我的功能宫格区（y380-820）：before 34.82% -> after 29.19%
+详情热门书评区（y1180-2100）：before 68.12% -> after 21.72%
+
+=== C. 色值/几何（PIL 采样）===
+
+[C1] 听书球（原版 023 vs P12 901）
+orig  bbox=(891,1874)-(1037,2020)  球心(965,1948)=#FFF1E0(字形)  (910,1900)=#715E40(球底)
+P12   设备 dumpsys: ReaderTtsBallView{a28923c VFE...C.. ........ 891,1875-1038,2022}
+P12   (910,1900)=#715E40  (965,1948)=#FFF1E0
+P11   dumpsys（before）: ReaderTtsBallView{... G.E...... 0,0-0,0}  （GONE -> 画面无球）
+原版 022/024 同区域无 #FFF1E0 球 -> 本控件仅在菜单展开态显示
+
+[C2] 听书球点击（902）
+idle=「听」#FFF1E0 -> playing=暂停双竖条（#FFF1E0 像素 248 -> 776），球底保持 #715E40
+
+[C3] 阅读设置（原版 025 vs P12 904）
+亮度行面板色：#E8E3CE（纸）
+轨道 #DAD6C1（原版 52px≈20dp；P12 LayerDrawable inset 12dp）
+滑块 #EEE7D5：P12 bbox (723,1216)-(785,1278) = 63×63px ≈ 24dp
+选中胶囊 #FAF2DE：P12 bbox (190,1577)-(490,1776)
+品牌橙像素（r>200, 50<g<170, b<100，面板区 y1150-2400）：
+  original 025 = 0；v2 538 = 6700；P11 891 = 8869；P12 904 = 0
+
+[C4] 我的宫格（原版 015）
+原版图标 ink ≈55px（24dp 槽），描边纯黑 #000000，无底板；标签 ink 高 30px（12sp）
+P12：MineIconSpec.SIZE_DP=24 / STROKE_DP=1.6 / COLOR=#000000 / LABEL_SP=12；无灰底板；登录副标题已删
+
+[C5] 详情评论（原版 028）
+星标色 #544E3E（原版实测，非金色）；时长 #938E7C；header 胶囊 #FAF2DE/#FA6725；蓝链 #1367C8
+P12：DetailReviewLayout 同值；评论行无卡片（usesCardBackground=false）
+
+=== D. 构建与测试 ===
+
+gradle -p implementation\android assembleDebug test --offline -> BUILD SUCCESSFUL
+debug 单测：416 用例 / 73 suites(testDebugUnitTest) + 8 suites(variant "test") / failures=0 / errors=0
+test 全变体执行：768 次（P11 口径 714 + 新增 27 用例 × debug/release = +54）
+新增测试类 6 个 / 27 用例：
+  ReaderTtsBallSpecTest(5) ReaderTtsBallViewTest(5, Robolectric) ReaderMenuOpenStateTest(3)
+  ReaderSettingsControlSpecTest(6) MineIconSpecTest(4) DetailReviewLayoutTest(4)
+
+=== E. 设备稳定性/收尾 ===
+
+logcat -b crash | grep -c novelreplica = 0
+logcat -d | grep -c 'FATAL EXCEPTION' = 0
+logcat -d | grep -c 'ANR in' = 0
+冷启动：LaunchState: COLD / TotalTime 439ms / WaitTime 440ms
+收尾：App 回首页 shell.MainActivity；设备锁 node tools/device-lock.mjs release --owner final2 -> {"released":true}

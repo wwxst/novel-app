@@ -1,0 +1,155 @@
+# P20 / task-39 独立复测原始数据（fv4）
+# 设备: MuMu Android 15 1080x2400 @420dpi (Override size 1080x2400 / Override density 420), font_scale 1.0
+# 通道: adb 转发不可用 → MuMuManager sh -v 0 (root) + node tools/capture.mjs / guest screencap+base64
+# 时间: 2026-11-23 21:13–21:45 (Asia/Shanghai); 设备锁 owner fv4 (ttl 1500, 续期一次)
+# 被测包: implementation/android/app/build/outputs/apk/debug/app-debug.apk
+#   host  bytes=8260129  sha256=026785270DC4C4B4BD46856396760B278D80C477EFF5C1104127AF6B90806D90
+#   设备  /data/local/tmp/novel-fv4.apk sha256=026785270dc4c4b4bd46856396760b278d80c477eff5c1104127af6b90806d90 (同值)
+# 安装: http://10.0.2.2:8011 (host python -m http.server 8011) → busybox wget → pm install -r -t → pm clear → am start -W
+#   Success: streamed 8260129 bytes / COLD TotalTime 319ms
+# 门: 年龄确认 (900,1357) → 个人信息保护指引 (895,1425) → 首页
+
+## A. P15 视觉 imgdiff（tools/imgdiff.py diff，changed_gt8 为主判据）
+A1 010-home-recommend vs 9002-fv4-home
+   size_match=True compared=1080x2400
+   changed_gt8=1084424 (41.84%)   v6=41.83%   Δ=+0.01pp  ✅
+   changed_px=1306929 (50.42%) mean_abs_diff=39.715
+   与 P15 开发帧 978 对照: changed_gt8=1008 (0.04%), diff_bbox=(44,17,1002,45) = 仅状态栏时钟
+A2 031-rank-full vs 9003-fv4-rank-full
+   changed_gt8=637292 (24.59%)   v6=24.58%   Δ=+0.01pp  ✅
+   与 P15 开发帧 979 对照: changed_gt8=1051 (0.04%), diff_bbox=(44,17,1002,45) = 仅状态栏时钟
+A3 053-bookshelf-feed vs 9029-fv4-shelf-with-book
+   changed_gt8=1341369 (51.75%)   v6=48.85%   Δ=+2.90pp  ⚠ 超 ±2pp
+   原因（已核对，非回退）: P19 在 P15 之后新增「登录条 + 今日已读」区（y296–427），把网格下移；v6 的 48.85% 是 P15 包（无登录条）口径。
+   分区域（原版 053 为基准）: header y0–283: 34.50% (P15 帧 33.74%, +0.76pp)
+                              P19 新增带 y283–505: 85.36% (P15 帧 78.77%)
+                              grid/content y505–2400: 50.39% (P15 帧 47.60%)
+   与 P19 开发帧 9914 对照: changed_gt8=1131 (0.04%) → 同一实现
+   P15 几何独立量取（9029）: 网格封面 286×400px（x53–338, y527–926，行内满宽像素行 400）；登录条 #F3F4EC y296–426=131px
+A4 053 vs P15 开发帧 981（文档值复现对照，非独立）: changed_gt8=1266189 (48.85%) → 与 v6 文档完全一致
+
+## B. P14 状态提示层（独立实测）
+B1 首/末页提示
+   9017-fv4-reader-page1   sha256:760dde32dd863cd1efa9d761465bb7cc4a0beedb41ac9060a3987f84595636fd  ("1/8", 无提示)
+   9018-fv4-reader-firstpage-tip sha256:58026b9f6bc564a0a0e3beab98467451929ad5a10c4850c0077a62b3b1ac365c
+       触发: input tap 100 1200 @ 第1页 → 居中 pill「已到第一页」可见（diff bbox 408,1153–672,1247）
+       dumpsys（提示持续期，见同目录 dumpsys-tip-visible.txt）:
+         ReaderStatusOverlay{4f87e95 V.E...... ........ 0,0-1080,2400}
+           android.widget.TextView{7e5d602 V.ED..... ........ 408,1153-672,1247}
+   9019-fv4-reader-tip-expired   sha256:3a024ca99556f078caf4037175340604c2c21da379e0e5c68492ada97231d5d0
+       tap 后 2.6s 再抓帧 = 无 pill（自动消失）；与 9018 diff_gt8 仅 pill 区 + 状态栏时钟
+   9024-fv4-reader-lastpage-tip sha256:1e7a40c64b07f6d2cbe55bc44d5b63479fc49817ecf520e47fef8082749109b2
+       目录跳第30章 → 右缘连点至 6/6 后再点 → 居中 pill「已到最后一页」可见；重复连点仍弹（同 sha）
+B2 加书架提示（P14 + P17/P19 DB 链路）
+   9025-fv4-reader-menu-ball  sha256:a13910316d13b92287d1ec975669d5a955e6898dbd3fb372d1da1f5698f56dfb
+   9026-fv4-reader-addshelf-tip sha256:7ad6ec827f695565f49cce69a7ad106a2427bfa33c70bbf4d7e95c71b5aff8f9
+       菜单「加入书架」→ pill「已加入书架」可见 + 顶栏变「已在书架」
+   9027-fv4-reader-addshelf-expired sha256:43fe85c69ac5df2eeb3c87594c74121bbfc520e6a78d0afd0c3221ecc79c1a66（2.5s 后提示消失）
+   DB: sqlite3 .../replica.db 'select count(*) from bookshelf' = 1; book_id=9000000000000000001
+B3 TTS 无引擎降级提示（P12 声明 / D-01 复核）
+   环境: pm disable-user --user 0 com.google.android.tts → 冷启动 → 进阅读器 → 菜单 → 点听书球(964,1936)
+   9030-fv4-reader-tts-noengine-tip sha256:d50e90bbf8afed345c9b58b7b4ee417577cf44fb526e9317573cb832b633e967
+       完整两行文案「本机未安装可用的系统语音引擎，听书暂不可用（可安装系统 TTS 后再试）」；球保持 idle「听」
+   9031-fv4-reader-tts-tip-expired sha256:fdef268a131592f82ceeebd86cf2263d35c1d2589f7fbb0ae5b23e84859ffde3（2.6s 后消失，= 菜单帧同 sha）
+   测后: pm enable --user 0 com.google.android.tts（不在 disabled 列表）
+B4 提示层在面板之上（D-01 次因）
+   9028-fv4-reader-settings-panel sha256:32a362a2e8ee5a553146120c233a766d3e8a8c601b3ce5b897fb06ced1159004
+   9048-fv4-reader-panel-tip sha256:eb07de98b66032c0919b653acf5d668594dd8663818505e7bc862d3944a184e1
+       设置面板打开 → 点「格纹」→ pill「背景图：格纹」y≈905–950 绘制在设置面板（面板顶边 y≈907）之上、
+       面板内可见；正文区（面板外）同时可见 → D-01 次因（层级置顶）成立
+       （该帧由 guest screencap 抓取后经 attachments 归一化副本恢复；随后模拟器显示层冻结，未再补抓自动消失帧）
+   自动消失证据见 9019 / 9027 / 9031（提示均在 2.5–3.5s 后从同区域消失）
+
+## C. P17 独立实测
+C1 首页错误态 + 重试 loading（ACC-010）
+   9032-fv4-home-error-banner sha256:2b5c0a542af250ce3d5a0cbce30437c0a40bf3295b8bdc1fc7a6a2818af98f7d
+       文案完整「网络出错，请点击重试」(整宽居中) + 品牌橙底白字「重试」
+   重试连拍（同一 guest shell）:
+     9037-fv4-home-retry-loading sha256:8e6e2187db9b16d9a780bde92e5d532c7e6c2909a280ec062e027bb3a21bf167
+       r1 66,011B / r2 532a70d3 / r3 9d1ded68 → loading 四点动画 ≥3 帧可见（每帧 sha 不同）
+       r4 1.2s 后回落错误态（= 9032 sha 2b5c0a54）
+C2 关注持久化
+   9013-fv4-detail-top sha256:78f0dfecaef2259b3712b4133933b710735f812f19a86fc3e692087f591e1814
+       （与 P19 开发帧 9909 逐字节相同 78F0DFEC…E1814 → 同实现、同状态）
+   9014-fv4-detail-followed sha256:72aa95fee437bfd8d9da8e39f10d3deb02f5b3e5b20bb0fc304988874f014401
+       点「+ 关注」→ 文案变「已关注」；prefs book_follow.xml key_followed_book_ids=9000000000000000001
+   9016-fv4-detail-follow-persist sha256:13a990a8573c90415b9ba222dc75c33e8f5ac354cfa057add741bddab924d71c
+       返回首页→重进同一本书 → 仍「已关注」；与 9013 diff_gt8=3550 (0.14%)，bbox=(222,812,857,…) = 仅关注胶囊/提示区
+C3 简介「更多」弹层
+   9015-fv4-detail-more-sheet sha256:de96a6dd995f91a5dfcb645adeb12a2e922401eaad45b20c581640b2b8d67afa
+       底部弹层：标题「简介」+ 完整简介 + 「分类：悬疑 · 寻宝」+ 范围差异说明 + 橙底「收起」（无假按钮）
+C4 P1-07 章标题像素复核（measure_chapter_title.py，原版 022 ↔ 9017）
+   量            原版 022   复刻 9017   差
+   title ink top    147        146      -1
+   title ink bottom 212        211      -1
+   title ink 高      66         66       0
+   first body ink top 340      340       0
+   title→body gap   128        129      +1
+   与 P17 开发帧 994 的测量逐值相同 → ±40px 风险不成立，P1-07 维持 fixed
+   附: 阅读器第 2 页占位文字 = 「雨夜山道示意图」（无内部工程说明文字）→ ACC-012 ② 独立复核通过
+   附: 页脚为 1/8、2/8、6/6（章内页）→ ACC-012 ① 既定差异仍在（B-13 维持）
+
+## D. P19 独立实测（像素/链路）
+D1 书架登录条 + 今日已读（B-06）
+   9004-fv4-shelf-unlogged sha256:36a8ce648bf2dadf532e27ed1969e8852f3dde94fa80fea84c291361ed5b4e78
+       未登录空态：登录条 #F3F4EC（y296–426=131px，x42–1037=996px 圆角条）+ 「今日已读0分钟」+ 4 子 Tab（书架选中 bold）
+   9008-fv4-shelf-login-placeholder sha256:9dc1e1bf164586855a12564dbd778b91ff4d1fc336888566108b365284ff6e18
+       点登录条 → 登录占位弹窗（明示 D-05 范围外 + 本机数据说明），非假按钮
+   9029-fv4-shelf-with-book sha256:8ab6c231ba02ca1ce463562777c25b483b0298cfdffa07433d42193a7de61dd4
+       「今日已读7分钟」；reading_time.xml key_reading_time_seconds=455 / day=2026-11-23（455s→7 分钟）
+D2 子 Tab 真实切换（B-08 子项）
+   9005-fv4-shelf-history-tab sha256:11e436ba1b57bbecc28b80ef4f20009b113c1d0279bfb70a26e7381676057dff
+       历史选中 bold + chips 保留 + 空态「暂无浏览记录」+「去书城找书」
+   9006-fv4-shelf-favorite-empty sha256:ba1e632ded3e6ca2b681b0b1aca24a80a556b52fae03a5ada43b3dc00ed6fe81
+   9007-fv4-shelf-circle-tab sha256:6449c27b353e1060042e23149aff0d45cde920e2ce2fba17a943573842f8ed45
+       圈子 = 范围说明（D-03），不渲染假列表
+D3 我的搜索条（B-10）
+   9009-fv4-mine-searchbar sha256:f9f2efabd981feac1bce3d620cee5a5b9dccd914f1a9ffc48d673ddf173ec520
+       白胶囊 bbox (53,72)-(807,170)=755×99；自绘放大镜；文案「请输入书名或作者名」
+       原版 015 同口径 bbox (52,72)-(806,170)=755×99 → 尺寸一致，x 差 1px（取整）
+   9010-fv4-mine-hotword-rotated sha256:64c4605f52b822923c30808762de924f96a48a0d5fdca505636a32a3eb75af09
+       ≈5s 后文案轮播为「山海」（帧 sha 不同 → 轮播生效）
+D4 听书胶囊 / 球（B-07）
+   详情 9013: #FAF2DE 胶囊 bbox (911,70)-(1016,139)=106×70
+      原版 028: 同色掩码 bbox (911,70)-(1016,139)=106×70 → 逐像素同 bbox
+   阅读器 9025: #715E40 球 bbox (891,1875)-(1037,2021)=147×147
+      原版 023: (891,1874)-(1037,2020)=147×147 → 位置差 1px，尺寸同
+D5 亮度控件（B-11）
+   9028-fv4-reader-settings-panel sha256:32a362a2e8ee5a553146120c233a766d3e8a8c601b3ce5b897fb06ced1159004
+       轨道 #DAD6C1 竖切 62px 纯色 + AA = 63px 设计值（y1217–1278，x300/600 处厚 62）
+       滑块 #EEE7D5 最宽行 77–79px（含 AA；x751 起，原版 025 最宽行 77）
+       原版 025 同口径: 轨道厚度众数 63px（210 列）、滑块行宽众数 77px
+       旧值（P13-D-02）: 轨道 41px / 滑块 63px → 已按原版对齐
+D6 书架/搜索错误态 + 重试 loading（B-03 延伸）
+   9033-fv4-shelf-error sha256:ac8ea76d24b58d92912054b29ce8477434e0f69be408873258229fe8f061d18c
+       文案完整「书架加载失败，请点击重试」+ 橙底白字「重试」
+   9035-fv4-shelf-retry-loading sha256:90d83f727679426bb8f6d5a4895f588c774bf1028f6b75082da8b86419cbc745
+       重试连拍 x0(err) → x1 90d83f72「加载中…」→ x2 49731f8f → x3 606d4cd8 → x4 回落错误态(=x0 sha)
+       → loading ≥3 帧可见
+   9034-fv4-search-error sha256:f74387c48940da949e3f7ab86882d81b2a96c07853c24c872dc2b0411b1a463f
+       文案完整「网络出错，请点击重试」+ 橙底白字「重试」
+   9036-fv4-search-retry-loading sha256:54ea46109ebeb3484f19e592d9671732df0be7cd14f9f8bd4c8d1d52c7ab6452
+       重试连拍 s1(err) → s3 54ea4610「搜索中…」+ 单点动画 → s4 回落错误态
+   口径: 错误态经 app_settings.key_mock_scenario=error 故障注入（书架本地 Room 正常不失败），非真实网络错误
+
+## E. 回归 + 稳定性（P20）
+E1 冷启动: pm clear 后首帧 COLD 319ms；TTS 复启后 COLD 444ms；恢复 normal COLD 261ms；夜间冷启 COLD 271ms
+E2 夜间: 设置页「夜间模式」→「深色」+ toast「已切换为深色（全局）」(9044)，我的页深色(9045)，
+   冷启动后首页仍深色(9046) = 跨冷启动保持；prefs key_skin_mode=DARK → 测后恢复 LIGHT(9047)
+E3 首页/阅读器/书架/我的/搜索/加书架 全部可达可返回；加书架写库 bookshelf=1；阅读历史 reading_history=1
+E4 崩溃/ANR（全轮设备日志）:
+   logcat -b crash 行数 = 0；FATAL EXCEPTION = 0；ANR in = 0；crash buffer 中 novelreplica 命中 = 0
+   （期间出现过一次 MuMu 显示层冻结：SearchActivity 仍为 focus、状态栏时钟停在同一分钟、客户端连续帧 sha 相同；
+     am force-stop + 重启后恢复。无 FATAL/ANR，判定为模拟器渲染管道瞬时故障，非产品缺陷，登记为环境观察项）
+E5 收尾环境: 1080x2400@420dpi、font_scale 1.0 未改；TTS 引擎已 enable；key_mock_scenario=normal；
+   key_skin_mode=LIGHT；前台 com.example.novelreplica.shell.MainActivity；设备锁 release
+
+## F. 与 v6 数值一致性（±2pp 判定）
+| 对照 | v6 | 本轮独立 | Δ | 判定 |
+| 首页 010 ↔ 9002 | 41.83% | 41.84% | +0.01 | ✅ |
+| 完整榜单 031 ↔ 9003 | 24.58% | 24.59% | +0.01 | ✅ |
+| 书架 053 ↔ 9029 | 48.85% | 51.75% | +2.90 | ⚠ 口径漂移（P19 登录条），分区域/同帧对照均一致 |
+| 053 ↔ P15 帧 981（文档复现） | 48.85% | 48.85% | 0.00 | ✅（非独立，仅复现文档） |
+| 9002 ↔ P15 帧 978 | — | 0.04%（仅时钟） | — | ✅ 同帧同实现 |
+| 9003 ↔ P15 帧 979 | — | 0.04%（仅时钟） | — | ✅ |
+| 9029 ↔ P19 帧 9914 | — | 0.04%（仅时钟/今日已读） | — | ✅ |

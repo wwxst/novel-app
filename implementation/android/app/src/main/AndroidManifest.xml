@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      :app 模块（T07 集成）：进程入口 Application + 主框架 Activity。
+
+      Activity 注册约定：
+      - 主框架 MainActivity 由 :app-shell 提供，这里声明 launcher；
+      - feature 模块的二级 Activity（ReaderActivity / BookDetailActivity / SearchActivity /
+        RankFullActivity / SettingsActivity）由各 feature 模块在自己的 AndroidManifest.xml 声明，
+        避免并行开发期的类不存在导致 manifest 合并/编译失败；
+      - 已确认合并结果包含 :feature:reader 的
+        com.example.novelreplica.feature.reader.ui.ReaderActivity（其模块 manifest 自行注册，
+        故 :app 不重复声明；见 WAVE1-STATUS.md）。
+    -->
+    <application
+        android:name=".ReplicaApp"
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Replica.Root">
+
+        <activity
+            android:name="com.example.novelreplica.shell.MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Replica.Root"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

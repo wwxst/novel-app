@@ -1,0 +1,183 @@
+
+== 青少年模式 (hits=0)
+
+== 书末页 (hits=1)
+  string/book_end_page = 书末页
+
+== 阅读设置 (hits=2)
+  string/reader_settings = 阅读设置
+  string/story_read_settings = 阅读设置
+
+== 打赏 (hits=10)
+  string/current_book_reward_done = 您已达到本书打赏次数上限，请明天再来
+  string/current_chapter_reward_done = 您已达到本章节打赏次数上限，请明天再来
+  string/current_reward_failed = 打赏失败，请重试
+  string/reward_rank_dialog_score = 打赏值
+  string/reward_rank_dialog_title = 打赏排行月榜
+  string/reward_rule = 打赏规则
+  string/support_author_ad_fail = 打赏失败，请重试
+  string/today_reward_done = 您已达到今日打赏次数上限，请明天再来！
+  string/use_coin_exchange_cash = 金币可用于打赏和兑换现金
+  string/watch_video_reward_successfully = 作者已收到打赏，感谢你的支持！
+
+== 猜你喜欢 (hits=7)
+  string/app_widget_ecom_order_guess_you_like = 猜你喜欢
+  string/guess_you_like = 猜你喜欢
+  string/mine_preset_recommend_title = 猜你喜欢
+  string/series_detail_guess_like = 猜你喜欢
+  string/series_detail_recommend = 猜你喜欢
+  string/speech_guess = 猜你喜欢
+  string/staggered_recommend_video_title = 猜你喜欢
+
+== 书单详情 (hits=0)
+
+== 话题详情 (hits=0)
+
+== 帖子详情 (hits=1)
+  string/post_details = 帖子详情
+
+== 评论详情 (hits=1)
+  string/comment_detail = 评论详情
+
+== 余额 (hits=1)
+  string/mine_polaris_balance_unit = 余额
+
+== 邀请好友 (hits=1)
+  string/mine_invite_friend = 邀请好友
+
+== 帮助与反馈 (hits=0)
+
+== 常见问题 (hits=0)
+
+== 隐私政策 (hits=5)
+  string/audio_ad_privacy_policy = 隐私政策
+  string/login_hint_privacyPolicy = 隐私政策
+  string/mine_privacy_policy = 隐私政策
+  string/playable_app_privacy = 隐私政策
+  string/reader_ad_privacy_policy = 隐私政策
+
+== 用户协议 (hits=1)
+  string/login_hint_userAgreement = 用户协议
+
+== 设备管理 (hits=1)
+  string/multi_device_account_manage = 登录设备管理
+
+== 免广告 (hits=1)
+  string/short_series_paid_no_ad = 免广告
+
+== 金币中心 (hits=0)
+
+== 阅读时长 (hits=1)
+  string/read_time = 阅读时长
+
+== 听书时长 (hits=2)
+  string/kmp_audio_inspire_pendant_listen_time = 听书时长
+  string/listen_time = 听书时长
+
+== 优惠券 (hits=1)
+  string/aos_cps_shopping_card_coupon = 优惠券
+
+== 我的钱包 (hits=1)
+  string/fanqie_function_wallet_title = 我的钱包
+
+== 订单 (hits=9)
+  string/app_widget_ecom_order = 订单物流早知道
+  string/app_widget_ecom_order_no_produces = 暂无订单动态
+  string/app_widget_ecom_order_title = 番茄小说 · 订单
+  string/delivery_intercept_content = 当前商城引流schema非商城引流承接参数教育标准化平台生产，上线后会影响商城订单归因，必须处理
+  string/fanqie_function_my_order_title = 我的订单
+  string/fanqie_function_order_manage_title = 订单管理
+  string/mall_btm_local_test_content = 从商城跳转二级页未携带BTM，上线后会影响商城订单归因数据，必须处理！！
+  string/shopping_mall_tool_title_order = 我的订单
+  string/tomato_mall_desc = 去市集购好物，查订单
+
+== 购物车 (hits=0)
+
+== 短剧详情 (hits=0)
+
+== 剧集详情 (hits=0)
+
+== 视频详情 (hits=0)
+
+== 作者有话说 (hits=2)
+  string/author_speak = 作者有话说
+  string/profile_author_speak = 作者有话说
+
+== 书评详情 (hits=2)
+  string/book_comment_detail = 书评详情
+  string/book_comment_details = 书评详情
+
+== 章评详情 (hits=1)
+  string/chapter_comment_details = 章评详情
+
+== 书架分组 (hits=1)
+  string/booklist_title = 书架分组功能全新上线
+
+== 扫一扫 (hits=1)
+  string/mine_tab_scan_content_description = 扫一扫
+
+== 二维码 (hits=5)
+  string/add_friend_scan_camera_permission_content = 用于扫一扫识别二维码并添加好友
+  string/add_friend_scan_my_code = 我的二维码
+  string/add_friend_scan_unsupported = 暂不支持识别该二维码
+  string/mine_camera_permission_dialog_message = 关闭后，可能导致无法实现设置/更换头像、扫描二维码等功能
+  string/show_qrscan = 展示二维码
+
+== 设置中心 (hits=0)
+
+== 阅读偏好 (hits=2)
+  string/reading_preferences = 阅读偏好
+  string/sidebar_default_item_reading_preference = 阅读偏好
+
+== 性别 (hits=1)
+  string/change_profile_sex = 性别
+
+== 年龄 (hits=1)
+  string/choose_what_your_age = 你的年龄是
+
+== 番茄小说 (hits=2)
+  string/app_name = 番茄小说
+  string/share_image_bottom_text_name = 番茄小说
+
+== 兑换 (hits=1)
+  string/cash_exchange_adfree_dialog_submit = 兑换
+
+== 福利 (hits=1)
+  string/polaris = 福利
+
+== 活动中心 (hits=1)
+  string/mine_activity_center_item_icon_title_text = 活动中心
+
+== 书架推荐 (hits=0)
+
+== 全部分类 (hits=0)
+
+== 排行 (hits=4)
+  string/fanqie_ranking_list = 根据番茄官方排行
+  string/fanqie_ranking_list_kmp = 根据番茄官方排行
+  string/reward_rank_dialog_title = 打赏排行月榜
+  string/reward_rank_list = 排行榜
+
+== 编辑资料 (hits=2)
+  string/mine_edit_info_button = 编辑资料
+  string/profile_edit = 编辑资料
+
+== 我的成就 (hits=1)
+  string/achievement_my_achievements = 我的成就
+
+== 勋章 (hits=0)
+
+== 等级 (hits=8)
+  string/book_forum_exit_confirm_message = 退出后书粉等级、历史贡献值将被清空，重新加入后需重新积累
+  string/forum_membership_book_level = 并解锁书粉等级 Lv.%1$d
+  string/forum_membership_support_level = 并解锁应援团等级 Lv.%1$d
+  string/forum_membership_upgrade_level = 提升等级
+  string/friendship_guide_tip = 持续聊天可提升亲密等级
+  string/friendship_level = 亲密度等级
+  string/friendship_level_update_tip_2 = 已解锁全等级背景
+  string/playlet_score_card_score_first = 请先选择打分等级
+
+== 书友圈 (hits=0)
+
+== 粉丝榜 (hits=1)
+  string/fans_board = 粉丝榜

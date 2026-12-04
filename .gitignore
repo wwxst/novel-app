@@ -1,0 +1,57 @@
+# ---- 编译产物 / 构建缓存 ----
+build/
+out/
+.gradle/
+.kotlin/
+.gradle-cache/
+.gradle-user-home/
+.dart_tool/
+.externalNativeBuild/
+.cxx/
+node_modules/
+__pycache__/
+*.pyc
+
+# ---- 敏感 / 本地配置 ----
+local.properties
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pem
+key.properties
+.idea/
+*.iml
+.vscode/
+
+# ---- 日志与临时文件 ----
+*.log
+*.tmp
+*.temp
+captures/
+
+# ---- 大体积二进制（APK / 安装包）----
+*.apk
+*.aab
+*.ipa
+*.xapk
+*.apks
+
+# ---- 大体积反编译 / 截图证据（可由 APK 与运行流程重新生成）----
+research/apk-analysis/decoded/
+research/screenshots/
+research/interaction-records/
+research/runtime/
+comparison/diff/
+comparison/diff-v2/
+comparison/diff-v3/
+comparison/diff-v4/
+comparison/diff-v5/
+comparison/diff-v6/
+comparison/diff-v7/
+comparison/diff-v8/
+comparison/overlay/
+prototypes/flutter_reader/screenshots/
+prototypes/web-reader/out/
+prototypes/web-reader/screen*.png

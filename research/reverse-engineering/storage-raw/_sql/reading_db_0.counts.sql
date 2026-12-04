@@ -1,0 +1,27 @@
+.mode list
+SELECT 't_book', COUNT(*) FROM "t_book";
+SELECT 't_bookshelf', COUNT(*) FROM "t_bookshelf";
+SELECT 't_book_record', COUNT(*) FROM "t_book_record";
+SELECT 't_book_progress', COUNT(*) FROM "t_book_progress";
+SELECT 't_book_chapter_progress', COUNT(*) FROM "t_book_chapter_progress";
+SELECT 't_book_content_detail', COUNT(*) FROM "t_book_content_detail";
+SELECT 't_search_record', COUNT(*) FROM "t_search_record";
+SELECT 't_shelf_search_record', COUNT(*) FROM "t_shelf_search_record";
+SELECT 't_topic_search_record', COUNT(*) FROM "t_topic_search_record";
+SELECT 't_cache_table', COUNT(*) FROM "t_cache_table";
+SELECT 't_font_config', COUNT(*) FROM "t_font_config";
+SELECT 't_bookmark_local', COUNT(*) FROM "t_bookmark_local";
+SELECT 't_underline_local', COUNT(*) FROM "t_underline_local";
+SELECT 't_note_book_data', COUNT(*) FROM "t_note_book_data";
+SELECT 't_reading_record', COUNT(*) FROM "t_reading_record";
+SELECT 't_reading_time', COUNT(*) FROM "t_reading_time";
+SELECT 't_booklist', COUNT(*) FROM "t_booklist";
+SELECT 't_local_book', COUNT(*) FROM "t_local_book";
+SELECT 'shelf_control_model', COUNT(*) FROM "shelf_control_model";
+SELECT 't_bookshelf_panel', COUNT(*) FROM "t_bookshelf_panel";
+SELECT 't_user_info', COUNT(*) FROM "t_user_info";
+SELECT 't_download_book', COUNT(*) FROM "t_download_book";
+SELECT 't_audio_download_status', COUNT(*) FROM "t_audio_download_status";
+SELECT 't_forum_session_data', COUNT(*) FROM "t_forum_session_data";
+SELECT 't_video_serial_progress', COUNT(*) FROM "t_video_serial_progress";
+SELECT 't_video_history_record', COUNT(*) FROM "t_video_history_record";

@@ -1,0 +1,67 @@
+﻿IMG: research\screenshots\original\025-reader-settings\screen.png
+## rowscan y1200-2300 th6
+y=1244	delta=14.0	mean=#DAD6C1
+y=1245	delta=14.0	mean=#E8E3CE
+y=1306	delta=7.5	mean=#E0DCC7
+y=1327	delta=6.8	mean=#D1CCB8
+y=1328	delta=9.0	mean=#C8C3AF
+y=1369	delta=7.5	mean=#E8E3CE
+y=1441	delta=6.9	mean=#E1DCC7
+y=1482	delta=9.0	mean=#C5C1AC
+y=1484	delta=7.5	mean=#CCC7B3
+y=1485	delta=6.9	mean=#D2CEB9
+y=1487	delta=7.8	mean=#CCC7B3
+y=1488	delta=8.3	mean=#C3BFAB
+y=1490	delta=9.9	mean=#D3CFBA
+y=1498	delta=9.0	mean=#DAD5C1
+y=1524	delta=7.0	mean=#E8E3CE
+y=1579	delta=6.3	mean=#DCD7C3
+y=1580	delta=9.0	mean=#D3CFBC
+y=1660	delta=9.0	mean=#DCD7C3
+y=1661	delta=11.5	mean=#E8E3CE
+y=1720	delta=33.3	mean=#C7C1AC
+y=1722	delta=11.5	mean=#D5CFBA
+y=1723	delta=16.7	mean=#E6E0CA
+y=1757	delta=7.2	mean=#DBD6C1
+y=1791	delta=16.7	mean=#D0CBB8
+y=1792	delta=11.0	mean=#C5C0AD
+y=1794	delta=36.8	mean=#E8E3CE
+y=1852	delta=10.6	mean=#DDD9C4
+y=1880	delta=7.7	mean=#D8D4BF
+y=1881	delta=8.1	mean=#D0CCB7
+y=1882	delta=18.1	mean=#BEBAA6
+y=1883	delta=10.9	mean=#B3AF9B
+y=1885	delta=21.7	mean=#CDC8B4
+y=1888	delta=12.1	mean=#C2BDA9
+y=1908	delta=11.8	mean=#BFBAA6
+y=1910	delta=11.7	mean=#C7C2AE
+y=1911	delta=18.0	mean=#D9D4C0
+y=1912	delta=7.7	mean=#E1DCC7
+y=1935	delta=10.7	mean=#E8E3CE
+y=1978	delta=9.1	mean=#DEDAC5
+y=2005	delta=11.1	mean=#D1CCB8
+y=2006	delta=25.2	mean=#B7B39F
+y=2008	delta=12.1	mean=#C5C0AC
+y=2009	delta=7.3	mean=#CCC8B3
+y=2011	delta=9.7	mean=#C1BDA8
+y=2013	delta=9.6	mean=#CBC6B2
+y=2015	delta=17.0	mean=#B9B5A1
+y=2017	delta=13.2	mean=#C2BDA9
+y=2025	delta=8.0	mean=#C6C2AD
+y=2034	delta=6.1	mean=#C2BEAA
+y=2035	delta=13.2	mean=#B5B19D
+y=2036	delta=9.6	mean=#BEBAA6
+y=2037	delta=24.9	mean=#D7D3BE
+y=2062	delta=9.1	mean=#E8E3CE
+y=2130	delta=6.8	mean=#DED9C4
+y=2131	delta=8.8	mean=#D5D0BC
+y=2141	delta=7.7	mean=#D2CDB9
+y=2160	delta=6.0	mean=#DED9C5
+y=2225	delta=21.0	mean=#D3CFBA
+y=2226	delta=21.0	mean=#E8E3CE
+y=2249	delta=6.1	mean=#DCD7C2
+## points
+540,1300	#E8E3CE
+540,2000	#DAD6C1
+540,2200	#E8E3CE
+148,1480	#DBD7C2

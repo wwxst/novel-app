@@ -1,0 +1,48 @@
+﻿== HOME replica search box (white on #F6F6F6) ==
+  y 60 []
+  y 66 []
+  y 70 []
+  y 74 []
+  y 78 [(66, 845)]
+  y 168 [(55, 856)]
+  y 172 [(63, 848)]
+  y 176 []
+  y 180 []
+  replica ���� pill/white bbox x850+: (850, 60, 1079, 199, 230, 140)
+  replica ���� text dark bbox: (930, 110, 998, 143, 69, 34)
+  orig ���� white pill bbox: (880, 63, 1047, 161, 168, 99)
+== MINE replica search bar + icons ==
+  white pill runs y=100: [(69, 800)]
+  white pill bbox: (42, 97, 827, 185, 786, 89)
+  moon/hamburger dark bbox x900-1080 y60-220: (966, 131, 1003, 156, 38, 26)
+  orig mine white pill bbox: (52, 72, 806, 170, 755, 99)
+  orig moon/hamburger bbox x780-1080: (867, 97, 1026, 143, 160, 47)
+  replica chip colors: #EAF0FF #EAF0FF #EAF0FF
+  orig grid icon color (120,470)= #FFFFFF (150,470)= #FFFFFF
+  orig grid card bg (540,470)= #FFFFFF (540,660)= #F7F7F7
+== MENU positions ==
+  replica ������� dark bbox x600-900 y60-140: (695, 77, 836, 110, 142, 34)
+  replica ���� bbox x900-1040: (925, 77, 993, 110, 69, 34)
+  orig ������� bbox x480-720: (518, 102, 690, 143, 173, 42)
+  orig icons dark bbox x720-1060 y60-170: (752, 97, 1011, 145, 260, 49)
+  orig track bbox (row 2145 dark<220): (150, 2123, 929, 2174, 780, 52)
+  replica track bbox (row 2150): (150, 2104, 929, 2163, 780, 60)
+  orig bottom icons dark bbox y2210-2300: (189, 2246, 897, 2292, 709, 47)
+  replica bottom icons dark bbox y2210-2300: (161, 2245, 922, 2289, 762, 45)
+== READER replica topbar ==
+  replica title dark bbox x120-400 y0-130: (151, 43, 287, 76, 137, 34)
+  replica back dark bbox x30-120 y0-130: (30, 18, 113, 71, 84, 54)
+  orig title dark bbox x90-400 y0-130: (101, 45, 399, 78, 299, 34)
+  orig back dark bbox x30-95 y0-130: (63, 49, 76, 74, 14, 26)
+== DETAIL replica button / reviews ==
+  replica �� button border bbox y1450-1700: (362, 1554, 716, 1647, 355, 94)
+  replica text �������� present? scan y1300-1500 x0-400 ink: (55, 1300, 399, 1409, 345, 110)
+  orig �� button border bbox y2240-2380: (381, 2269, 697, 2357, 317, 89)
+  orig �������� heading bbox y1080-1200: (54, 1190, 566, 1199, 513, 10)
+== SEARCH pill ==
+  orig pill gray bbox y60-200: (115, 63, 911, 186, 797, 124)
+  replica pill white bbox y60-220: (121, 73, 932, 172, 812, 100)
+== SHELF replica header ==
+  replica header dark bbox y100-200: (45, 121, 133, 166, 89, 46)
+  replica tabbar bg (540,2190)= #F6F6F6 (540,2300)= #F6F6F6
+  orig tabbar bg (540,2190)= #FFFFFF (540,2300)= #FAFAFA

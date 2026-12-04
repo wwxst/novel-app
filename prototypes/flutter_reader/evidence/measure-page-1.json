@@ -1,0 +1,59 @@
+{
+  "file": "screenshots\\web-page-1.png",
+  "imageSize": [
+    1079,
+    2399
+  ],
+  "background": "#DAD6C1",
+  "whiteRows": {
+    "top": null,
+    "bottom": null
+  },
+  "bandCount": 1,
+  "bands": [
+    {
+      "top": 119,
+      "bottom": 2278,
+      "left": 64,
+      "right": 1016
+    }
+  ],
+  "topBar": [
+    {
+      "top": 41,
+      "bottom": 74,
+      "left": 66,
+      "right": 236
+    },
+    {
+      "top": 116,
+      "bottom": 142,
+      "left": 64,
+      "right": 1016
+    }
+  ],
+  "footer": [
+    {
+      "top": 2279,
+      "bottom": 2302,
+      "left": 64,
+      "right": 1016
+    },
+    {
+      "top": 2338,
+      "bottom": 2365,
+      "left": 66,
+      "right": 114
+    }
+  ],
+  "inkBounds": {
+    "left": 64,
+    "right": 1016,
+    "top": 119,
+    "bottom": 2278
+  },
+  "pitchSamplesPx": [],
+  "paragraphGapSamplesPx": [],
+  "pitchMedianPx": null,
+  "pitchMeanPx": null
+}

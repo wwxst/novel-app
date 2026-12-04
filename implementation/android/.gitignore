@@ -1,0 +1,13 @@
+# Build outputs
+.gradle/
+build/
+.kotlin/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 构建日志（BUILD-STATUS.md 记录关键行，日志本身不入库）
+*.log

@@ -1,0 +1,655 @@
+com.dragon.read.plugin.awemevideo.ui.NovelVideoFeedActivity  exported=(default)
+com.dragon.read.plugin.awemevideo.ui.MallVideoFeedActivity  exported=(default)
+com.dragon.read.plugin.im.chatroom.base.NewChatRoomScrollActivity  exported=(default)
+com.dragon.read.plugin.im.chatroom.base.NewChatRoomActivity  exported=(default)
+com.dragon.read.plugin.im.chatroom.activity.GroupChatRoomActivity  exported=(default)
+com.dragon.read.plugin.im.chatroom.activity.RefTextDetailActivity  exported=(default)
+com.dragon.read.plugin.im.chatroom.activity.EmoticonDetailActivity  exported=(default)
+com.dragon.read.plugin.im.conversationdetail.activity.ConversationDetailActivity  exported=(default)
+com.dragon.read.plugin.im.conversationdetail.activity.SearchAllMemberActivity  exported=(default)
+com.dragon.read.plugin.im.conversationdetail.activity.ConManageActivity  exported=(default)
+com.dragon.read.plugin.im.conversationdetail.activity.ManagerActivity  exported=(default)
+com.dragon.read.plugin.im.conversationdetail.activity.ConSilentActivity  exported=(default)
+com.dragon.read.plugin.im.conversationdetail.activity.JoinConditionActivity  exported=(default)
+com.dragon.read.plugin.im.conversationdetail.activity.SearchSilentMemberActivity  exported=(default)
+com.dragon.read.plugin.im.createconversation.CreateConversationActivity  exported=(default)
+com.dragon.read.plugin.im.conversationdetail.activity.AddManagerActivity  exported=(default)
+com.dragon.read.plugin.im.conversationdetail.activity.RemoveManagerActivity  exported=(default)
+com.dragon.read.plugin.im.chatroom.invite.InviteFansActivity  exported=(default)
+com.dragon.read.plugin.im.conversationdetail.activity.AnnouncementEditActivity  exported=(default)
+com.dragon.read.plugin.im.conversationdetail.activity.AnnouncementShowActivity  exported=(default)
+com.dragon.read.plugin.im.conversationdetail.activity.WelcomeMessageActivity  exported=(default)
+com.dragon.read.app.SafeModeActivity  exported=(default)
+com.dragon.read.teenmode.TeenModeOpenActivity  exported=(default)
+com.dragon.read.teenmode.TeenModeVerifyActivity  exported=(default)
+com.dragon.read.teenmode.TeenModeResetActivity  exported=(default)
+com.dragon.read.teenmode.TeenModePasswordActivity  exported=(default)
+com.dragon.read.teenmode.TeenModeOpenSuccessActivity  exported=(default)
+com.dragon.read.teenmode.TeenModeConfirmPasswordActivity  exported=(default)
+com.dragon.read.pages.main.MainFragmentActivity  exported=true  launchMode=singleTop
+com.dragon.read.teenmode.TeenModeMainFragmentActivity  exported=(default)  launchMode=singleTask
+com.dragon.read.pages.main.PermissionGuidanceDialogActivity  exported=(default)
+com.dragon.read.reader.simplenesseader.SimpleReaderActivity  exported=(default)
+com.dragon.read.teenmode.reader.TeenModeReaderActivity  exported=(default)
+com.dragon.read.push.AppSdkActivity  exported=true  launchMode=singleTask
+com.dragon.read.hybrid.webview.WebViewActivity  exported=(default)
+com.dragon.read.oversea.gp.wxapi.WXEntryActivity  exported=true  launchMode=singleTask
+com.tencent.tauth.AuthActivity  exported=true  launchMode=singleTask
+com.tencent.connect.common.AssistActivity  exported=(default)
+com.dragon.read.pages.preview.PreviewImageActivity  exported=(default)
+com.dragon.read.pages.preview.normal.NormalPreviewImageActivity  exported=(default)
+com.ss.android.ugc.aweme.flowersdk.bullet.ui.CampaignBulletActivity  exported=(default)
+com.sina.weibo.sdk.share.ShareTransActivity  exported=false
+com.phoenix.read.bdopen.BdAuthorizeActivity  exported=true  launchMode=singleTask
+com.dragon.read.kmp.community.profile.book.AuthorBookActivity  exported=false
+com.dragon.read.social.im.fakechatroom.FakeChatRoomActivity  exported=(default)
+com.dragon.read.social.im.tab.RobotMultiTabActivity  exported=(default)
+com.dragon.read.social.ugc.communitytopic.CommunityTopicActivity  exported=(default)
+com.dragon.read.social.question.CommunityQuestionDetailsActivity  exported=(default)
+com.dragon.read.social.forum.square.ForumSquareActivity  exported=(default)
+com.dragon.read.social.profile.privacy.PrivacySettingsActivity  exported=(default)
+com.dragon.read.social.ugc.topic.TopicDetailActivity  exported=(default)
+com.dragon.read.social.ugc.topic.topicdetail.NewUgcTopicDetailActivity  exported=(default)
+com.dragon.read.social.ugc.topic.kmp.KmpUgcTopicDetailActivity  exported=(default)
+com.dragon.read.social.square.kmp.KmpCommunitySquareActivity  exported=(default)
+com.dragon.read.social.fansclub.title.ForumFansTitlesActivity  exported=(default)
+com.dragon.read.social.characterprofile.kmp.KmpCharacterProfileActivity  exported=(default)
+com.dragon.read.social.post.details.UgcPostDetailsActivity  exported=(default)
+com.dragon.read.social.editor.video.publish.VideoPublishEditorActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.social.editor.video.editor.VideoMusicEditorActivity  exported=(default)
+com.dragon.read.social.editor.UgcEditorActivity  exported=(default)
+com.dragon.read.social.comment.chapter.ChapterCommentDetailsActivity  exported=(default)
+com.dragon.read.social.comment.chapter.NewChapterCommentDetailsActivity  exported=(default)
+com.dragon.read.social.videorecommendbook.VideoRecBookDetailActivity  exported=(default)
+com.dragon.read.social.sticker.StickerManagementActivity  exported=(default)
+com.dragon.read.social.profile.ProfileActivity  exported=(default)
+com.dragon.read.social.profile.AchievementDetailActivity  exported=(default)
+com.dragon.read.social.achievement.AchievementGalleryActivity  exported=(default)
+com.dragon.read.social.profile.ProfileAllBookActivity  exported=(default)
+com.dragon.read.social.profile.douyin.DouyinProfileActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.social.operation.TopicActivity  exported=(default)
+com.dragon.read.social.ugc.UgcTopicActivity  exported=(default)
+com.dragon.read.social.ugc.topicpostv2.acitivity.UgcTopicCommentDetailActivity  exported=(default)
+com.dragon.read.social.author.comment.AuthorSpeakActivity  exported=(default)
+com.dragon.read.story.impl.editor.question.StoryQuestionEditorActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.social.ugc.editor.TopicEditorActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.social.fusion.FusionEditorActivity  exported=(default)
+com.dragon.read.social.ugc.fusion.UgcFusionEditorActivity  exported=(default)
+com.dragon.read.social.reward.RewardActivity  exported=(default)
+com.dragon.read.social.editor.bookcard.BookCardSelectorActivityNew  exported=(default)
+com.dragon.read.social.ugc.recommendbooks.RecBookDetailActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.social.ugc.userbooklist.UgcBookListDetailActivity  exported=(default)
+com.dragon.read.social.editor.bookquote.BookQuoteActivity  exported=(default)
+com.dragon.read.social.reward.RewardAnimationActivity  exported=(default)
+com.dragon.read.video.videoselect.VideoCardSelectorActivity  exported=(default)
+com.dragon.read.story.impl.editor.darft.DraftBoxActivity  exported=(default)
+com.dragon.read.social.ugc.covertemplate.CoverTemplateActivity  exported=(default)
+com.dragon.read.video.editor.template.PostPicTemplateActivity  exported=(default)
+com.dragon.read.social.post.widget.CommunityPopupContainerActivity  exported=(default)  launchMode=singleTask
+com.dragon.read.social.profile.view.ChangeProfileActivity  exported=(default)  launchMode=singleTask
+com.dragon.read.social.profile.background.ImageResultActivity  exported=(default)
+com.dragon.read.social.ideapost.view.IdeaPostActivity  exported=(default)
+com.dragon.read.pages.preview.video.PreviewVideoActivity  exported=(default)
+com.dragon.read.social.template.AITextTemplateActivity  exported=(default)
+com.dragon.read.social.creationcenter.CreationCenterActivity  exported=(default)
+com.dragon.read.social.ugc.covereditor.CoverEditorActivity  exported=(default)
+com.dragon.read.social.addfriend.AddFriendActivity  exported=false
+com.dragon.read.social.addfriend.AddFriendScanActivity  exported=false
+com.dragon.read.story.impl.activity.ShortStoryActivity  exported=(default)
+com.dragon.read.polaris.shortcut.ShortcutActivity  exported=true  launchMode=singleTask
+com.bytedance.ug.sdk.luckycat.impl.browser.LuckyCatBrowserActivity  exported=(default)
+com.bytedance.ug.sdk.luckycat.impl.lynx.LuckyCatLynxActivity  exported=(default)
+com.dragon.read.polaris.tab.PolarisMultiTabActivity  exported=(default)  launchMode=singleTask
+com.dragon.read.polaris.secondfloor.SecondFloorActivity  exported=(default)  launchMode=singleTask
+com.dragon.read.polaris.settings.PolarisSettingsActivity  exported=(default)  launchMode=singleTask
+com.dragon.read.kmp.container.UgKmpContainerActivity  exported=(default)  launchMode=standard
+com.dragon.read.coldstart.bigredpacket.luckycatui.RedPacketActivity  exported=(default)
+com.dragon.read.wxapi.WXPayEntryActivity  exported=true  launchMode=singleTop
+com.phoenix.read.wxapi.WXPayEntryActivity  exported=true  launchMode=singleTask
+com.dragon.read.component.biz.impl.activity.CJCloudUnionPayResultActivity  exported=(default)
+com.dragon.read.bullet.widget.BulletContainerActivity  exported=(default)
+com.bytedance.android.anniex.container.AnnieXHostActivity  exported=(default)
+com.dragon.read.ad.openingscreenad.OpeningScreenADActivity  exported=(default)
+com.dragon.read.ad.dark.ui.AdLandingActivity  exported=(default)
+com.dragon.read.pages.splash.ad.NormalAdLandingActivity  exported=(default)
+com.dragon.read.ad.dark.download.webmanager.AdDownloadManagerActivity  exported=(default)
+com.dragon.read.ad.dark.ui.NewAdLandingActivity  exported=(default)
+com.dragon.read.ad.dark.ui.AdSubmitDialogActivity  exported=(default)
+com.dragon.read.ad.dark.ui.NewAdSubmitDialogActivity  exported=(default)
+com.dragon.read.ad.exciting.video.AdBrowserActivity  exported=(default)
+com.dragon.read.ad.immersive.ImmersiveActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.ad.immersive.ImmersiveNaActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.ad.immersive.ImmersiveWebActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.component.shortvideo.impl.seriesdetail.ShortSeriesDetailActivity  exported=(default)
+com.dragon.read.component.shortvideo.saas.mine.ShortSeriesMineActivity  exported=(default)
+com.dragon.read.component.shortvideo.impl.albumdetail.VideoAlbumDetailActivity  exported=(default)
+com.dragon.read.component.shortvideo.impl.feedtab.tts.landing.TtsFeedLandingActivity  exported=(default)
+com.dragon.read.component.shortvideo.impl.profile.SeriesGuestProfileActivity  exported=(default)
+com.dragon.read.component.shortvideo.impl.profile.settings.AccountPrivacyActivity  exported=(default)  launchMode=singleTask
+com.dragon.read.component.shortvideo.impl.relatevideo.morepage.MoreRelateVideoActivity  exported=(default)
+com.dragon.read.component.shortvideo.impl.videorecod.VideoRecordActivity  exported=(default)
+com.dragon.read.component.shortvideo.impl.profile.collectionfolder.GuestCollectionFolderDetailActivity  exported=(default)
+com.dragon.read.kmp.ai.parallelworld.ParallelWorldActivity  exported=(default)
+com.dragon.read.kmp.ai.parallelworld.video_preview.ParallelWorldPreviewActivity  exported=(default)
+com.dragon.read.component.shortvideo.impl.userworks.PugcUserWorksActivity  exported=(default)
+com.dragon.read.component.shortvideo.pictext.PicTextDetailActivity  exported=(default)
+com.dragon.read.component.shortvideo.pictexttopic.SeriesPostTopicDetailActivity  exported=(default)
+com.dragon.read.component.shortvideo.impl.series.SeriesResumeNotificationClickActivity  exported=false
+com.dragon.read.component.biz.impl.gamecenter.GameCenterActivity  exported=true  launchMode=singleTask  taskAffinity=com.read.dragon.GameCenter
+com.dragon.read.component.biz.impl.gamecenter.shortcut.GameCenterSplashActivity  exported=true  launchMode=singleTask  taskAffinity=com.read.dragon.GameCenter
+com.dragon.read.component.biz.impl.gamecenter.shortcut.guide.ShortcutGuideConfigActivity  exported=(default)
+com.dragon.read.component.biz.impl.gamecenter.video.GameVideoActivity  exported=(default)
+com.dragon.read.component.biz.impl.gamedetail.MiniGameDetailActivity  exported=(default)
+com.dragon.read.component.biz.impl.attribution.page.ColdStartGameVideoActivity  exported=(default)
+com.dragon.read.component.biz.impl.bookmall.filter.SeriesFilterActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.kmp.announcement.AuthorAnnouncementDetailActivity  exported=(default)
+com.dragon.read.component.biz.impl.bookshelf.booklist.UgcBookListActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.component.biz.impl.bookshelf.similarbook.SimilarBookActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.component.biz.impl.bookshelf.localbook.localbook.LocalDiskBookActivity  exported=(default)
+com.dragon.read.component.biz.impl.bookshelf.localbook.localbook.LoadWifiBookActivity  exported=(default)
+com.dragon.read.component.biz.impl.bookshelf.bookgroup.BookGroupActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.component.biz.impl.bookshelf.filter.filterpage.BookshelfFilterPageActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.component.biz.impl.bookshelf.recycle.BookshelfRecentDeleteActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.component.biz.impl.record.RecordActivity  exported=(default)
+com.dragon.read.component.biz.impl.bookshelf.profile.ProfileBookActivity  exported=(default)
+com.dragon.read.component.biz.impl.record.videorecent.landing.VideoCollLandingActivity  exported=(default)
+com.dragon.read.component.biz.impl.bookshelf.urgemanage.UrgeUpdateManageActivity  exported=false
+com.dragon.read.component.biz.impl.bookshelf.chase.ChaseUpdatesActivity  exported=false
+com.dragon.read.component.biz.impl.bookshelf.localbook.localbook.LocalBookSyncManageActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.component.biz.impl.bookshelf.historyfilter.HistoryFilterActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.component.biz.impl.record.historyfinished.FinishedHistoryActivity  exported=false  launchMode=singleTop
+com.dragon.read.component.audio.impl.ui.detail.view.AudioDetailActivity  exported=(default)
+com.dragon.read.component.audio.impl.ui.page.AudioPlayActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.component.audio.impl.ui.page.video.AudioPlayVideoActivity  exported=(default)
+com.dragon.read.component.audio.impl.ui.dialog.download.DownloadMgrActivity  exported=(default)
+com.dragon.read.component.audio.impl.ui.page.playsetting.AudioPlaySettingActivity  exported=(default)
+com.dragon.read.component.audio.impl.ui.debug.KmpAudioPlayerDebugActivity  exported=false
+com.dragon.read.component.biz.impl.mall.activity.MallPageActivity  exported=false
+com.dragon.read.component.biz.impl.ui.EcCenterActivity  exported=(default)
+com.dragon.read.component.biz.impl.live.ui.LiveLiteActivity  exported=false  launchMode=singleTask
+com.dragon.read.component.biz.impl.search.activity.EComSearchActivity  exported=false
+com.dragon.read.component.biz.impl.search.activity.GameSearchActivity  exported=false
+com.dragon.read.component.biz.impl.search.picturesearch.ecom.PictureSearchEComActivity  exported=(default)
+com.dragon.read.plugin.live.web.OpenLiveWebViewActivity  exported=(default)
+com.dragon.read.component.biz.impl.mine.settings.SkinScheduleActivity  exported=false
+com.dragon.read.component.biz.impl.mine.LoginActivity  exported=(default)  launchMode=singleTask
+com.dragon.read.component.biz.impl.mine.scan.ScanWebLoginConfirmActivity  exported=(default)  launchMode=singleTask
+com.dragon.read.component.biz.impl.mine.HalfScreenLoginActivity  exported=(default)  launchMode=singleTask
+com.dragon.read.component.biz.impl.mine.HalfScreenBindDouyinActivity  exported=(default)  launchMode=singleTask
+com.dragon.read.component.biz.impl.mine.NewAboutActivity  exported=(default)
+com.dragon.read.component.biz.impl.mine.about.HongguoAboutActivity  exported=(default)
+com.dragon.read.component.biz.impl.mine.scalepreview.ScaleSelectActivity  exported=(default)
+com.dragon.read.component.biz.impl.mine.scalepreview.BigPreviewScaleSelectActivity  exported=(default)
+com.dragon.read.component.biz.impl.mine.settings.account.AccountAndSafeActivity  exported=(default)  launchMode=singleTask
+com.dragon.read.component.biz.impl.mine.settings.account.toutiao.ToutiaoEntryActivity  exported=true  launchMode=singleInstance
+com.dragon.read.component.biz.impl.mine.settings.account.douyin.DouyinEntryActivity  exported=true  launchMode=singleInstance
+com.dragon.read.component.biz.impl.mine.settings.account.douyin.BindMobileActivity  exported=(default)
+com.dragon.read.component.biz.impl.mine.settings.SettingsActivity  exported=(default)
+com.dragon.read.component.biz.impl.mine.settings.KmpSettingsActivity  exported=false
+com.dragon.read.component.biz.impl.mine.settings.KmpRootSettingsActivity  exported=false
+com.dragon.read.component.biz.impl.mine.settings.DefaultSpeedSettingActivity  exported=false
+com.dragon.read.component.biz.impl.mine.about.PermissionSettingsActivity  exported=(default)
+com.dragon.read.component.biz.impl.mine.mymessage.MyMessageActivity  exported=(default)
+com.dragon.read.component.biz.impl.mine.clean.DiskCleanActivity  exported=true
+com.dragon.read.component.biz.impl.mine.areacode.SelectAreaCodeActivity  exported=false
+com.dragon.read.component.biz.impl.mine.settings.push.NotificationPushSettingActivity  exported=false
+com.dragon.read.component.biz.impl.mine.settings.push.InnerPushActivity  exported=false
+com.dragon.read.kmp.mine.sync.SyncDouyinActivity  exported=false
+com.dragon.read.component.biz.impl.mine.DiggContentActivity  exported=(default)
+com.dragon.read.component.biz.impl.mine.creatorcenter.CreatorCenterActivity  exported=false
+com.dragon.read.component.biz.impl.mine.banappeal.BanAppealActivity  exported=false
+com.dragon.read.component.biz.impl.mine.HongguoEntryActivity  exported=true  launchMode=singleInstance
+com.dragon.read.component.biz.impl.mine.minelike.MineLikeActivity  exported=(default)
+com.dragon.read.component.biz.impl.mine.NewChangeProfileActivity  exported=(default)
+com.dragon.read.component.biz.impl.mine.ChangeProfileBackgroundActivity  exported=false
+com.dragon.read.component.biz.impl.mine.ProfileItemChangeActivity  exported=(default)
+com.dragon.read.component.biz.impl.mine.pref.interest.PreferenceActivity  exported=(default)
+com.dragon.read.component.biz.impl.mine.settings.account.changenum.OldNumVerifyActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.component.biz.impl.mine.settings.account.changenum.NewNumVerifyActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.component.biz.impl.mine.settings.account.changenumV2.NewNumVerifyActivityV2  exported=(default)  launchMode=singleTop
+com.dragon.read.component.biz.impl.mine.settings.account.changenumV2.OldNumVerifyActivityV2  exported=(default)  launchMode=singleTop
+com.dragon.read.component.biz.impl.mine.login.SeventyPercentScreenLoginActivity  exported=(default)  launchMode=singleTask
+com.dragon.read.component.biz.impl.mine.qrcodescan.CreatorCenterQrCodeScanAuthActivity  exported=false
+com.dragon.read.reader.detail.BookDetailActivity  exported=(default)
+com.dragon.read.component.biz.impl.categorysearch.CategorySearchKMPActivity  exported=(default)
+com.dragon.read.component.biz.impl.FanqieSearchActivity  exported=(default)
+com.dragon.read.oversea.gp.douyinapi.DouYinEntryActivity  exported=true  launchMode=singleInstance
+com.dragon.read.shortvideo.ranking.ShortSeriesRankingActivity  exported=(default)
+com.dragon.read.kmp.shortvideo.distribution.ShortSeriesKmpRankingActivity  exported=(default)
+com.dragon.read.component.biz.impl.interactive.game.InteractiveGameNoPagerActivity  exported=false
+com.dragon.read.component.biz.impl.interactive.game.InteractiveGameDebugActivity  exported=false
+com.dragon.read.component.works.impl.publish.UserWorksPublishActivity  exported=(default)
+com.dragon.read.component.works.impl.media.image.host.WorksImageMediaActivity  exported=false
+com.dragon.read.component.works.impl.media.video.host.WorksVideoPickerActivity  exported=false
+com.dragon.read.component.works.impl.media.video.host.WorksVideoPreviewActivity  exported=false
+com.dragon.read.biz.search.aisearch.impl.activity.AIBotActivity  exported=(default)
+com.dragon.read.component.download.impl.DownloadManagementActivity  exported=(default)
+com.dragon.read.component.comic.impl.comic.ui.ComicActivity  exported=(default)
+com.dragon.read.component.comic.impl.comic.detail.ComicDetailActivity  exported=(default)
+com.dragon.read.component.comic.impl.comic.ui.ComicListActivity  exported=(default)
+com.dragon.read.component.biz.impl.category.BookCategoryActivity  exported=(default)
+com.dragon.read.component.biz.impl.category.categorydetail.CategoryDetailActivity  exported=(default)
+com.dragon.read.component.biz.impl.category.CategorySwitchActivity  exported=(default)
+com.dragon.read.component.biz.impl.category.CategorySwitchKMPActivity  exported=(default)
+com.dragon.read.mgl.service.shortcut.MglShortCutActivity  exported=true  launchMode=singleTop  taskAffinity=.MiniAppShortcut
+com.dragon.read.hybrid.webview.ExternalWebActivity  exported=(default)
+com.dragon.read.pages.bullet.BulletActivity  exported=(default)
+com.dragon.read.pages.bullet.AnnieXActivity  exported=(default)
+com.dragon.read.component.biz.impl.hybrid.fqdc.page.FqdcActivity  exported=(default)
+com.dragon.read.component.biz.impl.hybrid.fqdc.page.FqdcMultiTabActivity  exported=(default)
+com.dragon.read.widget.BottomPopupContainerActivity  exported=(default)  launchMode=standard
+com.bytedance.ls.sdk.im.adapter.c.chatroom.single.ChatRoomActivity  exported=(default)  launchMode=singleTask
+com.dragon.community.impl.comment.playlet.detail.page.CSSPlayletCommentDetailsActivity  exported=(default)
+com.dragon.community.impl.comment.playlet.list.page.CSSPlayletCommentListActivity  exported=(default)
+com.dragon.mediavideofinder.ui.VideoFinderActivity  exported=(default)
+com.dragon.mediavideofinder.ui.NewVideoFinderActivity  exported=(default)
+com.dragon.mediafinder.ui.VideoFinderActivity  exported=(default)
+com.dragon.mediafinder.ui.MediaFinderActivity  exported=(default)
+com.dragon.mediafinder.ui.MediaPreviewActivity  exported=(default)
+com.bytedance.tomato.lynxwebsdk.view.AdLynxActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.reader.ui.ReaderActivity  exported=(default)
+com.dragon.read.reader.bookmark.person.view.NoteCenterActivity  exported=(default)
+com.dragon.read.reader.bookmark.person.view.NoteDetailActivity  exported=(default)
+com.dragon.read.reader.bookmark.hotline.HotLineLandingActivity  exported=false
+com.dragon.read.reader.bookend.BookEndActivity  exported=(default)
+com.dragon.read.component.shortvideo.impl.ShortSeriesActivity  exported=(default)
+com.dragon.read.component.shortvideo.impl.ShortSeriesRecommendActivity  exported=(default)
+com.dragon.read.component.shortvideo.impl.pugc.PugcProfileVideoActivity  exported=(default)
+com.dragon.read.component.shortvideo.impl.fullscreen.ShortSeriesLandActivity  exported=(default)  launchMode=singleTop
+com.dragon.read.component.shortvideo.impl.videolike.VideoLikeActivity  exported=(default)
+com.dragon.read.component.shortvideo.impl.videolist.ShortSeriesListActivity  exported=(default)
+com.dragon.community.impl.detail.page.CSSParaCommentDetailsActivity  exported=(default)
+com.dragon.community.impl.publish.ai.ParaCommentWithAIPublishActivity  exported=(default)
+com.dragon.community.impl.detail.famousscene.CSSFamousSceneDetailsActivity  exported=(default)
+com.dragon.community.generate.AiImageActivity  exported=(default)
+com.dragon.community.media_feed_base_page.view.container.MediaFeedActivity  exported=(default)  launchMode=singleTop
+com.dragon.community.preview.CommunityVideoPreviewActivity  exported=(default)
+com.dragon.community.impl.detail.page.CSSBookCommentDetailsActivity  exported=(default)
+com.dragon.community.impl.list.page.CSSBookCommentListActivity  exported=(default)
+com.dragon.community.editor.SaaSEditorActivity  exported=false
+com.dragon.community.web.CommunityWebActivity  exported=(default)
+com.ss.android.excitingvideo.ExcitingVideoActivity  exported=(default)
+com.dragon.read.kmp.kmpplayer.debug.KmpPlayerDemoActivity  exported=false
+com.bytedance.novel.story.container.activity.NovelContainerActivity  exported=(default)
+com.bytedance.ug.sdk.luckydog.window.dialog.LuckyDogFlexibleDialog  exported=(default)
+com.bytedance.ug.sdk.luckydog.window.dialog.LuckyDogLowUpdateDialog  exported=(default)
+com.bytedance.ug.sdk.luckycat.lynx.impl.project.ProjectActivity  exported=(default)
+com.bytedance.ug.sdk.luckycat.lynx.impl.view.JumpKllkActivity  exported=(default)
+com.bytedance.ug.sdk.luckycat.impl.project.ProjectActivity  exported=(default)
+com.bytedance.ug.sdk.luckycat.impl.view.JumpKllkActivity  exported=(default)
+com.bytedance.ug.sdk.luckycat.impl.lynx.LuckyCatLynxTransparentActivity  exported=(default)
+com.bytedance.ug.sdk.luckycat.container.impl.project.ProjectActivity  exported=(default)
+com.bytedance.ug.sdk.luckycat.container.impl.view.JumpKllkActivity  exported=(default)
+com.bytedance.ug.sdk.luckydog.tokenunion.dataunion.DataUnionActivity  exported=true
+com.bytedance.android.sif.container.SifContainerActivity  exported=(default)
+com.bytedance.android.sif.container.prerender.SifPreRenderActivity  exported=(default)
+com.bytedance.android.sif.container.upload.SifImageChooseUploadActivity  exported=(default)
+com.bytedance.android.sif.container.xscreen.SifXScreenVideoActivity  exported=false
+com.bytedance.android.ad.sdk.impl.ipc.AdIpcMainActivity  exported=false
+com.bytedance.ies.android.rifle.xbridge.utils.upload.RifleImageChooseUploadActivity  exported=(default)
+com.bytedance.ies.android.rifle.container.RifleContainerActivity  exported=(default)
+com.bytedance.ies.android.rifle.container.prerender.RiflePreRenderContainerActivity  exported=(default)
+com.bytedance.ies.bullet.base.ui.SimpleBulletContainerActivity  exported=false
+com.bytedance.android.anniex.container.ui.AnnieXDefaultActivity  exported=false
+com.bytedance.bdp.bdpplatform.service.image.PreviewImageActivity  exported=(default)
+com.tt.miniapphost.placeholder.MiniAppHostActivity0  exported=(default)  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniHost0
+com.tt.miniapphost.placeholder.MiniAppHostActivity1  exported=(default)  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniHost1
+com.tt.miniapphost.placeholder.MiniAppHostActivity2  exported=(default)  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniHost2
+com.tt.miniapphost.placeholder.MiniAppHostActivity3  exported=(default)  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniHost3
+com.tt.miniapphost.placeholder.MiniAppHostStackActivity0  exported=(default)  launchMode=singleTask
+com.tt.miniapphost.placeholder.MiniAppHostStackActivity1  exported=(default)  launchMode=singleTask
+com.tt.miniapphost.placeholder.MiniAppHostStackActivity2  exported=(default)  launchMode=singleTask
+com.tt.miniapphost.placeholder.MiniAppHostStackActivity3  exported=(default)  launchMode=singleTask
+com.tt.miniapphost.placeholder.MiniAppHostFloatStyleActivity0  exported=(default)  launchMode=singleTask
+com.tt.miniapphost.placeholder.MiniAppHostFloatStyleActivity1  exported=(default)  launchMode=singleTask
+com.tt.miniapphost.placeholder.MiniAppHostFloatStyleActivity2  exported=(default)  launchMode=singleTask
+com.tt.miniapphost.placeholder.MiniAppHostFloatStyleActivity3  exported=(default)  launchMode=singleTask
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsActivity0  exported=(default)  process=:miniappX  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniAppUIX0
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsActivity1  exported=(default)  process=:miniappX  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniAppUIX1
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsActivity2  exported=(default)  process=:miniappX  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniAppUIX2
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsActivity3  exported=(default)  process=:miniappX  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniAppUIX3
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTranslucentActivity0  exported=(default)  process=:miniappX  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniAppUIX0
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTranslucentActivity1  exported=(default)  process=:miniappX  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniAppUIX1
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTranslucentActivity2  exported=(default)  process=:miniappX  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniAppUIX2
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTranslucentActivity3  exported=(default)  process=:miniappX  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniAppUIX3
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsInHostStackActivity0  exported=(default)  process=:miniappX
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsInHostStackActivity1  exported=(default)  process=:miniappX
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsInHostStackActivity2  exported=(default)  process=:miniappX
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsInHostStackActivity3  exported=(default)  process=:miniappX
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTransInHostStackActivity0  exported=(default)  process=:miniappX
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTransInHostStackActivity1  exported=(default)  process=:miniappX
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTransInHostStackActivity2  exported=(default)  process=:miniappX
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTransInHostStackActivity3  exported=(default)  process=:miniappX
+com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXActivity0  exported=(default)  process=:miniappX  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.InteractGameUIX0
+com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXActivity1  exported=(default)  process=:miniappX  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.InteractGameUIX1
+com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXFloatStyleActivity0  exported=(default)  process=:miniappX  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.InteractGameUIX0
+com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXFloatStyleActivity1  exported=(default)  process=:miniappX  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.InteractGameUIX1
+com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXHostStackActivity0  exported=(default)  process=:miniappX  launchMode=singleTask
+com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXHostStackActivity1  exported=(default)  process=:miniappX  launchMode=singleTask
+com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXHostStackFloatActivity0  exported=(default)  process=:miniappX  launchMode=singleTask
+com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXHostStackFloatActivity1  exported=(default)  process=:miniappX  launchMode=singleTask
+com.bytedance.bdp.app.interactgame.placeholder.InteractHostProcessActivity0  exported=(default)  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.InteractGameHostUIX0
+com.bytedance.bdp.app.interactgame.placeholder.InteractHostProcessActivity1  exported=(default)  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.InteractGameHostUIX1
+com.bytedance.bdp.app.interactgame.placeholder.InteractHostProcessFloatActivity0  exported=(default)  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.InteractGameHostUIX0
+com.bytedance.bdp.app.interactgame.placeholder.InteractHostProcessFloatActivity1  exported=(default)  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.InteractGameHostUIX1
+com.bytedance.bdp.app.interactgame.placeholder.InteractHostStackProcessActivity0  exported=(default)  launchMode=singleTask
+com.bytedance.bdp.app.interactgame.placeholder.InteractHostStackProcessActivity1  exported=(default)  launchMode=singleTask
+com.bytedance.bdp.app.interactgame.placeholder.InteractHostStackProcessFloatActivity0  exported=(default)  launchMode=singleTask
+com.bytedance.bdp.app.interactgame.placeholder.InteractHostStackProcessFloatActivity1  exported=(default)  launchMode=singleTask
+com.bytedance.bdp.app.interactgame.placeholder.InteractFARActivity  exported=(default)
+com.tt.miniapp.base.file.document.AppbrandOpenDocumentActivity  exported=(default)
+com.tt.miniapp.map.AppbrandMapActivity  exported=(default)
+com.tt.miniapp.map.AppbrandChooseLocationActivity  exported=(default)  launchMode=singleTop
+com.tt.miniapp.permission.PermissionSettingActivity  exported=(default)
+com.tt.miniapp.permission.subpage.BaseSubPermissionSettingActivity  exported=(default)
+com.tt.miniapp.permission.subpage.LifeServicePermissionSettingActivity  exported=(default)
+com.tt.miniapp.permission.subpage.microapk.MicroApkSettingActivity  exported=(default)
+com.bytedance.bdp.app.miniapp.se.debug.ProjectSettingsActivity  exported=(default)
+com.bytedance.bdp.app.miniapp.se.debug.NetworkToolboxActivity  exported=(default)
+com.bytedance.bdp.app.miniapp.se.debug.SecurityDebugActivity  exported=(default)
+com.bytedance.bdp.app.miniapp.se.feedback.entrance.FAQActivity  exported=(default)  launchMode=singleTop
+com.bytedance.bdp.app.miniapp.se.permission.PrivacyAgreementActivity  exported=(default)  launchMode=singleTop
+com.tt.miniapp.backuppage.BackupPageActivity  exported=(default)  launchMode=singleTop
+com.tt.miniapp.about.AboutActivity  exported=(default)  launchMode=singleTop
+com.tt.miniapp.about.MicroAppSubjectInfoActivity  exported=(default)  launchMode=singleTop
+com.bytedance.bdp.app.miniapp.se.feedback.FeedbackRecordActivity  exported=(default)  process=:miniapp100  launchMode=singleInstance
+com.tt.miniapp.activity.OpenSchemaRelayActivity  exported=(default)
+com.tt.miniapp.activity.OpenSchemaHostStackRelayActivity  exported=(default)
+com.tt.miniapp.business.extra.launchapp.LaunchAppMiddleActivity  exported=(default)
+com.tt.miniapp.activity.MoveHostFrontActivity  exported=(default)
+com.bytedance.bdp.app.miniapp.se.facialverify.FacialVerifyProtocolActivity  exported=(default)
+com.tt.miniapp.activity.KeepActivity  exported=(default)
+com.bytedance.bdp.app.miniapp.se.facialverify.OnePixelFacialVerifyActivity  exported=(default)
+com.bytedance.bdp.app.miniapp.se.business.pay.OnePixelPayActivity  exported=(default)
+com.tt.miniapphost.ad.ipc.AdIpcActivity  exported=(default)
+com.tt.miniapp.activity.TTWebViewLoadingActivity  exported=(default)
+com.tt.miniapp.component.nativeview.rtc.MiniAppRtcActivity  exported=(default)
+com.tt.miniapp.debug.push.PushRoomDebugActivity  exported=(default)
+com.tt.miniapp.trust.TrustTransferActivity  exported=(default)
+com.bytedance.bdp.app.miniapp.se.easteregg.EasterEggActivity  exported=(default)  launchMode=singleTop
+com.minigame.merge.miniapphost.placeholder.MiniGameActivity0  exported=(default)  process=:minigame0  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI0
+com.minigame.merge.miniapphost.placeholder.MiniGameActivity1  exported=(default)  process=:minigame1  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI1
+com.minigame.merge.miniapphost.placeholder.MiniGameActivity2  exported=(default)  process=:minigame2  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI2
+com.minigame.merge.miniapphost.placeholder.MiniGameActivity3  exported=(default)  process=:minigame3  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI3
+com.minigame.merge.miniapphost.placeholder.MiniGameActivity4  exported=(default)  process=:minigame4  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI4
+com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleActivity0  exported=(default)  process=:minigame0  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI0
+com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleActivity1  exported=(default)  process=:minigame1  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI1
+com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleActivity2  exported=(default)  process=:minigame2  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI2
+com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleActivity3  exported=(default)  process=:minigame3  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI3
+com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleActivity4  exported=(default)  process=:minigame4  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI4
+com.minigame.merge.miniapphost.placeholder.MiniGameInHostStackActivity0  exported=(default)  process=:minigame0
+com.minigame.merge.miniapphost.placeholder.MiniGameInHostStackActivity1  exported=(default)  process=:minigame1
+com.minigame.merge.miniapphost.placeholder.MiniGameInHostStackActivity2  exported=(default)  process=:minigame2
+com.minigame.merge.miniapphost.placeholder.MiniGameInHostStackActivity3  exported=(default)  process=:minigame3
+com.minigame.merge.miniapphost.placeholder.MiniGameInHostStackActivity4  exported=(default)  process=:minigame4
+com.minigame.merge.miniapphost.placeholder.MiniGameTransparentInHostStackActivity0  exported=(default)  process=:minigame0
+com.minigame.merge.miniapphost.placeholder.MiniGameTransparentInHostStackActivity1  exported=(default)  process=:minigame1
+com.minigame.merge.miniapphost.placeholder.MiniGameTransparentInHostStackActivity2  exported=(default)  process=:minigame2
+com.minigame.merge.miniapphost.placeholder.MiniGameTransparentInHostStackActivity3  exported=(default)  process=:minigame3
+com.minigame.merge.miniapphost.placeholder.MiniGameTransparentInHostStackActivity4  exported=(default)  process=:minigame4
+com.minigame.merge.miniapphost.placeholder.MiniGameTransparentLandscapeInHostStackActivity0  exported=(default)  process=:minigame0
+com.minigame.merge.miniapphost.placeholder.MiniGameTransparentLandscapeInHostStackActivity1  exported=(default)  process=:minigame1
+com.minigame.merge.miniapphost.placeholder.MiniGameTransparentLandscapeInHostStackActivity2  exported=(default)  process=:minigame2
+com.minigame.merge.miniapphost.placeholder.MiniGameTransparentLandscapeInHostStackActivity3  exported=(default)  process=:minigame3
+com.minigame.merge.miniapphost.placeholder.MiniGameTransparentLandscapeInHostStackActivity4  exported=(default)  process=:minigame4
+com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity0  exported=(default)  process=:minigame0
+com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity1  exported=(default)  process=:minigame1
+com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity2  exported=(default)  process=:minigame2
+com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity3  exported=(default)  process=:minigame3
+com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity4  exported=(default)  process=:minigame4
+com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessActivity0  exported=(default)  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameHostUI0
+com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessActivity1  exported=(default)  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameHostUI1
+com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessFloatStyleActivity0  exported=(default)  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameHostUI0
+com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessFloatStyleActivity1  exported=(default)  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameHostUI1
+com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessHostStackActivity0  exported=(default)
+com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessHostStackActivity1  exported=(default)
+com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessFloatStyleHostStackActivity0  exported=(default)
+com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessFloatStyleHostStackActivity1  exported=(default)
+com.minigame.merge.miniapp.chooser.PickerActivity  exported=(default)
+com.minigame.merge.miniapp.chooser.PreviewActivity  exported=(default)
+com.minigame.merge.miniapp.document.AppbrandOpenDocumentActivity  exported=(default)
+com.minigame.merge.miniapp.map.AppbrandMapActivity  exported=(default)
+com.minigame.merge.miniapp.map.AppbrandChooseLocationActivity  exported=(default)  launchMode=singleTop
+com.minigame.merge.miniapp.permission.PermissionSettingActivity  exported=(default)
+com.minigame.merge.miniapp.settings.ProjectSettingsActivity  exported=(default)
+com.minigame.merge.miniapp.feedback.entrance.FAQActivity  exported=(default)
+com.minigame.merge.miniapp.about.AboutActivity  exported=(default)  launchMode=singleTop
+com.minigame.merge.miniapp.feedback.FeedbackRecordActivity  exported=(default)  process=:minigame100  launchMode=singleInstance
+com.minigame.merge.miniapp.activity.OpenSchemaRelayActivity  exported=(default)
+com.minigame.merge.miniapp.activity.OpenSchemaHostStackRelayActivity  exported=(default)
+com.minigame.merge.miniapp.business.extra.launchapp.LaunchAppMiddleActivity  exported=(default)
+com.minigame.merge.miniapp.activity.MoveHostFrontActivity  exported=(default)
+com.minigame.merge.miniapp.facialverify.FacialVerifyProtocolActivity  exported=(default)
+com.minigame.merge.miniapp.subscribe.SubscriptionSettingsActivity  exported=(default)
+com.minigame.merge.miniapp.activity.KeepActivity  exported=(default)
+com.minigame.merge.miniapp.facialverify.OnePixelFacialVerifyActivity  exported=(default)
+com.minigame.merge.miniapp.business.pay.OnePixelPayActivity  exported=(default)
+com.minigame.merge.miniapphost.ad.ipc.AdIpcActivity  exported=(default)
+com.bytedance.minigame.bdpplatform.service.image.PreviewImageActivity  exported=(default)
+com.bytedance.minigame.appbase.view.ViewWindowActivity  exported=(default)
+com.bytedance.minigame.appbase.media.chooser.BdpMediaPickActivity  exported=(default)
+com.minigame.merge.miniapp.debugv2.push.PushRoomDebugActivity  exported=(default)
+com.epicgames.ue4.SplashActivity  exported=(default)  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.UcAppUI0
+com.bytedance.stark.StarkPlayerActivity  exported=(default)  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.UcAppUI0
+com.bytedance.bdp.unitycontainer.download.StarkNotification  exported=(default)  process=:minigame204  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.UcAppUI4
+com.bytedance.bdp.app.miniapp.lynx.view.ui.MiniAppBulletContainerActivity  exported=false
+com.bytedance.minigame.merge.appbase.media.chooser.BdpMediaPickActivity  exported=(default)
+com.ss.android.ad.applinksdk.core.activity.TTDelegateActivity  exported=(default)
+com.bytedance.awemeopen.apps.framework.report.WebReportActivity  exported=(default)
+com.bytedance.awemeopen.apps.framework.feed.home.AosHomeFeedActivity  exported=(default)
+com.bytedance.awemeopen.apps.framework.landscape.VideoLandscapeActivity  exported=(default)
+com.bytedance.awemeopen.apps.framework.profile.AosUserProfileActivity  exported=(default)
+com.bytedance.awemeopen.apps.framework.collect.AosUserCollectActivity  exported=(default)
+com.bytedance.awemeopen.apps.framework.feed.collect.AosUserCollectFeedActivity  exported=(default)
+com.bytedance.awemeopen.apps.framework.feed.profile.AosUserProfileFeedActivity  exported=(default)
+com.bytedance.awemeopen.apps.framework.story.profile.StoryProfileFeedActivity  exported=(default)
+com.bytedance.awemeopen.apps.framework.feed.mix.MixAwemeFeedActivity  exported=(default)
+com.bytedance.awemeopen.infra.plugs.fresco.PreviewImageFrescoActivity  exported=(default)
+com.android.ttcjpaysdk.integrated.counter.activity.IntegratedCounterActivity  exported=(default)
+com.android.ttcjpaysdk.integrated.counter.activity.CJPayCounterActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.ttcjpayactivity.TTCJPayTransActivity  exported=(default)
+com.android.ttcjpaysdk.multiprocess.CJPayMainProcessActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.base.auth.activity.CJPayRealNameAuthActivity  exported=(default)
+com.android.ttcjpaysdk.base.container.ui.PayFullActivity  exported=(default)
+com.ss.android.caijing.cjpay.env.permission.PermissionHandlerActivity  exported=(default)
+com.android.ttcjpaysdk.base.h5.CJPayH5Activity  exported=(default)
+com.android.ttcjpaysdk.kmp.unify_counter.ui.UnifyCounterActivity  exported=(default)
+com.android.ttcjpaysdk.kmp.demo.CJKmpDemoActivity  exported=(default)
+com.android.ttcjpaysdk.kmp.demo.CJKmpDialogDemoActivity  exported=(default)
+com.android.ttcjpaysdk.kmp.transport.ui.CJTransportContainerActivity  exported=(default)  launchMode=singleTask
+com.android.ttcjpaysdk.kmp.demo.CJTransportDemoActivity  exported=(default)
+com.android.ttcjpaysdk.base.annie.CJPayBankSignH5Activity  exported=(default)
+com.android.ttcjpaysdk.base.h5.CJPayChooseMediaCallBackActivity  exported=(default)
+com.android.ttcjpaysdk.verify.activity.DyVerifyActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.verify.activity.DyStepUpIFrameActivity  exported=(default)
+com.android.ttcjpaysdk.ocr.activity.CJPayOCRIDCardActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.ocr.activity.CJPayOCRIDCardOptActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.ocr.activity.CJPayOCRBankCardActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.ocr.activity.CJPayOCRIdentityActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.ocr.activity.CJPayOCRPassportActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.largeamount.ui.CJPayLargeAmountActivity  exported=(default)
+com.android.ttcjpaysdk.base.ui.dialog.CJPayLynxStandardKeepActivity  exported=(default)
+com.android.ttcjpaysdk.thirdparty.agreement.activity.CJPayAgreementActivity  exported=(default)
+com.android.ttcjpaysdk.thirdparty.balancerecharge.activity.CJPayRechargeActivity  exported=(default)  launchMode=singleTask
+com.android.ttcjpaysdk.thirdparty.balancewithdraw.activity.CJPayWithdrawActivity  exported=(default)  launchMode=singleTask
+com.android.ttcjpaysdk.thirdparty.activity.CJPayLimitErrorActivity  exported=(default)  launchMode=singleTask
+com.android.ttcjpaysdk.thirdparty.activity.CJPayH5ActivateActivity  exported=(default)
+com.android.ttcjpaysdk.bindcard.base.ui.SetPwdActivity  exported=(default)
+com.android.ttcjpaysdk.bindcard.base.pay.CJPayNewCardActivity  exported=(default)
+com.android.ttcjpaysdk.bindcard.base.ui.CJPaySmsCodeCheckActivity  exported=(default)
+com.android.ttcjpaysdk.bindcard.base.ui.activity.AllBankSelectActivity  exported=(default)
+com.android.ttcjpaysdk.thirdparty.front.cardlist.activity.CJPayFrontCardListMethodActivity  exported=(default)
+com.android.ttcjpaysdk.thirdparty.front.mybankcard.activity.CJPayBankCardActivity  exported=(default)
+com.android.ttcjpaysdk.thirdparty.front.mybankcard.activity.CJPayBankCardDetailActivity  exported=(default)
+com.android.ttcjpaysdk.thirdparty.front.mybankcard.activity.CJPayAllBankCardActivity  exported=(default)
+com.android.ttcjpaysdk.bdpay.bindcard.normal.ui.activity.CJPayCardBinActivity  exported=(default)
+com.android.ttcjpaysdk.bdpay.bindcard.normal.ui.activity.CJPayFourElementsSafeActivity  exported=(default)
+com.android.ttcjpaysdk.bdpay.bindcard.normal.ui.activity.CJPayIDSelectorActivity  exported=(default)
+com.android.ttcjpaysdk.bdpay.bindcard.normal.ui.activity.CJPayIndependentMainActivity  exported=(default)
+com.android.ttcjpaysdk.bindcard.quickbind.ui.SelectBankCardType2Activity  exported=(default)
+com.android.ttcjpaysdk.bindcard.quickbind.ui.TwoElementAuth3Activity  exported=(default)
+com.android.ttcjpaysdk.bindcard.quickbind.ui.SmsFullPageActivity  exported=(default)
+com.android.ttcjpaysdk.bindcard.unionpay.ui.UnionPayTwoElementsActivity  exported=(default)
+com.android.ttcjpaysdk.bindcard.unionpay.ui.UnionPayAuthActivity  exported=(default)
+com.android.ttcjpaysdk.bindcard.unionpay.ui.UnionPayBindCardActivity  exported=(default)
+com.android.ttcjpaysdk.thirdparty.counter.activity.CJPayCheckoutCounterActivity  exported=(default)  launchMode=singleTask
+com.android.ttcjpaysdk.bdpay.counter.outer.CJPayOuterCounterActivity  exported=(default)
+com.android.ttcjpaysdk.bdpay.counter.outer.NewOuterCounterActivity  exported=(default)
+com.android.ttcjpaysdk.facelive.view.CJPayFaceLiveSignActivity  exported=(default)
+com.android.ttcjpaysdk.facelive.view.CJPayFaceGuideActivity  exported=(default)
+com.android.ttcjpaysdk.facelive.view.CJPayFaceTransferActivity  exported=(default)
+com.android.ttcjpaysdk.thirdparty.fingerprint.CJPayInputPasswordActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.thirdparty.front.counter.activity.CJPayFrontETCounterActivity  exported=(default)
+com.android.ttcjpaysdk.thirdparty.front.counter.activity.CJPayFrontStandardCounterActivity  exported=(default)
+com.android.ttcjpaysdk.thirdparty.front.counter.activity.CJPayIncomeLynxOpenAccountActivity  exported=(default)
+com.android.ttcjpaysdk.thirdparty.front.counter.dypay.activity.DyPayETActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.thirdparty.front.counter.dypay.activity.DyPayStandardActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.bdpay.outer.authorize.ui.activity.CJPayOuterAuthorizeActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.thirdparty.front.counter.directbank.DirectBankActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.bdpay.paymentmethod.ui.PaymentMethodActivity  exported=(default)
+com.android.ttcjpaysdk.bdpay.paymentmethod.std.ui.StdPaymentMethodActivity  exported=(default)
+com.android.ttcjpaysdk.bdpay.security.loading.view.CJPaySecurityLoadingActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.bdpay.sign.view.SignOnlyActivity  exported=(default)
+com.android.ttcjpaysdk.thirdparty.supplementarysign.activity.CJPaySSUpdateCardInfoActivity  exported=(default)
+com.android.ttcjpaysdk.thirdparty.supplementarysign.activity.CJPaySSSmsVerifyActivity  exported=(default)
+com.android.ttcjpaysdk.thirdparty.supplementarysign.activity.CJPaySSAgreementActivity  exported=(default)
+com.android.ttcjpaysdk.fastpay.activity.FastPayActivity  exported=(default)  launchMode=singleTask
+com.android.ttcjpaysdk.superpay.SuperPayVerifyActivity  exported=(default)  launchMode=singleTask
+com.android.ttcjpaysdk.superpay.SuperPayAgainActivity  exported=(default)  launchMode=singleTask
+com.android.ttcjpaysdk.outer.pay.view.OuterPayDefaultActivity  exported=(default)
+com.android.ttcjpaysdk.outer.pay.view.OuterPayLoginContainerActivity  exported=(default)
+com.android.ttcjpaysdk.integrated.sign.counter.activity.SignCounterActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.cybs.ui.StepUpIFrameActivity  exported=(default)
+com.android.ttcjpaysdk.base.alipay.AliPayH5Activity  exported=(default)
+com.android.ttcjpaysdk.base.h5.ui.LynxActivity  exported=(default)
+com.bytedance.caijing.sdk.biz.trip.CJTripActivity  exported=(default)
+com.android.ttcjpaysdk.ocr.activity.CJPayOCRActivity  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.ocr.activity.CJPayOCROptionActivityV2  exported=(default)  launchMode=singleTop
+com.android.ttcjpaysdk.ocr.view.CJOcrTransferActivity  exported=(default)
+com.zhihu.matisse.ui.MatisseActivity  exported=(default)
+com.zhihu.matisse.internal.ui.AlbumPreviewActivity  exported=(default)
+com.zhihu.matisse.internal.ui.SelectedPreviewActivity  exported=(default)
+com.bytedance.timon.permission_keeper.activity.TimonPermissionManagerActivity  exported=false
+com.bytedance.timon.permission_keeper.activity.RequestPermissionActivity  exported=false
+com.bytedance.lynx.webview.internal.TTWebSDKDebug  exported=(default)  launchMode=singleTask
+com.bytedance.lynx.webview.internal.SwitchValuesActivity  exported=(default)  launchMode=singleTask
+com.minigame.miniapphost.ad.ipc.AdIpcActivity  exported=(default)
+com.bytedance.minigame.service.plug.image.picasso.PreviewImageActivity  exported=(default)
+com.bytedance.minigame.service.plug.image.fresco.PreviewImageFrescoActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.GifPermissionBootActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.GifPermissionDynamicActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.GifPermissionToastActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.HwBackHelperActivity  exported=(default)  launchMode=singleTask
+com.bytedance.android.push.permission.boot.component.GoogleBackHelperActivity  exported=(default)  launchMode=singleTask
+com.bytedance.android.push.permission.boot.component.BusinessBSysActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.BusinessTSysActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.BusinessTstSysActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.BusinessMockDialogActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.business.BusinessTaskBottomActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.business.BusinessInWindowActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.GoogleTstSysActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.ResolveGoogleToastHideActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.GoogleBottomSysActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.GoogleTopSysActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.GoogleNotificationPermissionRequestActivity  exported=(default)  launchMode=singleInstance
+com.bytedance.android.push.permission.boot.component.InAppWindowBottomActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.InAppWindowTopActivityForExit  exported=(default)
+com.bytedance.android.push.permission.boot.component.InAppWindowTopActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.SettingsPagePermissionDialogTopMaskActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.SettingsPagePermissionDialogBottomMaskActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.SettingsPagePermissionDialogBottomActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.ResolveSettingPageToastHideActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.syspop.SyspopInWindowActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.syspop.SyspopTaskBottomActivity  exported=(default)
+com.bytedance.android.push.permission.boot.component.syspop.SyspopFreeFormScaleProbeActivity  exported=(default)
+com.ss.android.deviceregister.AActivity  exported=(default)
+com.bytedance.sdk.account.platform.cninternetid.CNInternetIdEntryActivity  exported=true  launchMode=singleTask
+com.bytedance.sdk.account.twiceverify.TwiceVerifyActivity  exported=false
+com.bytedance.accountseal.view.BdAccountSealActivity  exported=(default)
+com.bytedance.bdturing.twiceverify.TwiceVerifyWebActivity  exported=false  launchMode=singleTop
+com.bytedance.bdturing.twiceverify.TwiceVerifyWebActivityV2  exported=false  launchMode=singleTop
+com.bytedance.bdturing.BdTuringVerifyActivity  exported=false
+com.bytedance.bdturing.BdTuringWebLiveActivity  exported=false
+com.bytedance.bdturing.BdTuringQaSmsVerifyActivity  exported=false
+com.bytedance.bdturing.identityverify.IdentityDialogActivity  exported=false
+com.bytedance.bdturing.livedetect.TuringLiveDetectActivity  exported=false
+com.bytedance.bdturing.livedetect.TuringLivePTYActivity  exported=false
+com.bytedance.bdturing.livedetect.TuringLiveByteNNActivity  exported=false
+com.bytedance.bdturing.livedetect.TuringLiveDetectGuideActivity  exported=false
+com.bytedance.bdturing.livedetect.TuringLiveDetectWebActivity  exported=false
+com.bytedance.bdturing.comonui.VerifyConfirmDialogActivity  exported=false
+com.bytedance.bdturing.comonui.CommonWebActivity  exported=false  launchMode=singleTop
+com.minigame.miniapphost.placeholder.MiniGameActivity0  exported=(default)  process=:minigame0  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI0
+com.minigame.miniapphost.placeholder.MiniGameActivity1  exported=(default)  process=:minigame1  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI1
+com.minigame.miniapphost.placeholder.MiniGameActivity2  exported=(default)  process=:minigame2  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI2
+com.minigame.miniapphost.placeholder.MiniGameActivity3  exported=(default)  process=:minigame3  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI3
+com.minigame.miniapphost.placeholder.MiniGameActivity4  exported=(default)  process=:minigame4  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI4
+com.minigame.miniapphost.placeholder.MiniGameFloatStyleActivity0  exported=(default)  process=:minigame0  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI0
+com.minigame.miniapphost.placeholder.MiniGameFloatStyleActivity1  exported=(default)  process=:minigame1  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI1
+com.minigame.miniapphost.placeholder.MiniGameFloatStyleActivity2  exported=(default)  process=:minigame2  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI2
+com.minigame.miniapphost.placeholder.MiniGameFloatStyleActivity3  exported=(default)  process=:minigame3  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI3
+com.minigame.miniapphost.placeholder.MiniGameFloatStyleActivity4  exported=(default)  process=:minigame4  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.MiniGameUI4
+com.minigame.miniapphost.placeholder.MiniGameInHostStackActivity0  exported=(default)  process=:minigame0
+com.minigame.miniapphost.placeholder.MiniGameInHostStackActivity1  exported=(default)  process=:minigame1
+com.minigame.miniapphost.placeholder.MiniGameInHostStackActivity2  exported=(default)  process=:minigame2
+com.minigame.miniapphost.placeholder.MiniGameInHostStackActivity3  exported=(default)  process=:minigame3
+com.minigame.miniapphost.placeholder.MiniGameInHostStackActivity4  exported=(default)  process=:minigame4
+com.minigame.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity0  exported=(default)  process=:minigame0
+com.minigame.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity1  exported=(default)  process=:minigame1
+com.minigame.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity2  exported=(default)  process=:minigame2
+com.minigame.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity3  exported=(default)  process=:minigame3
+com.minigame.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity4  exported=(default)  process=:minigame4
+com.minigame.miniapp.chooser.PickerActivity  exported=(default)
+com.minigame.miniapp.chooser.PreviewActivity  exported=(default)
+com.minigame.miniapp.document.AppbrandOpenDocumentActivity  exported=(default)
+com.minigame.miniapp.map.AppbrandMapActivity  exported=(default)
+com.minigame.miniapp.map.AppbrandChooseLocationActivity  exported=(default)  launchMode=singleTop
+com.minigame.miniapp.permission.PermissionSettingActivity  exported=(default)
+com.minigame.miniapp.settings.ProjectSettingsActivity  exported=(default)
+com.minigame.miniapp.feedback.entrance.FAQActivity  exported=(default)
+com.minigame.miniapp.about.AboutActivity  exported=(default)  launchMode=singleTop
+com.minigame.miniapp.about.MicroAppSubjectInfoActivity  exported=(default)  launchMode=singleTop
+com.minigame.miniapp.feedback.FeedbackRecordActivity  exported=(default)  process=:minigame100  launchMode=singleInstance
+com.minigame.miniapp.activity.OpenSchemaRelayActivity  exported=(default)
+com.minigame.miniapp.activity.OpenSchemaHostStackRelayActivity  exported=(default)
+com.minigame.miniapp.business.extra.launchapp.LaunchAppMiddleActivity  exported=(default)
+com.minigame.miniapp.activity.MoveHostFrontActivity  exported=(default)
+com.minigame.miniapp.facialverify.FacialVerifyProtocolActivity  exported=(default)
+com.minigame.miniapp.subscribe.SubscriptionSettingsActivity  exported=(default)
+com.minigame.miniapp.activity.KeepActivity  exported=(default)
+com.bytedance.minigame.appbase.service.protocol.verify.OnePixelFacialVerifyActivity  exported=(default)
+com.minigame.miniapp.business.pay.OnePixelPayActivity  exported=(default)
+com.minigame.miniapp.debugv2.push.PushRoomDebugActivity  exported=(default)
+com.unity3d.player.UCPlayerActivity0  exported=(default)  process=:minigame200  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.UcAppUI0
+com.unity3d.player.UCPlayerActivity1  exported=(default)  process=:minigame201  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.UcAppUI1
+com.unity3d.player.UCPlayerActivity2  exported=(default)  process=:minigame202  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.UcAppUI2
+com.unity3d.player.UCPlayerActivity3  exported=(default)  process=:minigame203  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.UcAppUI3
+com.bytedance.bdp.unitycontainer.launch.UCLaunchActivity0  exported=(default)  process=:minigame200  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.UcAppUI0
+com.bytedance.bdp.unitycontainer.launch.UCLaunchActivity1  exported=(default)  process=:minigame201  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.UcAppUI1
+com.bytedance.bdp.unitycontainer.launch.UCLaunchActivity2  exported=(default)  process=:minigame202  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.UcAppUI2
+com.bytedance.bdp.unitycontainer.launch.UCLaunchActivity3  exported=(default)  process=:minigame203  launchMode=singleTask  taskAffinity=com.dragon.read.oversea.gp.UcAppUI3
+com.ss.android.ShowDialogActivity  exported=(default)
+com.bytedance.sdk.open.aweme.mobile_auth.ui.DouYinAssociatedAuthActivity  exported=(default)
+com.bytedance.sdk.open.aweme.mobile_auth.webview.WebViewActivity  exported=(default)
+com.bytedance.sdk.open.aweme.mobile_auth.ui.DouYinMobileAuthActivity  exported=(default)
+com.bytedance.push.notification.PushActivity  exported=true  launchMode=singleTask
+com.bytedance.push.notification.PassThoughActivity  exported=false  launchMode=singleTask
+com.bytedance.push.alliance.partner.Activity21  exported=true  process=:smp  taskAffinity=com.dragon.read.oversea.gp.taskAffinity
+com.bytedance.push.alliance.partner.Activity22  exported=true  process=:smp  taskAffinity=com.dragon.read.oversea.gp.taskAffinity
+com.bytedance.push.alliance.partner.Activity23  exported=true  process=:smp  taskAffinity=com.dragon.read.oversea.gp.taskAffinity
+com.bytedance.depths.component.PushActionButtonActivity  exported=true  process=:smp  taskAffinity=com.dragon.read.oversea.gp.taskAffinity
+com.bytedance.notification.activity.BannerActivity  exported=(default)  launchMode=singleInstance  taskAffinity=com.dragon.read.oversea.gp.push.banner
+com.bytedance.notification.activity.SmpBannerActivity  exported=(default)  process=:smp  launchMode=singleInstance  taskAffinity=com.dragon.read.oversea.gp.push.banner
+com.bytedance.notification.activity.PushBannerActivity  exported=(default)  process=:push  launchMode=singleInstance  taskAffinity=com.dragon.read.oversea.gp.push.banner
+androidx.glance.appwidget.action.ActionTrampolineActivity  exported=false
+androidx.glance.appwidget.action.InvisibleActionTrampolineActivity  exported=false  launchMode=singleInstance  taskAffinity=androidx.glance.appwidget.ListAdapterCallbackTrampoline
+com.bytedance.sdk.open.douyin.ui.DouYinWebAuthorizeActivity  exported=(default)
+com.bytedance.sdk.open.douyin.impl.openapp.startapp.DouYinSDKEntryActivity  exported=true
+com.bytedance.bdinstall.migrate.MigrateDetectorActivity  exported=(default)
+com.bytedance.praisedialoglib.ui.PraiseDialogActivity  exported=(default)  launchMode=singleTask
+com.vivo.push.sdk.LinkProxyClientActivity  exported=false
+com.bytedance.sdk.account.open.tt.impl.TTWebAuthorizeActivity  exported=(default)
+com.huawei.hms.support.api.push.TransActivity  exported=false
+com.xiaomi.mipush.sdk.NotificationClickedActivity  exported=true  launchMode=singleInstance
+com.huawei.hms.activity.BridgeActivity  exported=false
+com.huawei.hms.activity.EnableServiceActivity  exported=false

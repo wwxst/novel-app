@@ -1,0 +1,35 @@
+
+===== mapping t_recent_book_read_progress =====
+===== mapping t_chapter_read_progress =====
+===== real_consume t_recent_book_read_progress =====
+{"create_timestamp_ms":1795417867701,"book_id":"7276384138653862966","chapter_id":"7276663560427471412","chapter_index":0,"chapter_title":"第1章 戏鬼回家","page_index":2,"total_chapter_count_progress_rate":0.0005186722264625132,"book_type":"READ","ms_timestamp":1795417867688,"short_story_pager_progress_rate":0.00009999999747378752,"paragraph_id":5,"line_in_paragraph_offset":0,"start_container_index":5,"start_element_index":0,"start_element_offset":0,"genre_type":"NOVEL","tone_id":-1,"chapter_recent_read_progress_rate":"0","chapter_show_read_progress_rate":"0","book_page_progress":0,"update_state":0,"channel_id":0,"cur_channel_id":0,"duration":0,"start_time":0}
+===== order\ from reader_font_config order by \order\ limit 6 =====
+file:///D:/Develop/Projects/novel-app/research/reverse-engineering/raw-ls/q.mjs:17
+  const stmt = db.prepare(sql);
+                  ^
+System.Management.Automation.RemoteException
+Error: unrecognized token: """
+    at file:///D:/Develop/Projects/novel-app/research/reverse-engineering/raw-ls/q.mjs:17:19
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  code: 'ERR_SQLITE_ERROR',
+  errcode: 1,
+  errstr: 'SQL logic error'
+}
+System.Management.Automation.RemoteException
+Node.js v24.20.0
+===== font count =====
+{"c":49}
+===== reading_db_0 room identity =====
+{"identity_hash":"e6c9e5717201f68bc2bd034155f00e9c"}
+===== reader_db_0 room identity =====
+{"identity_hash":"dced37b430ab9ba227cd3cf572836255"}
+===== reader_progress room identity =====
+{"identity_hash":"e5c21a98a894efceb2e80412b724ee70"}
+===== bookshelf room identity =====
+{"identity_hash":"4ed56eb05ee9ec9ee32be12db0d9e4aa"}
+===== community room identity =====
+{"identity_hash":"0d0b6b090167855d3aa241307a959084"}
+===== sqlite_sequence =====
+{"name":"t_reading_time","seq":1}

@@ -1,0 +1,36 @@
+﻿IMG: research\screenshots\original\022-reader-page\screen.png
+## rowscan y0-300 th6
+y=78	delta=6.2	mean=#E5E0CB
+y=148	delta=6.4	mean=#DFDAC5
+y=152	delta=8.3	mean=#CEC9B5
+y=153	delta=15.3	mean=#BFBAA6
+y=154	delta=18.0	mean=#ADA894
+y=159	delta=8.5	mean=#AEAA96
+y=160	delta=8.9	mean=#B7B39F
+y=161	delta=8.6	mean=#C0BBA7
+y=165	delta=6.7	mean=#B9B5A1
+y=167	delta=7.8	mean=#ADA895
+y=168	delta=7.5	mean=#A6A18E
+y=172	delta=9.2	mean=#A9A491
+y=175	delta=14.1	mean=#B9B4A0
+y=177	delta=6.7	mean=#C2BDA9
+y=179	delta=11.7	mean=#B1AC98
+y=185	delta=7.9	mean=#B9B4A0
+y=196	delta=8.3	mean=#C2BDA9
+y=199	delta=8.5	mean=#B8B4A0
+y=206	delta=10.0	mean=#B9B5A1
+y=209	delta=8.6	mean=#C9C4B0
+y=211	delta=7.2	mean=#D6D1BC
+y=213	delta=9.2	mean=#E5E0CB
+## rowscan y2250-2400 th4
+y=2366	delta=4.8	mean=#E7E2CD
+## colscan x0-200 th6
+x=120	delta=7.2	mean=#DED9C4
+x=194	delta=6.5	mean=#D7D2BE
+x=197	delta=6.2	mean=#C9C4B0
+## points
+540,100	#E8E3CE
+540,1200	#E8E3CE
+65,900	#E8E3CE
+540,2330	#E8E3CE
+540,120	#E8E3CE

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  设计 Token · 颜色（T05）
+  依据 design-spec/original/visual-spec.md §1/§1.1 与 research/apk-analysis/design-tokens.md §2/§3。
+  规则：颜色只在 :core:ui 定义；feature 不得新增同名资源（ARCHITECTURE.md §5）。
+-->
+<resources>
+    <!-- ===== 全局（visual-spec §1） ===== -->
+    <color name="token_bg_page">#F6F6F6</color>
+    <color name="token_bg_card">#FFFFFF</color>
+    <color name="token_text_primary">#000000</color>
+    <color name="token_text_secondary">#999999</color>
+    <color name="token_text_tertiary">#B3B3B3</color>
+    <color name="token_brand_orange">#FA6725</color>
+    <color name="token_brand_orange_10">#1AFA6725</color>
+    <color name="token_brand_gold">#D7A461</color>
+    <color name="token_gold_number_1">#DCAD6D</color>
+    <color name="token_badge_hot">#F64623</color>
+    <color name="token_badge_hot_text">#FFFFFF</color>
+    <color name="token_search_bg">#FFFFFF</color>
+    <color name="token_search_pill_bg">#F7F7F7</color>
+    <color name="token_search_ai_banner">#F3F1FE</color>
+    <color name="token_banner_login">#F3F4EC</color>
+    <color name="token_rank_top">#FAF5F2</color>
+    <color name="token_rank_title_ink">#592D00</color>
+    <color name="token_rank_sidebar_bg">#FAFAFA</color>
+    <color name="token_divider">#0F000000</color>
+    <color name="token_overlay_scrim">#59000000</color>
+
+    <!-- ===== 阅读器纸色 7 档（reader-spec §4.1） ===== -->
+    <color name="token_reader_bg_white">#F6F6F6</color>
+    <color name="token_reader_bg_yellow">#E8E3CE</color>
+    <color name="token_reader_bg_green">#E4F0D8</color>
+    <color name="token_reader_bg_blue">#D8E4F0</color>
+    <color name="token_reader_bg_black1">#0E0E0E</color>
+    <color name="token_reader_bg_black2">#1A1A1A</color>
+    <color name="token_reader_bg_black3">#262626</color>
+
+    <!-- ===== 阅读器正文/次要文字色（reader-spec §4.1） ===== -->
+    <color name="token_reader_text_white">#000000</color>
+    <color name="token_reader_text_yellow">#141000</color>
+    <color name="token_reader_text_green">#000000</color>
+    <color name="token_reader_text_blue">#000000</color>
+    <color name="token_reader_text_black1">#B7B7B7</color>
+    <color name="token_reader_text_black2">#808080</color>
+    <color name="token_reader_text_black3">#8C8C8C</color>
+    <color name="token_reader_text_secondary_yellow">#938E7C</color>
+
+    <!-- ===== 阅读器高亮/选中（design-tokens §3） ===== -->
+    <color name="token_reader_highlight_white">#FA6725</color>
+    <color name="token_reader_highlight_yellow">#CC8114</color>
+    <color name="token_reader_highlight_green">#65992E</color>
+    <color name="token_reader_highlight_blue">#3D85CC</color>
+    <color name="token_reader_highlight_black">#99FA6725</color>
+
+    <!-- ===== 阅读器控件底（实测米黄主题） ===== -->
+    <color name="token_reader_menu_bg_yellow">#E8E3CE</color>
+    <color name="token_reader_track">#DAD6C1</color>
+    <color name="token_reader_pill_bg">#DAD6C1</color>
+    <color name="token_reader_card_yellow">#FAF2DE</color>
+</resources>

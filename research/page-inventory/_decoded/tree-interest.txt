@@ -1,0 +1,34 @@
+FrameLayout  [0,0][720,1280]
+  FrameLayout  [0,0][720,1280]
+    FrameLayout #android:id/content [0,0][720,1280] {click}
+      ViewGroup #swipeBackLayout [0,136][720,1280]
+        FrameLayout #content_view [0,136][720,1280]
+          ViewGroup  [0,136][720,1280]
+            ImageView #iv_top_bg [0,136][720,456]
+            ImageView #btn_close [32,168][80,216] {click}
+            TextView #tv_title [60,248][660,313] "选择你感兴趣的类型"
+            TextView #tv_content [60,317][660,359] "为你推荐更优质的内容"
+            View #shadow_view [0,1072][720,1104]
+            View #shadow_view_bottom_margin [0,1104][720,1152]
+            GridView #recycler_view [60,407][660,1152] {scroll}
+              ViewGroup  [76,407][644,539] {click}
+                ImageView #iv_icon [116,453][156,493]
+                TextView #tv_genre_name [180,449][556,497] "女生小说"
+                ImageView #iv_select_status [572,457][604,489]
+              ViewGroup  [76,563][644,695] {click}
+                ImageView #iv_icon [116,609][156,649]
+                TextView #tv_genre_name [180,605][556,653] "男生小说"
+                ImageView #iv_select_status [572,613][604,645]
+              ViewGroup  [76,719][644,851] {click}
+                ImageView #iv_icon [116,765][156,805]
+                TextView #tv_genre_name [180,761][556,809] "短剧影视"
+                ImageView #iv_select_status [572,769][604,801]
+              ViewGroup  [76,875][644,1007] {click}
+                ImageView #iv_icon [116,921][156,961]
+                TextView #tv_genre_name [180,917][556,965] "经典出版"
+                ImageView #iv_select_status [572,925][604,957]
+              ViewGroup  [76,1031][644,1152] {click}
+                ImageView #iv_icon [116,1077][156,1117]
+                TextView #tv_genre_name [180,1073][556,1121] "真人讲书"
+                ImageView #iv_select_status [572,1081][604,1113]
+            TextView #btn_confirm [96,1152][624,1248] "我选好了" {click}

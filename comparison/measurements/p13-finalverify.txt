@@ -1,0 +1,160 @@
+# P13 / task-32 最终独立复核指标原文（fv3，2026-11-23 19:39–20:00 +08:00）
+# APK: implementation/android/app/build/outputs/apk/debug/app-debug.apk
+#      8,259,817 B  SHA-256 F221CD6120694A5C73B511A6D6DACDD25A49ADE62A60FBE5417FEE69EACEAE84
+#      任务书声明值一致；设备内 /data/local/tmp/novel-fv3.apk sha256sum 同值
+# 设备: MuMu Android 15 (YOK-AN10) / 1080x2400 @420dpi (override) / font_scale 1.0 / 通道 MuMuManager sh -v 0 (root)
+# 安装: host python -m http.server 8000 -> guest busybox wget http://10.0.2.2:8000/app-debug.apk
+#       -> pm install -r -t /data/local/tmp/novel-fv3.apk -> Success: streamed 8259817 bytes
+#       -> pm clear com.example.novelreplica -> COLD 385ms（前置门禁后复测 COLD 271/273/288ms）
+# 设备锁: node tools/device-lock.mjs acquire --owner fv3 --ttl 1200（中途续期一次）-> 结束 release
+
+=== A. 安装/包一致性 ===
+host  APK sha256 = f221cd6120694a5c73b511a6d6dacdd25a49ade62a60fbe5417fee69eaceae84
+guest APK sha256 = f221cd6120694a5c73b511a6d6dacdd25a49ade62a60fbe5417fee69eaceae84
+pm install       = Success: streamed 8259817 bytes
+pm clear         = Success
+冷启动           = LaunchState: COLD / TotalTime 385ms (首次) / 271ms、288ms（复测）
+
+=== B. imgdiff 原文（python tools/imgdiff.py diff <orig> <replica> <out>；PIL/numpy 用 DSH 运行时 python）===
+
+[B1] 023-reader-menu vs 955-fv3-reader-menu-tts-ball
+size_match=True a=(1080, 2400) b=(1080, 2400) compared=1080x2400
+changed_px=271400 (10.47%) changed_gt8=260281 (10.04%)
+mean_abs_diff=15.332 max_diff=255
+diff_bbox=(0, 13, 1080, 2340)
+# v5 文档：10.04% / 15.332  -> 完全一致
+# 交叉：955 sha = a3443e1c5f2b92a28a1d42dc90dc78ef3eca6fb65aa6b50b848b70389f22ffd4 = 开发组 901 帧（0 像素差）
+
+[B2] 015-tab-mine vs 958-fv3-mine
+size_match=True a=(1080, 2400) b=(1080, 2400) compared=1080x2400
+changed_px=2070807 (79.89%) changed_gt8=1635332 (63.09%)
+mean_abs_diff=57.364 max_diff=255
+# v5 文档：63.09% / 57.356 -> 一致（Δ0.00pp / Δ0.008）
+# 交叉：958 vs 903-p12-mine changed_gt8=0.02%（仅状态栏时钟 y17-45 区），内容同帧
+
+[B3] 025-reader-settings vs 957-fv3-reader-settings
+size_match=True a=(1080, 2400) b=(1080, 2400) compared=1080x2400
+changed_px=1723497 (66.49%) changed_gt8=1690611 (65.22%)
+mean_abs_diff=53.219 max_diff=240
+# v5 文档：65.22% / 53.219 -> 完全一致
+# 交叉：957 sha = 339be39f350c... = 开发组 904 帧（0 像素差）
+
+[B4] 028-detail-top vs 953-fv3-detail-top
+size_match=True a=(1080, 2400) b=(1080, 2400) compared=1080x2400
+changed_px=1105219 (42.64%) changed_gt8=677972 (26.16%)
+mean_abs_diff=19.613 max_diff=255
+# v5 文档：26.16% / 19.613 -> 完全一致
+# 交叉：953 sha = 8c29ecc4e945... = 开发组 905 帧（0 像素差）
+
+[B5] 017-search-entry vs 965-fv3-search-entry（回归页，未在 P12 修改）
+size_match=True a=(1080, 2400) b=(1080, 2400) compared=1080x2400
+changed_px=849724 (32.78%) changed_gt8=486202 (18.76%)
+mean_abs_diff=17.362 max_diff=255
+# v4/v5 文档：18.76% / 17.367 -> 一致（Δ0.00pp）
+# 交叉：965 vs 804-final-search-entry changed_gt8=0.94%（P11 口径 701 vs 804 = 0.93%，一致）
+
+=== C. 子区域 changed_gt8%（max-channel > 8，PIL 自算）===
+
+[C1] 听书球区域（x860-1060, y1850-2040）023 vs 复刻：
+  before 815-final-reader-menu = 48.06%
+  901（开发组）          = 7.66%
+  955（P13 本次）        = 7.66%   -> 与 v5「48.06%→7.66%」完全一致
+[C2] 我的功能宫格区（y380-820）015 vs 复刻：
+  before 820-final-mine      = 34.82%
+  958（P13 本次）            = 29.19%  -> 与 v5 完全一致（收紧 y480-680 区：28.32%→16.52%）
+[C3] 阅读设置：品牌橙像素（r>200, 50<g<170, b<100；面板区 y900-2400）：
+  original 025 = 0；538-final（v2）= 6700；891-p12-before（P11）= 8869；904（开发组）= 0；957（P13 本次）= 0
+  -> 与 v5「6700→0 / 8869→0」一致
+[C4] 详情热门书评区（y1180-2100）028 vs 复刻：
+  before 606-v3-detail = 68.12%
+  953（P13 本次）      = 21.72%  -> 与 v5 完全一致
+
+=== D. 色值/几何（PIL 采样）===
+
+[D1] 听书球（原版 023 vs P12 复刻 955 / 开发组 901）
+  dumpsys activity top（本次实测，菜单展开）：
+    ReaderTtsBallView{9162641 VFE...C.. ........ 891,1875-1038,2022}
+      ReaderTtsBallView$pauseIcon$1{... G.ED..... 0,0-0,0}   (idle)
+  原版 023 bbox (891,1874)-(1037,2020) 147x147px；复刻 891,1875-1038,2022（147x147），Δ≤2px
+  球底 (910,1900)：原版 #715E40(113,94,64) / 复刻 #715E40(113,94,64) 完全相同
+  字形 (965,1948)：原版/#FFF1E0(255,241,224) / 复刻 #FFF1E0 完全相同
+  #715E40 精确色掩码 bbox = (891,1875)-(1037,2021)（15262 px）
+  点击后（弹奏态）dumpsys：pauseIcon V.ED..... 0,0-147,147（VISIBLE）；截图 956 显示暂停双竖条
+  菜单收起 dumpsys：ReaderTtsBallView GFE...C..（GONE）；展开设置面板 dumpsys：GFE...C..（GONE）
+  与「继续阅读」橙球：听书球 y1875-2022（ReaderActivity），橙球 y2126-2242（MainActivity）不同 Activity 且不重叠
+
+[D2] 阅读设置亮度滑杆（原版 025 vs 复刻 957）
+  精确色计数（整帧）：
+    #DAD6C1 复刻 114439 px / 原版 210924 px（含其他控件/装饰）
+    #EEE7D5 复刻 count=3017 bbox=(723,1216)-(785,1278) 63x63（=24dp）  -> 与开发组 904 声明 bbox 完全相同
+    #FAF2DE 复刻 count=19804 bbox=(190,1577)-(490,1776)                 -> 与开发组 904 声明 bbox 完全相同
+  原版 025 对位采样：#DAD6C1 轨道 (500,1334)=(218,214,193)；#EEE7D5 滑块 (219,1334)=(238,231,213)
+  原版 025 精确掩码：#EEE7D5 bbox=(188,1299)-(264,1375) 77x77px；轨道竖切 x=500 厚度 63px
+  复刻 957 轨道竖切 x=500 厚度 41px；滑块 63px
+  -> 色值三色完全同值、品牌橙 0；但「轨道厚度 63px→41px」「滑块 77px→63px」为残余尺寸差（P3 登记）
+  注：开发组 C3 写的「原版 52px≈20dp / 滑块≈64px=24dp」与本次实测原版 63px / 77px 不符（文档标注偏差，非产品缺陷）
+
+[D3] 我的宫格（原版 015 vs 复刻 958）
+  原版：白卡内细线描边图标（时钟/气泡/创作者/日历勾/心形），ink≈55px（24dp 槽），无底板；登录区无副标题
+  复刻：同 5 个自绘线性图标（24dp 槽、1.6dp 描边、#000000），图标区底采样 (160..910,560) 全 #FFFFFF（无灰底板）
+  登录区仅「点击登录/注册」，无「登录后可同步书架与阅读进度」副标题（V-MINE-04 已消）
+
+[D4] 详情热门书评（原版 028 vs 复刻 953）
+  复刻精确色：#544E3E 3330px（星标 ink）、#938E7C 3901px（时长灰）、#FAF2DE 17705px（header 胶囊）、#1367C8 1236px（蓝链「更多书评」）、#FA6725 665px（胶囊文字橙）
+  原版 028：#1367C8 1439px、#FAF2DE 5491px、#938E7C 6032px；星标行主色 (83,79,61)=#534F3D（≈#544E3E，Δ≤2/channel）
+  版式：评论行纸面平铺无卡片（20dp 头像 + 两行 14sp + 星标/时长行）；header #FAF2DE 追更胶囊 + 蓝链「更多书评」
+
+=== E. 听书「无引擎」降级提示实测（P12 声明项） ===
+步骤：pm disable-user --user 0 com.google.android.tts（logcat 前一次绑定 com.google.android.tts 成功） ->
+      am force-stop -> 冷启动 -> 首页点书名进详情 -> 左滑进阅读器 -> 点中心展开菜单 -> 点听书球 (965,1948)
+观测1：点击后 0.15s/0.3s/0.4s/0.8s/2.3s/5.0s 截屏，球体始终保持 idle「听」，无任何提示文案；
+       点击前后帧 sha 完全相同（b1/m2 等帧 bytes=237061/258767，逐像素 0 差）
+观测2：触发「已到第一页」边界（978/1/8 页第 1 页时再点左侧翻页区）：
+       r3（点击前）bytes=198489 sha=75ae924f0419
+       r4（+0.4s）  bytes=198489 sha=75ae924f0419
+       r5（+0.9s）  bytes=198489 sha=75ae924f0419   -> 提示 0 像素渲染
+观测3：dumpsys activity top 紧接触发后：
+       com.example.novelreplica.feature.reader.ui.ReaderStatusOverlay{af7a646 G.E...... ......ID 0,0-1080,2400}
+         android.widget.TextView{b0838ff G.ED..... ......ID 0,0-0,0}   (tipView；触发后曾 V→1.4s 后 G)
+根因（代码核对）：ReaderStatusOverlay.kt:38 init visibility=GONE；showBoundaryTip()（:145-157）
+       只设置 tipView 可见，从不恢复父层 ReaderStatusOverlay 可见性；ReaderActivity 亦无
+       statusOverlay.visibility=VISIBLE 的调用 -> 正文加载后所有「边界/降级/操作反馈」提示均不可见。
+影响：首/末页提示、听书降级提示（无引擎/缺中文包）、加书架提示、护眼/背景图/自动阅读反馈、
+      缓存进度、评论入口关闭提示等 —— 全部静默不可见（非 P0/P1：核心链路仍可用，按钮态/像素变化仍有反馈）
+-> P13 新发现缺陷 D-01（P2，功能反馈缺失 + 与 P12 声明不符）
+
+=== F. 回归抽测原文 ===
+F1 首页：951-fv3-home（浅色）sha=31968e3a4ad4…；977-fv3-home-final sha=9d670dc8348f…；focus=shell.MainActivity
+F2 阅读器：954-fv3-reader sha=fd7bf1781875…；进入链路 首页书名(280,2065)->BookDetail->左滑(950,1200->200,1200,900)->ReaderActivity
+F3 书架：959-fv3-shelf-empty「书架暂无书籍」+ chips 全部/阅读/听书/短剧+筛选|编辑；
+      964-fv3-shelf-with-book「山海旧闻 / 已读 4%」
+F4 我的：958-fv3-mine（浅色）、971-fv3-mine-night（夜间全局生效）
+F5 搜索：965-fv3-search-entry（左热搜 13 条 + 右漫剧 8 条 + 双列 + 两列查看更多）；
+      热词「悬疑」-> 967-fv3-search-result 4 本（山海旧闻/北境列车/雾中灯塔/旧巷回声）；
+      DB search_history=悬疑
+F6 加入书架：阅读菜单「加入书架」-> 按钮变「已在书架」（962）；DB bookshelf 0->1（book_id=9000000000000000001）
+F7 夜间：969-fv3-settings（浅色）-> 点「夜间模式」-> prefs key_skin_mode=DARK（970-fv3-settings-night、971/972 夜间）；
+      恢复 -> prefs key_skin_mode=LIGHT（969 前一轮）
+F8 冷启动：am force-stop + am start -W -> LaunchState: COLD / TotalTime 288ms（夜间态跨冷启动保持，972）
+F9 logcat（收尾）：logcat -b crash | grep -c novelreplica = 0
+      logcat -d | grep -c 'FATAL EXCEPTION' = 0
+      logcat -d | grep -c 'ANR in' = 0
+F10 收尾状态：focus=shell.MainActivity（浅色）、prefs LIGHT、bookshelf=1、search_history=悬疑、
+      分辨率/density/font_scale 未改（1080x2400/420/1.0）
+
+=== G. 环境备注（非产品） ===
+G1 uiautomator dump 不可用：logcat 显示 `CANNOT LINK EXECUTABLE "app_process": library "libnativeloader.so" not found`（19:45:36），沿用像素坐标点击
+G2 mumush.cmd 的 %* 遇管道会被 host cmd 重解析（既有登记），含管道命令改用直连 MuMuManager 调用
+G3 从搜索入口连续 Back 两次后本应用根 Activity 退出，前台回落到历史任务栈中的原版 App（com.dragon.read.oversea.gp）阅读器；该帧保留为 968-fv3-original-app-tts-ball（原版听书球基线对照，label 已更正）。属 Android 任务栈行为 + 取证意外，非复刻缺陷。
+G4 TTS 引擎测试后已 pm enable --user 0 com.google.android.tts 并确认不在 disabled 列表
+
+=== H. 复现命令 ===
+# 安装
+python -m http.server 8000 --directory implementation\android\app\build\outputs\apk\debug
+&D:\Program Files\Netease\MuMu\nx_main\MuMuManager.exe sh -v 0 -c "busybox wget -q -O /data/local/tmp/novel-fv3.apk http://10.0.2.2:8000/app-debug.apk; sha256sum /data/local/tmp/novel-fv3.apk; pm install -r -t /data/local/tmp/novel-fv3.apk; pm clear com.example.novelreplica; am start -W -n com.example.novelreplica/.shell.MainActivity"
+# 截图
+node tools\capture.mjs research\screenshots\replica\95X-fv3-xxx "label"
+# 对照
+D:\...\dependencies\python\python.exe tools\imgdiff.py diff research\screenshots\original\023-reader-menu\screen.png research\screenshots\replica\955-fv3-reader-menu-tts-ball\screen.png comparison\diff-v5\fv3-023-vs-955
+# 听书球层级/可见性
+&$MM sh -v 0 -c "dumpsys activity top | grep -E 'ReaderTtsBallView|ReaderStatusOverlay'"

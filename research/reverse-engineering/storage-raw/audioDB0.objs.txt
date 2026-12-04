@@ -1,0 +1,5 @@
+TABLE|android_metadata
+TABLE|room_master_table
+TABLE|t_audio_parent_tone
+TABLE|t_tone_base
+INDEX|sqlite_autoindex_t_audio_parent_tone_1|t_audio_parent_tone

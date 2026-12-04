@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  我的模块 AndroidManifest（library 清单，合并进 :app）。
+  - SettingsActivity：`:app-shell` 的 RootNavigator.openSettings() 通过冻结 FQN
+    `com.example.novelreplica.feature.mine.SettingsActivity`（ActivityNames.SETTINGS）打开；
+  - HistoryActivity / MessagesActivity：task-24 / ACC-004 起「浏览历史 / 我的消息」为真实页面
+    （读 Room `reading_history` / 本地 mock 消息列表），仅模块内部显式 Intent 启动；
+  - 已删除旧 MinePlaceholderActivity：未实现入口改为「我的」页内明确 toast 提示，不再整页占位；
+  - MineFragment 无需注册（由 MainActivity 反射装配：com.example.novelreplica.feature.mine.MineFragment）。
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Replica.Root" />
+
+        <activity
+            android:name=".HistoryActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Replica.Root" />
+
+        <activity
+            android:name=".MessagesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Replica.Root" />
+
+    </application>
+
+</manifest>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  阅读器模块的 AndroidManifest（library 清单，合并进 :app）。
+
+  ReaderActivity 在此注册，:app 无需再手动声明；对外入口由 `:app-shell` 路由调用
+  `ReaderActivity.newIntent(context, bookId, chapterId)`。
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+
+        <activity
+            android:name=".ui.ReaderActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
+            android:exported="false"
+            android:theme="@style/Theme.Replica.Root"
+            android:windowSoftInputMode="adjustResize" />
+
+    </application>
+
+</manifest>

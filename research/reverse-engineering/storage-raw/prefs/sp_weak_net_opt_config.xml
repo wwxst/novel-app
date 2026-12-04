@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="key_weak_net_opt_config">{&quot;apiOptSwitch&quot;:true,&quot;api_timeout_time&quot;:7000,&quot;delay_time&quot;:3000,&quot;opt_api_array&quot;:[&quot;/reading/bookapi/bookmall/tab/v/&quot;,&quot;/reading/bookapi/new_category/front/v/&quot;],&quot;preloadOptSwitch&quot;:true,&quot;preload_timeout_time&quot;:7000,&quot;trigger_grade&quot;:3}</string>
+</map>

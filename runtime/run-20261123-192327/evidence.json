@@ -1,0 +1,11 @@
+{
+ "channel": "MuMuManager sh (root) — adb forwarding unavailable",
+ "label": "launch-check",
+ "capturedAt": "2026-11-23T11:23:27.385Z",
+ "command": "screencap -p /sdcard/__cap.png ; base64 -w0 /sdcard/__cap.png",
+ "path": "D:\\Develop\\Projects\\novel-app\\runtime\\run-20261123-192327\\screen.png",
+ "bytes": 102530,
+ "sha256": "d4d8a162fda18eb551dc20c9785a962b82740b85e9dbaf1d5f9a11d749b01ddc",
+ "width": 1080,
+ "height": 2400
+}

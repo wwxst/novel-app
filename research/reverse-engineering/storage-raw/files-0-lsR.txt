@@ -1,0 +1,77 @@
+﻿/data/data/com.dragon.read.oversea.gp/files/0:
+total 1556
+drwx------  9 u0_a61 u0_a61   4096 2026-11-23 15:04 .
+drwxrwx--x 34 u0_a61 u0_a61   4096 2026-11-23 15:08 ..
+-rw-rw----  1 u0_a61 u0_a61   4096 2026-11-23 15:04 advertise_db
+-rw-------  1 u0_a61 u0_a61  32768 2026-11-23 15:05 advertise_db-shm
+-rw-------  1 u0_a61 u0_a61  61832 2026-11-23 15:04 advertise_db-wal
+-rw-rw----  1 u0_a61 u0_a61   4096 2026-11-23 15:04 audioDB0
+-rw-------  1 u0_a61 u0_a61  32768 2026-11-23 15:05 audioDB0-shm
+-rw-------  1 u0_a61 u0_a61  41232 2026-11-23 15:04 audioDB0-wal
+drwx------  2 u0_a61 u0_a61   4096 2026-11-23 15:04 book_upload
+drwx------  2 u0_a61 u0_a61   4096 2026-11-23 15:04 prefix_public___polaris__
+drwx------  2 u0_a61 u0_a61   4096 2026-11-23 15:04 prefix_public_book_extra_info
+drwx------  2 u0_a61 u0_a61   4096 2026-11-23 15:04 prefix_public_chase_book
+drwx------  2 u0_a61 u0_a61   4096 2026-11-23 15:04 prefix_public_mine_page_side_bar_cache
+drwx------  2 u0_a61 u0_a61   4096 2026-11-23 15:04 prefix_public_my_tab_card_cache
+drwx------  2 u0_a61 u0_a61   4096 2026-11-23 15:04 prefix_public_public_dir
+-rw-rw----  1 u0_a61 u0_a61   4096 2026-11-23 15:04 reader_db_0
+-rw-------  1 u0_a61 u0_a61  32768 2026-11-23 15:05 reader_db_0-shm
+-rw-------  1 u0_a61 u0_a61 144232 2026-11-23 15:05 reader_db_0-wal
+-rw-rw----  1 u0_a61 u0_a61   4096 2026-11-23 15:04 reader_progress_db_0
+-rw-------  1 u0_a61 u0_a61  32768 2026-11-23 15:05 reader_progress_db_0-shm
+-rw-------  1 u0_a61 u0_a61  78312 2026-11-23 15:04 reader_progress_db_0-wal
+-rw-rw----  1 u0_a61 u0_a61   4096 2026-11-23 15:04 reading_bookshelf_db_0
+-rw-------  1 u0_a61 u0_a61  32768 2026-11-23 15:05 reading_bookshelf_db_0-shm
+-rw-------  1 u0_a61 u0_a61 111272 2026-11-23 15:05 reading_bookshelf_db_0-wal
+-rw-rw----  1 u0_a61 u0_a61 434176 2026-11-23 15:03 reading_db_0
+-rw-------  1 u0_a61 u0_a61  32768 2026-11-23 15:07 reading_db_0-shm
+-rw-------  1 u0_a61 u0_a61 449112 2026-11-23 15:07 reading_db_0-wal
+
+/data/data/com.dragon.read.oversea.gp/files/0/book_upload:
+total 8
+drwx------ 2 u0_a61 u0_a61 4096 2026-11-23 15:04 .
+drwx------ 9 u0_a61 u0_a61 4096 2026-11-23 15:04 ..
+
+/data/data/com.dragon.read.oversea.gp/files/0/prefix_public___polaris__:
+total 8
+drwx------ 2 u0_a61 u0_a61 4096 2026-11-23 15:04 .
+drwx------ 9 u0_a61 u0_a61 4096 2026-11-23 15:04 ..
+
+/data/data/com.dragon.read.oversea.gp/files/0/prefix_public_book_extra_info:
+total 8
+drwx------ 2 u0_a61 u0_a61 4096 2026-11-23 15:04 .
+drwx------ 9 u0_a61 u0_a61 4096 2026-11-23 15:04 ..
+
+/data/data/com.dragon.read.oversea.gp/files/0/prefix_public_chase_book:
+total 8
+drwx------ 2 u0_a61 u0_a61 4096 2026-11-23 15:04 .
+drwx------ 9 u0_a61 u0_a61 4096 2026-11-23 15:04 ..
+
+/data/data/com.dragon.read.oversea.gp/files/0/prefix_public_mine_page_side_bar_cache:
+total 12
+-rw------- 1 u0_a61 u0_a61 2789 2026-11-23 15:05 -68265077
+drwx------ 2 u0_a61 u0_a61 4096 2026-11-23 15:04 .
+drwx------ 9 u0_a61 u0_a61 4096 2026-11-23 15:04 ..
+
+/data/data/com.dragon.read.oversea.gp/files/0/prefix_public_my_tab_card_cache:
+total 12
+drwx------ 2 u0_a61 u0_a61 4096 2026-11-23 15:04 .
+drwx------ 9 u0_a61 u0_a61 4096 2026-11-23 15:04 ..
+-rw------- 1 u0_a61 u0_a61 3294 2026-11-23 15:05 977731987
+
+/data/data/com.dragon.read.oversea.gp/files/0/prefix_public_public_dir:
+total 1784
+-rw------- 1 u0_a61 u0_a61 489816 2026-11-23 15:05 -1212430447
+-rw------- 1 u0_a61 u0_a61 489816 2026-11-23 15:05 -1337322229
+-rw------- 1 u0_a61 u0_a61    294 2026-11-23 15:07 -204849524
+-rw------- 1 u0_a61 u0_a61    149 2026-11-23 15:07 -6614188
+drwx------ 2 u0_a61 u0_a61   4096 2026-11-23 15:04 .
+drwx------ 9 u0_a61 u0_a61   4096 2026-11-23 15:04 ..
+-rw------- 1 u0_a61 u0_a61 486081 2026-11-23 15:05 160332708
+-rw------- 1 u0_a61 u0_a61      9 2026-11-23 15:07 746472821
+-rw------- 1 u0_a61 u0_a61 321345 2026-11-23 15:05 997405057
+-rw------- 1 u0_a61 u0_a61    255 2026-11-23 15:05 VideoTimeInfo
+-rw------- 1 u0_a61 u0_a61     55 2026-11-23 15:05 VipHidePos
+-rw------- 1 u0_a61 u0_a61   3559 2026-11-23 15:07 key_luckycat_user_tabs_cache
+

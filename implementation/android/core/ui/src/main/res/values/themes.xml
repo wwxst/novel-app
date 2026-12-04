@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  App 主题（T05/T07 共用）：主题色只指向 token，不写死 hex。
+  原版用"资源名 _dark 后缀 + 运行时皮肤切换"而非 values-night（design-tokens.md §1.2），
+  复刻的 AppSkin 切换由 T07 的 AppThemeController 实现，这里先提供浅色基座。
+-->
+<resources>
+
+    <style name="Theme.Replica.Root" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/token_brand_orange</item>
+        <item name="colorPrimaryDark">@color/token_bg_page</item>
+        <item name="colorAccent">@color/token_brand_orange</item>
+        <item name="android:windowBackground">@color/token_bg_page</item>
+        <item name="android:statusBarColor">@color/token_bg_page</item>
+        <item name="android:navigationBarColor">@color/token_bg_page</item>
+        <item name="android:textColorPrimary">@color/token_text_primary</item>
+        <item name="android:textColorSecondary">@color/token_text_secondary</item>
+    </style>
+
+</resources>

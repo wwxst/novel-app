@@ -1,0 +1,458 @@
+{
+ "ok": true,
+ "evidence_id": "ev_ef1fdedde0e1d3df670bb4ddb1dfae29652b58e93c2eb68de79c5951521ef278",
+ "operations": [
+  "rea_jvm_status",
+  "load_apk",
+  "get_class_summary",
+  "get_xrefs_to_class"
+ ],
+ "payload": {
+  "resolve_line": false,
+  "total": 55,
+  "items": [
+   {
+    "kind": "class",
+    "name": "KeyBoardUtils",
+    "full_name": "com.dragon.read.base.ui.util.KeyBoardUtils",
+    "containing_class": "",
+    "top_class": "com.dragon.read.base.ui.util.KeyBoardUtils",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "ViewTreeObserverOnGlobalLayoutListenerC1116a",
+    "full_name": "com.dragon.read.base.ui.util.KeyBoardUtils.a.ViewTreeObserverOnGlobalLayoutListenerC1116a",
+    "containing_class": "com.dragon.read.base.ui.util.KeyBoardUtils.a",
+    "top_class": "com.dragon.read.base.ui.util.KeyBoardUtils",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "a",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.a",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "b",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.b",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "c",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.c",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "d",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.d",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "e",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.e",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "f",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.f",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "g",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.g",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "h",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.h",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "i",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.i",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "j",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.j",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "k",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.k",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "l",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.l",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "m",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.m",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "n",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.n",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "o",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.o",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "p",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.p",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "q",
+    "full_name": "com.dragon.read.component.biz.impl.FanqieSearchActivity.q",
+    "containing_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "a2",
+    "full_name": "com.dragon.read.component.biz.impl.a2",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.a2",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "b1",
+    "full_name": "com.dragon.read.component.biz.impl.b1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.b1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "b2",
+    "full_name": "com.dragon.read.component.biz.impl.b2",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.b2",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "c2",
+    "full_name": "com.dragon.read.component.biz.impl.c2",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.c2",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "d2",
+    "full_name": "com.dragon.read.component.biz.impl.d2",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.d2",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "n0",
+    "full_name": "com.dragon.read.component.biz.impl.help.n0",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.help.q0",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "q0",
+    "full_name": "com.dragon.read.component.biz.impl.help.q0",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.help.q0",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "i1",
+    "full_name": "com.dragon.read.component.biz.impl.i1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.i1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "j1",
+    "full_name": "com.dragon.read.component.biz.impl.j1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.j1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "k1",
+    "full_name": "com.dragon.read.component.biz.impl.k1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.k1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "a",
+    "full_name": "com.dragon.read.component.biz.impl.k1.a",
+    "containing_class": "com.dragon.read.component.biz.impl.k1",
+    "top_class": "com.dragon.read.component.biz.impl.k1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "l1",
+    "full_name": "com.dragon.read.component.biz.impl.l1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.l1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "m1",
+    "full_name": "com.dragon.read.component.biz.impl.m1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.m1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "n1",
+    "full_name": "com.dragon.read.component.biz.impl.n1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.n1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "o1",
+    "full_name": "com.dragon.read.component.biz.impl.o1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.o1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "a",
+    "full_name": "com.dragon.read.component.biz.impl.o1.a",
+    "containing_class": "com.dragon.read.component.biz.impl.o1",
+    "top_class": "com.dragon.read.component.biz.impl.o1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "p1",
+    "full_name": "com.dragon.read.component.biz.impl.p1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.p1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "q1",
+    "full_name": "com.dragon.read.component.biz.impl.q1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.q1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "r1",
+    "full_name": "com.dragon.read.component.biz.impl.r1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.r1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "s1",
+    "full_name": "com.dragon.read.component.biz.impl.s1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.s1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "a",
+    "full_name": "com.dragon.read.component.biz.impl.sug.a",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.sug.a",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "t1",
+    "full_name": "com.dragon.read.component.biz.impl.t1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.t1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "u1",
+    "full_name": "com.dragon.read.component.biz.impl.u1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.u1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "d5",
+    "full_name": "com.dragon.read.component.biz.impl.ui.d5",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.ui.d5",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "f5",
+    "full_name": "com.dragon.read.component.biz.impl.ui.f5",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.ui.f5",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "j6",
+    "full_name": "com.dragon.read.component.biz.impl.ui.j6",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.ui.j6",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "j7",
+    "full_name": "com.dragon.read.component.biz.impl.ui.j7",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.ui.j7",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "z6",
+    "full_name": "com.dragon.read.component.biz.impl.ui.z6",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.ui.z6",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "v1",
+    "full_name": "com.dragon.read.component.biz.impl.v1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.v1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "w1",
+    "full_name": "com.dragon.read.component.biz.impl.w1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.w1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "x1",
+    "full_name": "com.dragon.read.component.biz.impl.x1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.x1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "y1",
+    "full_name": "com.dragon.read.component.biz.impl.y1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.y1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "z1",
+    "full_name": "com.dragon.read.component.biz.impl.z1",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.z1",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "k",
+    "full_name": "ii4.k",
+    "containing_class": "",
+    "top_class": "ii4.k",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "b",
+    "full_name": "op6.b",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.FanqieSearchActivity",
+    "def_pos": 0
+   },
+   {
+    "kind": "class",
+    "name": "r",
+    "full_name": "ui4.r",
+    "containing_class": "",
+    "top_class": "com.dragon.read.component.biz.impl.ui.searchpage.dialog.SearchResultDialog",
+    "def_pos": 0
+   }
+  ],
+  "count": 55,
+  "target": "com.dragon.read.component.biz.impl.FanqieSearchActivity"
+ }
+}

@@ -1,0 +1,140 @@
+{
+  "file": "screenshots\\web-page-6.png",
+  "imageSize": [
+    1079,
+    2399
+  ],
+  "background": "#E8E3CE",
+  "whiteRows": {
+    "top": null,
+    "bottom": null
+  },
+  "bandCount": 14,
+  "bands": [
+    {
+      "top": 157,
+      "bottom": 215,
+      "left": 70,
+      "right": 964
+    },
+    {
+      "top": 295,
+      "bottom": 352,
+      "left": 66,
+      "right": 714
+    },
+    {
+      "top": 483,
+      "bottom": 540,
+      "left": 196,
+      "right": 1004
+    },
+    {
+      "top": 621,
+      "bottom": 679,
+      "left": 66,
+      "right": 1002
+    },
+    {
+      "top": 759,
+      "bottom": 816,
+      "left": 66,
+      "right": 398
+    },
+    {
+      "top": 947,
+      "bottom": 1004,
+      "left": 196,
+      "right": 940
+    },
+    {
+      "top": 1085,
+      "bottom": 1143,
+      "left": 66,
+      "right": 1004
+    },
+    {
+      "top": 1223,
+      "bottom": 1280,
+      "left": 66,
+      "right": 524
+    },
+    {
+      "top": 1411,
+      "bottom": 1468,
+      "left": 190,
+      "right": 1004
+    },
+    {
+      "top": 1549,
+      "bottom": 1607,
+      "left": 70,
+      "right": 1004
+    },
+    {
+      "top": 1688,
+      "bottom": 1744,
+      "left": 66,
+      "right": 146
+    },
+    {
+      "top": 1875,
+      "bottom": 1932,
+      "left": 192,
+      "right": 1002
+    },
+    {
+      "top": 2013,
+      "bottom": 2071,
+      "left": 66,
+      "right": 1004
+    },
+    {
+      "top": 2151,
+      "bottom": 2208,
+      "left": 70,
+      "right": 650
+    }
+  ],
+  "topBar": [
+    {
+      "top": 41,
+      "bottom": 74,
+      "left": 66,
+      "right": 236
+    }
+  ],
+  "footer": [
+    {
+      "top": 2338,
+      "bottom": 2365,
+      "left": 66,
+      "right": 116
+    }
+  ],
+  "inkBounds": {
+    "left": 66,
+    "right": 1004,
+    "top": 157,
+    "bottom": 2208
+  },
+  "pitchSamplesPx": [
+    138,
+    138,
+    138,
+    138,
+    138,
+    138,
+    139,
+    138,
+    138
+  ],
+  "paragraphGapSamplesPx": [
+    188,
+    188,
+    188,
+    187
+  ],
+  "pitchMedianPx": 138,
+  "pitchMeanPx": 138.111
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  首页底部负反馈弹层主题（T08）。
+  实测（`feedback-states.md §3`）：底部弹层为独立半透明窗口，蒙层黑 **60%**、白色底、顶部两角 16.8dp。
+  颜色 token 只在 :core:ui 定义；本文件仅声明窗口/蒙层属性，不含颜色字面值。
+-->
+<resources>
+    <style name="Theme.Replica.Home.BottomSheet" parent="Theme.AppCompat.Light.Dialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.6</item>
+        <item name="android:windowCloseOnTouchOutside">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

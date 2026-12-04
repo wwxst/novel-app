@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  task-36 / ACC-011：详情扉页「简介 · 更多」底部弹层主题。
+  与首页负反馈层（feature/home Theme.Replica.Home.BottomSheet）同口径：
+  独立半透明窗口、蒙层 60%、无标题、点击外部关闭；颜色值全部来自 :core:ui / DetailColors。
+-->
+<resources>
+    <style name="Theme.Replica.Detail.BottomSheet" parent="Theme.AppCompat.Light.Dialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.6</item>
+        <item name="android:windowCloseOnTouchOutside">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

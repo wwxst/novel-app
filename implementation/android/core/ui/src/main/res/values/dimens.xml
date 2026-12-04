@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  设计 Token · 尺寸/间距/圆角（T05）
+  依据 visual-spec.md §3/§4/§5/§7、design-tokens.md §4/§6/§7。
+  统一 4dp 栅格；页面水平边距两档：首页 12dp、列表页 16dp。
+  所有测量值为 px@420dpi 换算 dp，四舍五入到 dp 或保留 0.5dp（偏差见注释）。
+-->
+<resources>
+    <!-- ===== 4dp 栅格 ===== -->
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_20">20dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+
+    <!-- ===== 页面水平边距 ===== -->
+    <dimen name="space_page_h">12dp</dimen>
+    <dimen name="space_page_h2">16dp</dimen>
+
+    <!-- ===== 圆角 ===== -->
+    <dimen name="radius_card">8dp</dimen>
+    <dimen name="radius_cover">6dp</dimen>
+    <dimen name="radius_pill">22dp</dimen>
+    <dimen name="radius_sheet">16dp</dimen>
+    <dimen name="radius_badge">2dp</dimen>
+    <dimen name="radius_reader_control">16dp</dimen>
+    <dimen name="radius_reader_swatch">100dp</dimen>
+
+    <!-- ===== 栏/行高 ===== -->
+    <dimen name="height_bottom_tab">44dp</dimen>
+    <dimen name="height_tool_bar">44dp</dimen>
+    <dimen name="height_reader_top_bar">44dp</dimen>
+    <!-- 资源口径 44dp（fqreader_reader_bottom_bar_height） -->
+    <dimen name="height_reader_bottom_bar">44dp</dimen>
+    <!-- 视觉实测口径 37dp（visual-spec §7） -->
+    <dimen name="height_reader_footer">37dp</dimen>
+    <dimen name="height_reader_menu_progress">58dp</dimen>
+    <dimen name="height_reader_menu_icon_row">46.5dp</dimen>
+    <dimen name="height_search_row">48dp</dimen>
+    <dimen name="height_channel_tab_row">38dp</dimen>
+    <dimen name="height_rank_row">66dp</dimen>
+    <dimen name="height_rank_card">400dp</dimen>
+    <dimen name="height_rank_category_row">49dp</dimen>
+    <dimen name="height_catalog_item">75dp</dimen>
+    <dimen name="height_badge">14dp</dimen>
+
+    <!-- ===== 宽度/尺寸 ===== -->
+    <dimen name="width_rank_sidebar">80dp</dimen>
+    <dimen name="size_float_button">44dp</dimen>
+    <dimen name="size_reader_tts">56dp</dimen>
+    <dimen name="size_search_book_cover">68dp</dimen>
+    <dimen name="size_reader_theme_swatch">32dp</dimen>
+    <dimen name="size_reader_icon">24dp</dimen>
+    <dimen name="size_reader_back_icon">13dp</dimen>
+</resources>

@@ -1,0 +1,58 @@
+﻿--- HOME replica white box rows ---
+ y 80 [(61, 850)]
+ y 100 [(39, 872)]
+ y 120 [(32, 79), (257, 282), (295, 879)]
+ y 140 [(34, 79), (300, 877)]
+ y 160 [(46, 865)]
+ card top scan x540 y250-330: [(250, '#F6F6F6'), (255, '#F6F6F6'), (260, '#F6F6F6'), (265, '#F6F6F6'), (270, '#F6F6F6'), (275, '#F6F6F6'), (280, '#F6F6F6'), (285, '#F6F6F6'), (290, '#F6F6F6'), (295, '#F6F6F6'), (300, '#FFFFFF'), (305, '#FFFFFF'), (310, '#FFFFFF'), (315, '#FFFFFF'), (320, '#FFFFFF'), (325, '#FFFFFF')]
+--- HOME bottom tab per-tab bbox y2300-2390 ---
+  ORIG
+   center 150 dark_ink_bbox (np.int64(95), np.int64(2324), np.int64(175), np.int64(2363), 81, 40)
+   center 410 dark_ink_bbox (np.int64(365), np.int64(2325), np.int64(444), np.int64(2362), 80, 38)
+   center 670 dark_ink_bbox (np.int64(636), np.int64(2324), np.int64(714), np.int64(2363), 79, 40)
+   center 930 dark_ink_bbox (np.int64(905), np.int64(2324), np.int64(983), np.int64(2363), 79, 40)
+  REPL
+   center 150 dark_ink_bbox (np.int64(95), np.int64(2324), np.int64(175), np.int64(2363), 81, 40)
+   center 410 dark_ink_bbox (np.int64(365), np.int64(2325), np.int64(444), np.int64(2362), 80, 38)
+   center 670 dark_ink_bbox (np.int64(636), np.int64(2324), np.int64(714), np.int64(2363), 79, 40)
+   center 930 dark_ink_bbox (np.int64(905), np.int64(2324), np.int64(983), np.int64(2363), 79, 40)
+--- HOME original orange ball scan ---
+ orange px count 10018
+ bbox (np.int64(933), np.int64(2126), np.int64(1048), np.int64(2241))
+ replica home orange px count 0
+--- MINE replica chips ---
+ y 460 ['#EDF7EB', '#EDF7EB', '#EDF7EB', '#EDF7EB', '#EDF7EB']
+ y 480 ['#F6F6F6', '#F6F6F6', '#F6F6F6', '#F6F6F6', '#F6F6F6']
+ y 500 ['#F6F6F6', '#F6F6F6', '#F6F6F6', '#F6F6F6', '#F6F6F6']
+ y 530 ['#EAF0FF', '#EAF0FF', '#EAF0FF', '#F6F6F6', '#F6F6F6']
+ y 560 ['#EAF0FF', '#EAF0FF', '#EAF0FF', '#F6F6F6', '#F6F6F6']
+ replica mine white card bbox in y700-1000: (np.int64(42), np.int64(745), np.int64(1037), np.int64(881), 996, 137)
+ card bg sample (540,760)= #FFFFFF (540,860)= #FFFFFF
+--- ORIGINAL 014 shelf ---
+ bg #FFFFFF banner(540,260) #F1F7F1
+ y 380 ['#F4F5F4', '#FEFFFE', '#FDFFFD']
+ y 700 ['#FFFFFF', '#FFFFFF', '#FFFFFF']
+ y 780 ['#A7A7A7', '#FFFFFF', '#FA6725']
+ y 800 ['#F7F7F7', '#FFFFFF', '#FA6725']
+ y 830 ['#FFFFFF', '#FFFFFF', '#FFFFFF']
+ y 1000 ['#FFFFFF', '#FFFFFF', '#FFFFFF']
+ orange button scan y700-900 x300-800:
+  cnt 20072 bbox (np.int64(554), np.int64(733), np.int64(799), np.int64(827))
+--- MENU replica ---
+ y 2120 ['#E8E3CE', '#E8E3CE', '#E8E3CE', '#443F2E', '#E8E3CE']
+ y 2130 ['#E8E3CE', '#E8E3CE', '#E8E3CE', '#E8E3CE', '#E8E3CE']
+ y 2140 ['#E8E3CE', '#E8E3CE', '#E8E3CE', '#E8E3CE', '#938E7C']
+ y 2150 ['#E8E3CE', '#D4D0C1', '#D4D0C1', '#E8E3CE', '#E8E3CE']
+ y 2160 ['#E8E3CE', '#E8E3CE', '#E8E3CE', '#E8E3CE', '#938E7C']
+ y 2170 ['#E8E3CE', '#E8E3CE', '#E8E3CE', '#E8E3CE', '#E8E3CE']
+ y 2180 ['#E8E3CE', '#E8E3CE', '#E8E3CE', '#E8E3CE', '#E8E3CE']
+ icon color (200,2260)= #E8E3CE  label color (200,2320)= #141000
+--- READER topbar title ---
+  ORIG title_bbox(x90-600,y0-130)= (np.int64(90), np.int64(18), np.int64(114), np.int64(107), 25, 90)
+  REPL title_bbox(x90-600,y0-130)= (np.int64(90), np.int64(18), np.int64(114), np.int64(107), 25, 90)
+--- DETAIL listen/status ---
+ orig status(60,30)= #DBD6C1  (500,30)= #DED9C4  listen bbox:
+    (np.int64(880), np.int64(40), np.int64(1059), np.int64(159))
+ repl status(60,30)= #5D5B52 (500,30)= #E8E3CE
+ repl �� btn region scan y1400-1700:
+    (np.int64(200), np.int64(1400), np.int64(896), np.int64(1647), 697, 248)

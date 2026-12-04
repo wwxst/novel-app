@@ -1,0 +1,13 @@
+android_metadata|1
+reader_book_progress|0
+reader_bookmark_local|0
+reader_bookmark_remote|0
+reader_chapter_progress|0
+reader_font_config|49
+reader_local_book_mark|0
+reader_local_underline|0
+reader_note_book_data|0
+reader_underline_local|0
+reader_underline_remote|0
+room_master_table|1
+sqlite_sequence|0

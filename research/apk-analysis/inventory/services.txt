@@ -1,0 +1,171 @@
+com.dragon.read.misc.AuthenticatorService  exported=false
+com.bytedance.depths.account.smp.SmpDepthsAccountAuthenticatorService  exported=false
+com.bytedance.depths.account.main.MainDepthsAccountAuthenticatorService  exported=false
+com.phoenix.read.prewarm.PreWarmService  exported=true
+com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.session.MediaSessionService  exported=(default)
+com.dragon.read.component.shortvideo.impl.listenmode.keepalive.SeriesListenModePlaybackService  exported=false
+com.dragon.read.component.audio.impl.ui.audio.core.AudioKeepLockJobService  exported=(default)
+com.bytedance.android.livesdk.notification.AudioLiveService  exported=false
+com.bytedance.android.openlive.record.DefaultRecordService  exported=false
+com.bytedance.android.livesdk.bgService.LiveMediaSessionService  exported=false
+com.bytedance.android.livesdk.notification.multilink.MultiLinkCaptureNotificationService  exported=false
+com.bytedance.android.livesdk.floatview.VideoFloatWindowService  exported=false
+com.bytedance.android.livesdk.bytecast.WireCastService  exported=false
+com.xs.fm.player.sdk.component.service.FMPlayService  exported=false
+com.xs.fm.player.base.component.service.FMPlayService  exported=false
+com.dragon.read.proxy.MainProcessWsChannelService  exported=false
+com.bytedance.ug.sdk.luckydog.task.CrossoverService  exported=true
+com.bytedance.android.ad.sdk.impl.ipc.AdIpcMainService  exported=false
+com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsService  exported=(default)  process=:miniappX
+com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXService  exported=(default)  process=:miniappX
+com.bytedance.bdp.app.miniapp.se.feedback.FeedbackRecordService  exported=(default)  process=:miniapp100
+com.tt.miniapp.livecast.core.serivce.HostLiveCastForegroundService  exported=false
+com.tt.miniapp.livecast.core.serivce.MiniAppLiveCastForegroundService  exported=false  process=:miniappX
+com.minigame.merge.miniapphost.placeholder.MiniappService0  exported=(default)  process=:minigame0
+com.minigame.merge.miniapphost.placeholder.MiniappService1  exported=(default)  process=:minigame1
+com.minigame.merge.miniapphost.placeholder.MiniappService2  exported=(default)  process=:minigame2
+com.minigame.merge.miniapphost.placeholder.MiniappService3  exported=(default)  process=:minigame3
+com.minigame.merge.miniapphost.placeholder.MiniappService4  exported=(default)  process=:minigame4
+com.minigame.merge.miniapphost.feedback.FeedbackRecordService  exported=(default)  process=:minigame100
+com.bytedance.minigame.nativegame.download.SCDownloadService  exported=(default)  process=:minigame205
+com.bytedance.minigame.nativegame.download.SCMainProcessService  exported=(default)
+com.bytedance.minigame.merge.appbase.ipc.MiniGameMainIpcService  exported=false
+com.amap.api.location.APSService  exported=(default)
+com.bytedance.privacy.proxy.ipc.DeviceInfoRemoteService  exported=false
+com.android.ttcjpaysdk.base.h5.cjjsb.CountDownWidgetCacheService  exported=false
+com.bytedance.bdp.bdpbase.ipc.extention.MainDefaultIpcService  exported=false
+com.bytedance.org.chromium.content.app.SandboxedProcessService0  exported=false  process=:sandboxed_process1
+com.bytedance.org.chromium.content.app.SandboxedProcessService1  exported=false  process=:sandboxed_process2
+com.bytedance.org.chromium.content.app.SandboxedProcessService2  exported=false  process=:sandboxed_process3
+com.bytedance.org.chromium.content.app.SandboxedProcessService3  exported=false  process=:sandboxed_process4
+com.bytedance.org.chromium.content.app.SandboxedProcessService4  exported=false  process=:sandboxed_process5
+com.bytedance.org.chromium.content.app.SandboxedProcessService5  exported=false  process=:sandboxed_process6
+com.bytedance.org.chromium.content.app.SandboxedProcessService6  exported=false  process=:sandboxed_process7
+com.bytedance.org.chromium.content.app.SandboxedProcessService7  exported=false  process=:sandboxed_process8
+com.bytedance.org.chromium.content.app.SandboxedProcessService8  exported=false  process=:sandboxed_process9
+com.bytedance.org.chromium.content.app.SandboxedProcessService9  exported=false  process=:sandboxed_process10
+com.bytedance.org.chromium.content.app.PrivilegedProcessService0  exported=false  process=:privileged_process0
+com.bytedance.org.chromium.content.app.PrivilegedProcessService1  exported=false  process=:privileged_process1
+com.bytedance.org.chromium.content.app.PrivilegedProcessService2  exported=false  process=:privileged_process2
+com.bytedance.org.chromium.content.app.PrivilegedProcessService3  exported=false  process=:privileged_process3
+com.bytedance.org.chromium.content.app.PrivilegedProcessService4  exported=false  process=:privileged_process4
+org.chromium.content.app.SandboxedProcessService0  exported=false  process=:sandboxed_process0
+org.chromium.content.app.SandboxedProcessService1  exported=false  process=:sandboxed_process1
+org.chromium.content.app.SandboxedProcessService2  exported=false  process=:sandboxed_process2
+org.chromium.content.app.SandboxedProcessService3  exported=false  process=:sandboxed_process3
+org.chromium.content.app.SandboxedProcessService4  exported=false  process=:sandboxed_process4
+org.chromium.content.app.SandboxedProcessService5  exported=false  process=:sandboxed_process5
+org.chromium.content.app.SandboxedProcessService6  exported=false  process=:sandboxed_process6
+org.chromium.content.app.SandboxedProcessService7  exported=false  process=:sandboxed_process7
+org.chromium.content.app.SandboxedProcessService8  exported=false  process=:sandboxed_process8
+org.chromium.content.app.SandboxedProcessService9  exported=false  process=:sandboxed_process9
+com.bytedance.minigame.bdpbase.ipc.extention.MainDefaultIpcService  exported=false
+com.minigame.miniapphost.placeholder.MiniappService0  exported=(default)  process=:minigame0
+com.minigame.miniapphost.placeholder.MiniappService1  exported=(default)  process=:minigame1
+com.minigame.miniapphost.placeholder.MiniappService2  exported=(default)  process=:minigame2
+com.minigame.miniapphost.placeholder.MiniappService3  exported=(default)  process=:minigame3
+com.minigame.miniapphost.placeholder.MiniappService4  exported=(default)  process=:minigame4
+com.minigame.miniapphost.feedback.FeedbackRecordService  exported=(default)  process=:minigame100
+com.bytedance.bdp.unitycontainer.service.UcAppService200  exported=(default)  process=:minigame200
+com.bytedance.bdp.unitycontainer.service.UcAppService201  exported=(default)  process=:minigame201
+com.bytedance.bdp.unitycontainer.service.UcAppService202  exported=(default)  process=:minigame202
+com.bytedance.bdp.unitycontainer.service.UcAppService203  exported=(default)  process=:minigame203
+com.bytedance.bdp.unitycontainer.download.SCDownloadService  exported=(default)  process=:minigame204
+com.bytedance.bdp.unitycontainer.download.SCMainProcessService  exported=(default)
+com.matrix.MatrixPassThroughMessageService  exported=true
+com.bytedance.bdauditsdkbase.stub.p0.StubService  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService1  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService2  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService3  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService4  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService5  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService6  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService7  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService8  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService9  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService10  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService11  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService12  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService13  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService14  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService15  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService16  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService17  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService18  exported=false
+com.bytedance.bdauditsdkbase.stub.p0.StubService19  exported=false
+com.bytedance.bdauditsdkbase.stub.p1.StubService  exported=false  process=:push
+com.bytedance.bdauditsdkbase.stub.p1.StubService1  exported=false  process=:push
+com.bytedance.bdauditsdkbase.stub.p1.StubService2  exported=false  process=:push
+com.bytedance.bdauditsdkbase.stub.p1.StubService3  exported=false  process=:push
+com.bytedance.bdauditsdkbase.stub.p1.StubService4  exported=false  process=:push
+com.bytedance.bdauditsdkbase.stub.p1.StubService5  exported=false  process=:push
+com.bytedance.bdauditsdkbase.stub.p1.StubService6  exported=false  process=:push
+com.bytedance.bdauditsdkbase.stub.p1.StubService7  exported=false  process=:push
+com.bytedance.bdauditsdkbase.stub.p1.StubService8  exported=false  process=:push
+com.bytedance.bdauditsdkbase.stub.p1.StubService9  exported=false  process=:push
+com.bytedance.bdauditsdkbase.stub.p1.StubService10  exported=false  process=:push
+com.bytedance.bdauditsdkbase.stub.p3.StubService  exported=false  process=:pushservice
+com.bytedance.bdauditsdkbase.stub.p3.StubService1  exported=false  process=:pushservice
+com.bytedance.bdauditsdkbase.stub.p4.StubService  exported=false  process=:miniapp0
+com.bytedance.bdauditsdkbase.stub.p4.StubService1  exported=false  process=:minigame0
+com.bytedance.bdauditsdkbase.stub.p4.StubService2  exported=false  process=:sandboxed_process0
+com.bytedance.bdauditsdkbase.stub.p4.StubService3  exported=false  process=:sync
+com.ss.android.message.NotifyService  exported=true  process=:push
+com.ss.android.message.log.LogService  exported=false  process=:push
+com.ss.android.newmedia.redbadge.RedbadgeHandler  exported=true
+com.ss.android.newmedia.redbadge.RedBadgePushProcessService  exported=false  process=:push
+com.heytap.msp.push.service.CallkitPushMessageService  exported=true
+com.heytap.msp.push.service.DataMessageCallbackService  exported=true
+com.heytap.msp.push.service.CompatibleDataMessageCallbackService  exported=true
+com.heytap.msp.push.service.SmpDataMessageCallbackService  exported=true  process=:smp
+com.heytap.msp.push.service.SmpCompatibleDataMessageCallbackService  exported=true  process=:smp
+com.bytedance.push.alliance.partner.Service1  exported=true  process=:smp
+com.bytedance.push.alliance.DsProcessService  exported=false  process=:smp
+com.bytedance.push.alliance.partner.MrService  exported=true  process=:smp
+com.bytedance.push.alliance.partner.MdService  exported=true  process=:smp
+com.bytedance.push.alliance.partner.Service2  exported=true  process=:smp
+com.bytedance.push.alliance.partner.Service3  exported=true  process=:smp
+com.a.a.XmFgService21  exported=true  process=:smp
+com.a.a.XmFgService22  exported=true  process=:smp
+com.a.a.XmFgService23  exported=true  process=:smp
+com.bytedance.push.alliance.partner.RemoteViewsService1  exported=true  process=:smp
+com.bytedance.push.alliance.partner.MainRemoteViewsService1  exported=true
+com.bytedance.push.HwSmartFenceService  exported=true  process=:smp
+com.bytedance.memory.upload.MemoryUploadService  exported=false  process=:apm_memory_upload
+androidx.glance.appwidget.GlanceRemoteViewsService  exported=true
+com.xiaomi.push.service.XMPushService  exported=false  process=:pushservice
+com.xiaomi.push.service.XMJobService  exported=false  process=:pushservice
+com.xiaomi.mipush.sdk.PushMessageHandler  exported=true
+com.xiaomi.mipush.sdk.SmpPushMessageHandler  exported=true  process=:smp
+com.xiaomi.mipush.sdk.WidgetProviderPushMessageHandler  exported=true  process=:widgetProvider
+com.xiaomi.mipush.sdk.MessageHandleService  exported=false
+com.xiaomi.mipush.sdk.SmpMessageHandleService  exported=false  process=:smp
+com.xiaomi.mipush.sdk.WidgetProviderMessageHandleService  exported=false  process=:widgetProvider
+com.bytedance.common.process.service.CrossProcessServiceForMain  exported=false
+com.bytedance.common.process.service.CrossProcessServiceForPush  exported=false  process=:push
+com.bytedance.common.process.service.CrossProcessServiceForPushService  exported=false  process=:pushservice
+com.bytedance.common.process.service.CrossProcessServiceForSmp  exported=false  process=:smp
+com.bytedance.common.MainProcessEventService  exported=(default)
+androidx.work.impl.background.systemjob.SystemJobService  exported=true
+androidx.work.impl.foreground.SystemForegroundService  exported=false
+com.dragon.read.pathcollect.service.MultiProcessService  exported=false
+androidx.core.widget.RemoteViewsCompatService  exported=(default)
+androidx.room.MultiInstanceInvalidationService  exported=false
+com.bytedance.common.wschannel.server.WsChannelService  exported=false  process=:push
+com.bytedance.common.wschannel.client.WsClientService  exported=false
+com.ss.android.socialbase.downloader.notification.DownloadNotificationService  exported=false
+com.ss.android.socialbase.downloader.downloader.DownloadService  exported=false
+com.ss.android.socialbase.downloader.impls.DownloadHandleService  exported=false
+com.ss.android.socialbase.downloader.downloader.SqlDownloadCacheService  exported=false
+com.ss.android.socialbase.downloader.downloader.IndependentProcessDownloadService  exported=false  process=:downloader
+com.a.d.MdService  exported=true  process=:depths_disable_art_image_process
+com.a.d.MrService  exported=true  process=:depths_disable_art_image_process
+com.a.d.DpService  exported=true  process=:depths_disable_art_image_process
+com.honor.HonorMessageListenerService  exported=false
+com.huawei.MessageService  exported=false
+com.vivo.push.sdk.service.CommandClientService  exported=true  process=:smp
+com.vivo.push.sdk.service.MainCommandClientService  exported=true
+com.huawei.hms.support.api.push.service.HmsMsgService  exported=true  process=:pushservice
+com.heytap.msp.push.service.DataMessageReceivingService  exported=true
+com.xiaomi.push.service.UploadLogSDKService  exported=true  process=:uploadLogProcess
+com.huawei.agconnect.core.ServiceDiscovery  exported=false

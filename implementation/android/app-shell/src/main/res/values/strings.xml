@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  :app-shell 字符串（前缀 shell_*，避免与 feature 模块资源合并冲突，ARCHITECTURE.md §5）。
+  底部 Tab 文案来自原版实测：书城 / 分类 / 书架 / 我的（[Env:§4] 合法配置）。
+-->
+<resources>
+    <string name="app_shell_placeholder">复刻工程主框架（Wave 1）</string>
+
+    <!-- 底部主 Tab -->
+    <string name="shell_tab_home">书城</string>
+    <string name="shell_tab_category">分类</string>
+    <string name="shell_tab_shelf">书架</string>
+    <string name="shell_tab_mine">我的</string>
+
+    <!-- 占位页提示（feature 未装配时） -->
+    <string name="shell_placeholder_hint_home">:feature:home 尚未装配；装配后将在此显示书城首页（搜索行 48dp + 频道行 38dp 吸顶）。</string>
+    <string name="shell_placeholder_hint_category">分类页为范围裁剪后的 Tab；C 组未采集原版分类页，待补截图后实现。</string>
+    <string name="shell_placeholder_hint_shelf">:feature:shelf 尚未装配；装配后将在此显示书架（网格/列表 + 最近阅读）。</string>
+    <string name="shell_placeholder_hint_mine">:feature:mine 尚未装配；装配后将在此显示我的页（阅读偏好/字体大小/清理缓存/关于）。</string>
+
+    <!-- 启动链：18+ 年龄门 -->
+    <string name="shell_age_gate_title">年龄确认</string>
+    <string name="shell_age_gate_message">本服务仅面向年满18岁的用户，请确认您已满18岁</string>
+
+    <!-- 启动链：隐私协议 -->
+    <string name="shell_privacy_title">个人信息保护指引</string>
+    <string name="shell_privacy_message">以下是个人信息保护指引：\n《用户服务协议》\n《隐私政策》\n\n本应用为本地复刻工程，不接入真实服务、不上传任何数据。</string>
+
+    <!-- 弹窗按钮 -->
+    <string name="shell_gate_agree">同意并继续</string>
+    <string name="shell_gate_exit">退出</string>
+    <string name="shell_gate_reject">暂不同意</string>
+</resources>

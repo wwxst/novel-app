@@ -1,0 +1,25 @@
+﻿IMG: research\screenshots\original\015-tab-mine\screen.png
+## rowscan y0-420 th6
+y=72	delta=14.4	mean=#F9FCF8
+y=118	delta=6.8	mean=#E1E3E0
+y=119	delta=8.1	mean=#D9DBD8
+y=139	delta=8.3	mean=#E7E9E6
+y=141	delta=7.9	mean=#F4F7F3
+y=171	delta=13.3	mean=#F1F5EB
+y=261	delta=9.6	mean=#D7DEDD
+y=262	delta=11.1	mean=#CCD2D3
+y=277	delta=14.6	mean=#BCC2C4
+y=282	delta=8.0	mean=#C6CCCD
+y=283	delta=9.8	mean=#CFD5D5
+y=285	delta=6.3	mean=#CCD2D1
+y=290	delta=8.0	mean=#CFD5D7
+y=298	delta=6.1	mean=#C0C5C7
+y=302	delta=13.2	mean=#D0D6D6
+y=303	delta=19.1	mean=#E4E9E9
+y=304	delta=6.3	mean=#EAEFEF
+y=397	delta=9.4	mean=#FEFEFE
+## points
+540,100	#FFFFFF
+20,300	#F7F4EF
+540,300	#F3F7F3
+540,2350	#FAFAFA

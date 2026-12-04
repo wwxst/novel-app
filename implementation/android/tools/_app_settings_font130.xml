@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="key_boot_gate_done" value="true" />
+    <string name="key_mock_scenario">normal</string>
+    <int name="key_font_scale_level" value="4" />
+</map>

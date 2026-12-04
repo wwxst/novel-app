@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  :feature:home 的 AndroidManifest（library 清单，合并进 :app）。
+
+  RankFullActivity 在此注册（`:app` 不集中声明 feature Activity，见 WAVE1-STATUS.md §8-6）；
+  对外入口由 `:app-shell` 的 `ReplicaNavigator.openRankFull(tabId)` 反射类名
+  `com.example.novelreplica.feature.home.RankFullActivity` 打开。
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+
+        <activity
+            android:name=".RankFullActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Replica.Root" />
+
+    </application>
+
+</manifest>

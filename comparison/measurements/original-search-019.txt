@@ -1,0 +1,31 @@
+﻿IMG: research\screenshots\original\019-search-results\screen.png
+## rowscan y0-400 th6
+y=98	delta=8.4	mean=#EBE4E1
+y=99	delta=6.0	mean=#E7DEDB
+y=125	delta=7.3	mean=#ECE8E6
+y=206	delta=9.1	mean=#E8E8E8
+y=207	delta=10.5	mean=#DEDEDE
+y=239	delta=8.7	mean=#CECECE
+y=243	delta=11.3	mean=#DFDFDF
+y=244	delta=10.2	mean=#E9E9E9
+y=245	delta=9.7	mean=#F3F3F3
+y=279	delta=8.2	mean=#FEFEFE
+y=311	delta=23.0	mean=#E8E7E7
+y=325	delta=6.5	mean=#DBDBD9
+y=326	delta=6.8	mean=#D5D5D2
+y=327	delta=20.4	mean=#C1C0BE
+y=328	delta=13.4	mean=#B3B3B1
+y=329	delta=6.6	mean=#ADACAB
+y=330	delta=9.8	mean=#B6B6B4
+y=331	delta=9.1	mean=#BFBFBD
+y=332	delta=7.7	mean=#C7C7C5
+y=335	delta=8.6	mean=#BAB9B8
+y=349	delta=6.8	mean=#BFBBBB
+y=352	delta=10.2	mean=#C0BEBD
+y=362	delta=14.5	mean=#D5D3D3
+y=363	delta=13.6	mean=#E2E0E0
+y=364	delta=7.1	mean=#E9E7E7
+## points
+540,100	#EEEEEE
+540,230	#F6F6F6
+20,300	#F6F6F6

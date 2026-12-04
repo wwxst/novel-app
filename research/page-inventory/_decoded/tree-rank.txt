@@ -1,0 +1,289 @@
+FrameLayout  [0,0][1080,2400]
+  LinearLayout  [0,0][1080,2400]
+    FrameLayout  [0,0][1080,2400]
+      LinearLayout #action_bar_root [0,0][1080,2400]
+        FrameLayout #android:id/content [0,0][1080,2400]
+          com.dragon.read.pages.main.MainPageDrawerLayout #drawer_layout [0,0][1080,2400]
+            FrameLayout #rl_left_drawer_container [0,0][1080,2400]
+            FrameLayout #root_layout [0,0][1080,2400]
+              FrameLayout #fl_pre_play_container [0,0][1080,2400]
+              FrameLayout #frame_layout [0,0][1080,2400]
+              FrameLayout #fragment_frame [0,0][1080,2400]
+                FrameLayout  [0,0][1080,2400]
+                  FrameLayout #behavior_content_layout [0,0][1080,2400]
+                    ViewGroup #layout_coordinator [0,0][1080,2400]
+                      FrameLayout #view_pager_layout [0,0][1080,2400]
+                        viewpager.widget.ViewPager #book_mall_view_pager [0,0][1080,2400] {scroll}
+                          FrameLayout #root [0,0][1080,2400]
+                            ViewGroup #swipe_refresh_layout [0,284][1080,2284]
+                              FrameLayout #body_container [0,284][1080,2284]
+                                FrameLayout  [0,284][1080,2284]
+                                  recyclerview.widget.RecyclerView  [0,284][1080,2284] {scroll}
+                                    ViewGroup  [31,284][1049,1319]
+                                      ViewGroup #header_layout [31,326][1007,391]
+                                        recyclerview.widget.RecyclerView #rank_tab_list [31,326][806,391] {scroll}
+                                          TextView #name_tv [73,326][199,391] "推荐榜" {click}
+                                          TextView #name_tv [241,326][352,391] "完本榜" {click}
+                                          TextView #name_tv [394,326][505,391] "巅峰榜" {click}
+                                          TextView #name_tv [547,326][658,391] "新书榜" {click}
+                                          TextView #name_tv [700,326][806,391] "漫剧榜" {click}
+                                        LinearLayout #more_layout [837,326][1007,391]
+                                          TextView #more_tv [837,326][985,391] "完整榜单"
+                                          ImageView #more_iv [996,349][1007,367]
+                                      LinearLayout #content_container [31,391][1049,1319]
+                                        FrameLayout  [31,391][1049,1319]
+                                          ViewGroup  [31,433][1049,1277]
+                                            FrameLayout  [31,433][1049,1277]
+                                              FrameLayout #over_scroll_layout [31,433][1049,1277]
+                                                recyclerview.widget.RecyclerView #scroll_recycler [31,433][1049,1277] {scroll}
+                                                  FrameLayout  [31,433][551,1277]
+                                                    recyclerview.widget.RecyclerView #page_list [73,433][541,1277]
+                                                      FrameLayout  [73,433][541,620]
+                                                        ViewGroup #normal_book [73,433][541,620] {click}
+                                                          FrameLayout #book_cover_sdv [73,433][189,606]
+                                                            FrameLayout #book_cover [73,433][189,606]
+                                                              FrameLayout #cover_inside [73,433][189,595]
+                                                                ImageView #book_origin_cover [73,433][189,595]
+                                                                ImageView #book_cover_mask [73,433][189,595]
+                                                          TextView #rank_tv [189,438][247,489] "9"
+                                                          TextView #name_tv [247,438][541,554] "退役老公是豪门继承人"
+                                                          FrameLayout #line0_container [247,564][541,609]
+                                                            LinearLayout #line0_tag_layout [247,564][541,609]
+                                                              TextView  [247,564][418,609] "7587万热度"
+                                                      FrameLayout  [73,652][541,839]
+                                                        ViewGroup #normal_book [73,652][541,839] {click}
+                                                          FrameLayout #book_cover_sdv [73,652][189,825]
+                                                            FrameLayout #book_cover [73,652][189,825]
+                                                              FrameLayout #cover_inside [73,652][189,814]
+                                                                ImageView #book_origin_cover [73,652][189,814]
+                                                                ImageView #book_cover_mask [73,652][189,814]
+                                                          TextView #rank_tv [189,657][247,708] "10"
+                                                          TextView #name_tv [247,657][541,773] "入赘三年，神医身份瞒不住了"
+                                                          FrameLayout #line0_container [247,783][541,828]
+                                                            LinearLayout #line0_tag_layout [247,783][541,828]
+                                                              TextView  [247,783][418,828] "7292万热度"
+                                                      FrameLayout  [73,871][541,1058]
+                                                        ViewGroup #normal_book [73,871][541,1058] {click}
+                                                          FrameLayout #book_cover_sdv [73,871][189,1044]
+                                                            FrameLayout #book_cover [73,871][189,1044]
+                                                              FrameLayout #cover_inside [73,871][189,1033]
+                                                                ImageView #book_origin_cover [73,871][189,1033]
+                                                                ImageView #book_cover_mask [73,871][189,1033]
+                                                          TextView #rank_tv [189,876][247,927] "11"
+                                                          TextView #name_tv [247,876][541,992] "发配东莞，和两个精神小妹挤宿舍"
+                                                          FrameLayout #line0_container [247,1002][541,1047]
+                                                            LinearLayout #line0_tag_layout [247,1002][541,1047]
+                                                              TextView  [247,1002][418,1047] "7285万热度"
+                                                      FrameLayout  [73,1090][541,1277]
+                                                        ViewGroup #normal_book [73,1090][541,1277] {click}
+                                                          FrameLayout #book_cover_sdv [73,1090][189,1263]
+                                                            FrameLayout #book_cover [73,1090][189,1263]
+                                                              FrameLayout #cover_inside [73,1090][189,1252]
+                                                                ImageView #book_origin_cover [73,1090][189,1252]
+                                                                ImageView #book_cover_mask [73,1090][189,1252]
+                                                          TextView #rank_tv [189,1095][247,1146] "12"
+                                                          TextView #name_tv [247,1095][541,1211] "权力巅峰：从借调市纪委开始"
+                                                          FrameLayout #line0_container [247,1221][541,1266]
+                                                            LinearLayout #line0_tag_layout [247,1221][541,1266]
+                                                              TextView  [247,1221][477,1266] "20个老书虫在看"
+                                                              View  [477,1241][482,1246]
+                                                              TextView  [482,1222][541,1265] "7216万热度"
+                                                  FrameLayout  [551,433][1049,1249]
+                                                    recyclerview.widget.RecyclerView #page_list [593,433][1049,1249]
+                                                      FrameLayout  [593,433][1049,606]
+                                                        ViewGroup #normal_book [593,433][1049,606] {click}
+                                                          FrameLayout #book_cover_sdv [593,433][709,606]
+                                                            FrameLayout #book_cover [593,433][709,606]
+                                                              FrameLayout #cover_inside [593,433][709,595]
+                                                                ImageView #book_origin_cover [593,433][709,595]
+                                                                ImageView #book_cover_mask [593,433][709,595]
+                                                          TextView #rank_tv [709,438][767,489] "13"
+                                                          TextView #name_tv [767,438][1049,492] "侵占媚骨"
+                                                          FrameLayout #line0_container [767,502][1049,547]
+                                                            LinearLayout #line0_tag_layout [767,502][1049,547]
+                                                              TextView  [767,502][938,547] "6850万热度"
+                                                      FrameLayout  [593,638][1049,811]
+                                                        ViewGroup #normal_book [593,638][1049,811] {click}
+                                                          FrameLayout #book_cover_sdv [593,638][709,811]
+                                                            FrameLayout #book_cover [593,638][709,811]
+                                                              FrameLayout #cover_inside [593,638][709,800]
+                                                                ImageView #book_origin_cover [593,638][709,800]
+                                                                ImageView #book_cover_mask [593,638][709,800]
+                                                          TextView #rank_tv [709,643][767,694] "14"
+                                                          TextView #name_tv [767,643][1049,697] "茅山鬼术，只杀不度"
+                                                          FrameLayout #line0_container [767,707][1049,752]
+                                                            LinearLayout #line0_tag_layout [767,707][1049,752]
+                                                              TextView  [767,707][938,752] "6510万热度"
+                                                      FrameLayout  [593,843][1049,1030]
+                                                        ViewGroup #normal_book [593,843][1049,1030] {click}
+                                                          FrameLayout #book_cover_sdv [593,843][709,1016]
+                                                            FrameLayout #book_cover [593,843][709,1016]
+                                                              FrameLayout #cover_inside [593,843][709,1005]
+                                                                ImageView #book_origin_cover [593,843][709,1005]
+                                                                ImageView #book_cover_mask [593,843][709,1005]
+                                                          TextView #rank_tv [709,848][767,899] "15"
+                                                          TextView #name_tv [767,848][1049,964] "结婚三年完璧，重生她随军去圆房"
+                                                          FrameLayout #line0_container [767,974][1049,1019]
+                                                            LinearLayout #line0_tag_layout [767,974][1049,1019]
+                                                              TextView  [767,974][938,1019] "6463万热度"
+                                                      FrameLayout  [593,1062][1049,1249]
+                                                        ViewGroup #normal_book [593,1062][1049,1249] {click}
+                                                          FrameLayout #book_cover_sdv [593,1062][709,1235]
+                                                            FrameLayout #book_cover [593,1062][709,1235]
+                                                              FrameLayout #cover_inside [593,1062][709,1224]
+                                                                ImageView #book_origin_cover [593,1062][709,1224]
+                                                                ImageView #book_cover_mask [593,1062][709,1224]
+                                                          TextView #rank_tv [709,1067][767,1118] "16"
+                                                          TextView #name_tv [767,1067][1049,1183] "老板是顶级魅魔，我尝一次没事吧"
+                                                          FrameLayout #line0_container [767,1193][1049,1238]
+                                                            LinearLayout #line0_tag_layout [767,1193][1049,1238]
+                                                              TextView  [767,1193][861,1238] "“细糠”"
+                                                              View  [861,1213][866,1218]
+                                                              TextView  [866,1193][1037,1238] "6095万热度"
+                                            View #left_shadow_slide_page [31,433][73,1277]
+                                            View #right_shadow_slide_page [1007,433][1049,1277]
+                                    FrameLayout  [0,1340][1080,2284]
+                                      viewpager.widget.ViewPager #view_pager2 [0,1340][1080,2284]
+                                        recyclerview.widget.RecyclerView  [0,1340][1080,2284]
+                                          FrameLayout #root_container [0,1340][1080,2284]
+                                            FrameLayout  [0,1340][1080,2284]
+                                              recyclerview.widget.RecyclerView #recycler_view [0,1340][1080,2284] {scroll}
+                                                FrameLayout #holder_staggered_kmp_dynamic [32,1340][530,2256] {click}
+                                                  FrameLayout #kmp_item_container_view [32,1340][530,2256]
+                                                    compose.ui.platform.ComposeView #kmp_compose_view [32,1340][530,2256]
+                                                      View  [32,1340][530,2256]
+                                                        View  [32,1340][530,2256] {click}
+                                                          View  [32,1340][530,2037]
+                                                          View  [32,1953][530,2037]
+                                                          TextView  [58,1971][134,2016] "9.0分"
+                                                          TextView  [58,2058][202,2111] "混沌古鼎"
+                                                          TextView  [58,2122][504,2224] "天武历十七年，十大封号武帝之一，剑帝任逍遥于天魔山脉陨落，百年后，一个名为陆宸的少年从天元小城走出，…"
+                                                FrameLayout #holder_staggered_kmp_dynamic [550,1340][1048,2256] {click}
+                                                  FrameLayout #kmp_item_container_view [550,1340][1048,2256]
+                                                    compose.ui.platform.ComposeView #kmp_compose_view [550,1340][1048,2256]
+                                                      View  [550,1340][1048,2256]
+                                                        View  [550,1340][1048,2256] {click}
+                                                          View  [550,1340][1048,2037]
+                                                          View  [550,1953][1048,2037]
+                                                          TextView  [576,1971][652,2016] "8.3分"
+                                                          TextView  [576,2058][756,2111] "桃花美人村"
+                                                          TextView  [576,2122][1022,2224] "山清水秀的桃花村盛产美女，村里的穷小子龙春因为生病的父亲，回到老家务农，结果被村霸打成痴呆，失去记忆…"
+                                                FrameLayout #holder_staggered_kmp_dynamic [32,2277][530,2284] {click}
+                                                  FrameLayout #kmp_item_container_view [32,2277][530,2284]
+                                                    compose.ui.platform.ComposeView #kmp_compose_view [32,2277][530,2284]
+                                                      View  [32,2277][530,2400]
+                                                        View  [32,2277][530,2400] {click}
+                                                          View  [32,2277][530,2400]
+                                                          View  [0,0][0,0]
+                                                          TextView  [0,0][0,0] "9.4分"
+                                                          TextView  [0,0][0,0] "官场之绝对权力"
+                                                          TextView  [0,0][0,0] "身处俗世职场江湖，心怀赤诚坚守底线。一路历经风雨历练，沉稳处事从容前行，在岁月磨砺中沉淀自我，踏稳每…"
+                                                          View  [0,0][0,0]
+                                                            View  [0,0][0,0] desc="tag_img"
+                                                            TextView  [0,0][0,0] "·历史上榜"
+                                                FrameLayout #holder_staggered_kmp_dynamic [550,2277][1048,2284] {click}
+                                                  FrameLayout #kmp_item_container_view [550,2277][1048,2284]
+                                                    compose.ui.precompose.PreComposeView  [550,2277][1048,2284]
+                                                      View  [550,2277][1048,2400]
+                                                        View  [550,2277][1048,2400] {click}
+                                                          View  [550,2277][1048,2400]
+                                                          View  [576,2319][1022,2400] {click}
+                                                            View  [576,2319][681,2400]
+                                                              View  [576,2319][681,2400]
+                                                            TextView  [702,2324][1022,2400] "番茄里最好看的书（前三）"
+                                                            TextView  [0,0][0,0] "拯救了171.4万人的书荒"
+                                                          View  [0,0][0,0] {click}
+                                                            View  [0,0][0,0]
+                                                              View  [0,0][0,0]
+                                                            TextView  [0,0][0,0] "有没有那种低山臭水遇知音的小说啊！"
+                                                            TextView  [0,0][0,0] "拯救了49.6万人的书荒"
+                                                          View  [0,0][0,0] {click}
+                                                            View  [0,0][0,0]
+                                                              View  [0,0][0,0]
+                                                            TextView  [0,0][0,0] "有能让我在床上笑成蛆的小说吗"
+                                                            TextView  [0,0][0,0] "拯救了306.1万人的书荒"
+                                                          View  [0,0][0,0]
+                                                            TextView  [0,0][0,0] "书荒广场"
+                                                            View  [0,0][0,0]
+                                  FrameLayout  [933,2126][1049,2242]
+                                    ViewGroup #root_view [933,2126][1049,2242]
+                                      FrameLayout #trigger_layout [933,2126][1049,2242] {click}
+                                        View #mask_view [933,2126][1049,2242]
+                                        ImageView #trigger_view [959,2152][1022,2215]
+                      LinearLayout #app_bar [0,63][1080,273]
+                        FrameLayout #collapsing_toolbar_layout [0,63][1080,273]
+                          appcompat.widget.LinearLayoutCompat #new_search_area [0,63][1080,187]
+                            FrameLayout  [32,63][854,163] {click}
+                              compose.ui.platform.ComposeView  [32,63][854,163]
+                                View  [32,63][854,163]
+                                  View  [32,63][854,163]
+                                    View  [69,87][122,140]
+                                    View  [138,63][854,163]
+                                      TextView  [138,87][381,139] "经典老歌400首"
+                            ViewGroup #top_right_holder [880,63][1048,162] {click}
+                              ImageView #top_right_icon [906,94][943,131]
+                              TextView #top_right_text [948,86][1022,140] "分类"
+                          ViewGroup #tool_bar [0,163][1080,273]
+                            appcompat.widget.LinearLayoutCompat  [0,174][1080,273]
+                              FrameLayout #book_mall_tab_layout [0,174][1080,273]
+                                HorizontalScrollView #book_mall_tab [11,174][1048,273] {scroll}
+                                  LinearLayout  [11,174][1048,252]
+                                    FrameLayout  [11,174][126,252] {click}
+                                      FrameLayout  [32,174][126,252]
+                                        LinearLayout #ll_tab_content_layout [32,183][126,252]
+                                          TextView #tab_text [32,183][126,252] "推荐"
+                                          FrameLayout  [126,183][126,226]
+                                    FrameLayout  [168,174][252,252] {click}
+                                      FrameLayout  [168,174][252,252]
+                                        LinearLayout #ll_tab_content_layout [168,191][252,252]
+                                          TextView #tab_text [168,191][252,252] "小说"
+                                          FrameLayout  [252,191][252,234]
+                                    FrameLayout  [294,174][378,252] {click}
+                                      FrameLayout  [294,174][378,252]
+                                        LinearLayout #ll_tab_content_layout [294,191][378,252]
+                                          TextView #tab_text [294,191][378,252] "经典"
+                                          FrameLayout  [378,191][378,234]
+                                    FrameLayout  [420,174][504,252] {click}
+                                      FrameLayout  [420,174][504,252]
+                                        LinearLayout #ll_tab_content_layout [420,191][504,252]
+                                          TextView #tab_text [420,191][504,252] "知识"
+                                          FrameLayout  [504,191][504,234]
+                                    FrameLayout  [546,174][630,252] {click}
+                                      ViewGroup  [546,174][630,252]
+                                        TextView #tab_text [546,191][630,252] "听书"
+                                    FrameLayout  [672,174][756,252] {click}
+                                      FrameLayout  [672,174][756,252]
+                                        LinearLayout #ll_tab_content_layout [672,191][756,252]
+                                          TextView #tab_text [672,191][756,252] "看剧"
+                                          FrameLayout  [756,191][756,234]
+                                    FrameLayout  [798,174][882,252] {click}
+                                      FrameLayout  [798,174][882,252]
+                                        LinearLayout #ll_tab_content_layout [798,191][882,252]
+                                          TextView #tab_text [798,191][882,252] "视频"
+                                          FrameLayout  [882,191][882,234]
+                                    FrameLayout  [924,174][1008,252] {click}
+                                      FrameLayout  [924,174][1008,252]
+                                        LinearLayout #ll_tab_content_layout [924,191][1008,252]
+                                          TextView #tab_text [924,191][1008,252] "短篇"
+                                          FrameLayout  [1008,191][1008,234]
+                  ViewGroup  [0,0][1080,2400]
+                    viewpager.widget.ViewPager  [0,0][1080,2400] {scroll}
+                      View  [0,0][1080,2400]
+                    ImageView  [0,0][1080,747]
+                  ImageView #header_fixed_bg [0,0][1080,1]
+              FrameLayout  [0,2284][1080,2400]
+                FrameLayout #bottom_bar_layout [0,2284][1080,2400]
+                  FrameLayout #main_bottom_bar_container [0,2284][1080,2400]
+                    FrameLayout  [0,2284][1080,2400]
+                      ViewGroup #radio_group [21,2284][1059,2400]
+                        ViewGroup #bottom_tab_bookstore [21,2284][281,2400] {click}
+                          TextView #name_view [109,2311][193,2373] "书城"
+                        ViewGroup #bottom_tab_series [281,2284][540,2400] {click}
+                          TextView #name_view [369,2311][453,2373] "短剧"
+                          TextView #msg_bubble_view [438,2302][506,2349] "免费"
+                        ViewGroup #bottom_tab_bookshelf [540,2284][800,2400] {click}
+                          TextView #name_view [628,2311][712,2373] "书架"
+                        FrameLayout #bottom_tab_mine [800,2284][1059,2400] {click}
+                          ViewGroup #root_layout [800,2284][1059,2400]
+                            TextView #name_view [888,2311][972,2373] "我的"
+          View #videoshop_helper_view [0,0][1,1]

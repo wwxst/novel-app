@@ -1,0 +1,35 @@
+androidx.core.content.FileProvider  exported=false
+androidx.startup.InitializationProvider  exported=false
+com.bytedance.common.wschannel.WsChannelMultiProcessSharedProvider  exported=false
+com.bytedance.dataplatform.ABExtraProvider  exported=false
+com.bytedance.caijing.sdk.infra.base.api.plugin.provider.CJPayFileProvider  exported=false
+com.bytedance.bdturing.ttnet.BdTuringInitProvider  exported=false
+com.bytedance.upc.cache.ApiMultiProcessSharedProvider  exported=false
+com.ss.android.token.AuthTokenMultiProcessSharedProvider  exported=false
+com.ss.android.token.TokenObjectProvider  exported=false
+com.bytedance.timon.permission.storage.model.TimonMediaFileProvider  exported=false
+com.dragon.reader.lib.context.ReaderContentProvider  exported=false
+com.dragon.reader.simple.SimpleContentProvider  exported=false
+com.bytedance.apm.battery.dao.MonitorContentProvider  exported=false
+com.ss.android.push.PushFileProvider  exported=false
+android.support.v4.content.FileProvider  exported=false
+com.bytedance.push.alliance.partner.Provider1  exported=true  process=:smp
+com.bytedance.push.alliance.partner.Provider2  exported=true  process=:smp
+com.bytedance.push.alliance.partner.Provider3  exported=true  process=:smp
+com.bytedance.push.alliance.partner.Provider4  exported=true  process=:push
+com.bytedance.push.alliance.partner.MainProvider1  exported=true
+com.bytedance.push.alliance.partner.MainProvider2  exported=true
+com.bytedance.push.alliance.DepthsProcessProvider  exported=false  process=:smp
+com.bytedance.push.alliance.partner.MainProvider3  exported=true
+com.bytedance.alliance.base.component.PreLoadMainProcessProvider  exported=false
+com.bytedance.apm.util.MultiProcessSharedPreferences  exported=false
+com.ss.android.pushmanager.setting.PushMultiProcessSharedProvider  exported=false
+com.bytedance.ug.sdk.share.impl.provider.ShareSdkProvider  exported=false
+com.a.d.DpProvider  exported=true  process=:depths_disable_art_image_process
+com.bytedance.bdinstall.BDInstallProvider  exported=false
+com.bytedance.push.settings.storage.MainProcessSettingsProvider  exported=false
+com.bytedance.push.settings.storage.SmpProcessSettingsProvider  exported=false  process=:smp
+com.adjust.sdk.SystemLifecycleContentProvider  exported=false
+com.huawei.hms.support.api.push.PushProvider  exported=true
+com.xiaomi.push.service.logupload.LogUploadFileProvider  exported=false
+com.huawei.agconnect.core.provider.AGConnectInitializeProvider  exported=false

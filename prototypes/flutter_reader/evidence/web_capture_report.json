@@ -1,0 +1,373 @@
+{
+  "base": "http://127.0.0.1:8799",
+  "viewport": {
+    "width": 411,
+    "height": 914,
+    "dpr": 2.625
+  },
+  "pages": [
+    {
+      "index": 0,
+      "file": "screenshots/web-page-0.png",
+      "dataReadyMs": 4407,
+      "screenshotSize": {
+        "width": 1079,
+        "height": 2399
+      }
+    },
+    {
+      "index": 1,
+      "file": "screenshots/web-page-1.png",
+      "dataReadyMs": 439,
+      "screenshotSize": {
+        "width": 1079,
+        "height": 2399
+      }
+    },
+    {
+      "index": 2,
+      "file": "screenshots/web-page-2.png",
+      "dataReadyMs": 430,
+      "screenshotSize": {
+        "width": 1079,
+        "height": 2399
+      }
+    },
+    {
+      "index": 3,
+      "file": "screenshots/web-page-3.png",
+      "dataReadyMs": 423,
+      "screenshotSize": {
+        "width": 1079,
+        "height": 2399
+      }
+    },
+    {
+      "index": 4,
+      "file": "screenshots/web-page-4.png",
+      "dataReadyMs": 411,
+      "screenshotSize": {
+        "width": 1079,
+        "height": 2399
+      }
+    },
+    {
+      "index": 5,
+      "file": "screenshots/web-page-5.png",
+      "dataReadyMs": 374,
+      "screenshotSize": {
+        "width": 1079,
+        "height": 2399
+      }
+    },
+    {
+      "index": 6,
+      "file": "screenshots/web-page-6.png",
+      "dataReadyMs": 334,
+      "screenshotSize": {
+        "width": 1079,
+        "height": 2399
+      }
+    },
+    {
+      "index": 7,
+      "file": "screenshots/web-page-7.png",
+      "dataReadyMs": 421,
+      "screenshotSize": {
+        "width": 1079,
+        "height": 2399
+      }
+    }
+  ],
+  "debug": {
+    "file": "screenshots/debug-web-page-0.png",
+    "screenshotSize": {
+      "width": 1079,
+      "height": 2399
+    },
+    "dump": {
+      "pages": 8,
+      "totalLines": 94,
+      "linesPerPage": [
+        10,
+        0,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "firstLineChars": [
+        13,
+        0,
+        13,
+        4,
+        8,
+        5,
+        15,
+        13
+      ],
+      "pageAnchors": [
+        {
+          "blockIndex": null,
+          "charOffset": 0
+        },
+        {
+          "blockIndex": 4,
+          "charOffset": 0
+        },
+        {
+          "blockIndex": 5,
+          "charOffset": 0
+        },
+        {
+          "blockIndex": 9,
+          "charOffset": 28
+        },
+        {
+          "blockIndex": 14,
+          "charOffset": 28
+        },
+        {
+          "blockIndex": 19,
+          "charOffset": 28
+        },
+        {
+          "blockIndex": 24,
+          "charOffset": 13
+        },
+        {
+          "blockIndex": 29,
+          "charOffset": 0
+        }
+      ],
+      "pageUsedHeightDp": [
+        653.8285714285713,
+        0,
+        812.190476190476,
+        831.2380952380951,
+        831.2380952380951,
+        831.2380952380951,
+        812.190476190476,
+        812.190476190476
+      ],
+      "blockLines": [
+        2,
+        2,
+        3,
+        3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "blockCharCounts": [
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          13,
+          15,
+          3
+        ],
+        [
+          13,
+          15,
+          4
+        ],
+        [],
+        [
+          13,
+          15,
+          7
+        ],
+        [
+          13,
+          15,
+          4
+        ],
+        [
+          13,
+          15,
+          4
+        ],
+        [
+          13,
+          15,
+          3
+        ],
+        [
+          13,
+          15,
+          4
+        ],
+        [
+          13,
+          15,
+          3
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          13,
+          14,
+          7
+        ],
+        [
+          12,
+          15,
+          2
+        ],
+        [
+          13,
+          15,
+          8
+        ],
+        [
+          13,
+          15,
+          3
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          13,
+          15,
+          5
+        ],
+        [
+          13,
+          15,
+          2
+        ],
+        [
+          13,
+          15,
+          5
+        ],
+        [
+          13,
+          15,
+          7
+        ],
+        [
+          13,
+          15,
+          9
+        ],
+        [
+          13,
+          15,
+          6
+        ],
+        [
+          13,
+          15,
+          4
+        ],
+        [
+          13,
+          15,
+          11
+        ],
+        [
+          13,
+          15,
+          6
+        ],
+        [
+          12,
+          15,
+          8
+        ],
+        [
+          13,
+          15,
+          2
+        ],
+        [
+          13,
+          15,
+          10
+        ],
+        [
+          13,
+          14,
+          2
+        ],
+        [
+          13,
+          15,
+          5
+        ],
+        [
+          13,
+          15,
+          10
+        ],
+        [
+          13,
+          15,
+          3
+        ],
+        [
+          13,
+          8
+        ]
+      ],
+      "fontReady": true,
+      "fontReadyMs": 78.4,
+      "paginateMedianMs": 2.55,
+      "paginateSamplesMs": [
+        2.3,
+        2.399,
+        2.5,
+        2.5,
+        2.5,
+        2.6,
+        2.601,
+        2.899,
+        3.1,
+        4.2
+      ],
+      "assetLoadMs": 91.099,
+      "firstFrameMs": 238
+    }
+  }
+}
