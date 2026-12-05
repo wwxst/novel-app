@@ -1,14 +1,15 @@
 # 项目状态
 
-- **当前开发目标：** Android 原生 Kotlin。
+- **产品定位：** 自主研发的小说阅读 App。
+- **当前开发平台：** Android。
 - **正式工程：** implementation/android/。
-- **Flutter / Web / iOS：** 当前不开发。
-- **APK 逆向：** 已结束，不再作为日常工作。
-- **数据方式：** 当前工程使用本地 Mock 与本地持久化，不接入番茄小说原版服务端。
+- **主要技术：** Kotlin 原生 Android、多模块 Gradle 工程。
+- **Flutter / Web / iOS：** 当前不在实施范围。
+- **数据方式：** 本地 Mock 数据与本地持久化。
 
 ## 当前验证状态
 
-本次只整理仓库文档和历史资料，没有运行 Android 构建或测试。因此，当前 main 分支的构建与测试状态尚未重新确认；不要沿用旧报告中的测试数字。
+本次仅更新项目文档，没有运行 Android 构建或测试。因此，当前 main 分支的构建与测试状态尚未重新确认。
 
 建立当前基线：
 
@@ -17,4 +18,4 @@ gradle -p implementation\android test
 gradle -p implementation\android assembleDebug
 ~~~
 
-之后按实际执行结果更新本文件。不要复制历史验收报告中的旧数字。
+之后根据实际执行结果更新本文件，不沿用未经重新验证的历史测试数字。

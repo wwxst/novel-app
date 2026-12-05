@@ -1,6 +1,6 @@
 # Android 工程
 
-本目录是唯一正式产品工程，使用 Kotlin 原生 Android。
+本目录是小说阅读 App 的正式产品工程，使用 Kotlin 原生 Android。
 
 ## 模块
 
