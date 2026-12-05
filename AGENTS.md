@@ -4,7 +4,7 @@
 
 **当前正式开发路线：Android 原生 Kotlin。Flutter 不再作为产品实现方案。** `prototypes/flutter_reader/` 与 `prototypes/web-reader/` 只保留为历史技术验证材料，不是正式产品模块。
 当前实施范围以 Android 原生 App 为准；iOS / Web 不属于当前实施任务，未来如需增加，必须另行获得用户确认。
-当前决策、进度和文档入口：`docs/PROJECT-DECISIONS.md`、`docs/PROJECT-STATUS.md`、`docs/DOCUMENT-INDEX.md`.
+当前决策、进度和文档入口：`docs/PROJECT-DECISIONS.md`、`docs/PROJECT-STATUS.md`、`docs/DOCUMENT-INDEX.md`。
 以下规则对任何进入本仓库的 Agent 生效，优先级高于进度、成本与"多数专家同意"。
 
 ## 1. 对抗式评审是强制流程，不是可选项
