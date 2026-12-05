@@ -1,6 +1,10 @@
 # AGENTS.md — 本项目对 AI 协作的硬性规定
 
-本项目是「番茄小说（com.dragon.read.oversea.gp 7.4.3.32）」Android / iOS / Web 三端的逆向研究与复刻工程。
+本项目是「番茄小说（com.dragon.read.oversea.gp 7.4.3.32）」的 Android 原生复刻工程。
+
+**当前正式开发路线：Android 原生 Kotlin。Flutter 不再作为产品实现方案。** `prototypes/flutter_reader/` 与 `prototypes/web-reader/` 只保留为历史技术验证材料，不是正式产品模块。
+当前实施范围以 Android 原生 App 为准；iOS / Web 不属于当前实施任务，未来如需增加，必须另行获得用户确认。
+当前决策、进度和文档入口：`docs/PROJECT-DECISIONS.md`、`docs/PROJECT-STATUS.md`、`docs/DOCUMENT-INDEX.md`.
 以下规则对任何进入本仓库的 Agent 生效，优先级高于进度、成本与"多数专家同意"。
 
 ## 1. 对抗式评审是强制流程，不是可选项
@@ -26,10 +30,12 @@
 - 每个质疑条目必须有状态：`open` / `rejected(有证据)` / `fixed` / `accepted-risk(用户签字)`。
 - `accepted-risk` 只能由用户确认，Agent 不得自行降级。
 
-## 4. 两阶段工作流
+## 4. 当前工作流
 
-- **阶段一：逆向研究与架构验证**——确定原版到底怎么工作、三端采用什么技术；产出带证据的选型报告并经独立裁决，用户确认后方可进入阶段二。
-- **阶段二：功能复刻与持续找茬**——按模块开发，一个模块开发完就验收一个模块，每个模块都要重新对照原版 APK 主动找茬，最后做全量回归。
+- 逆向研究、产品分析和 Android 架构选型已形成历史资料；不要把旧任务台账里的「未开始」状态当成当前进度。
+- 当前开发主线是 **Android 原生 Kotlin**：按模块继续实现、修复和验收。
+- 每个模块开发完就对照原版 APK 验收；修复必须有代码依据、测试或设备证据。
+- Flutter、WebView、Compose、KMP 等路线不得自行替换当前 Android View 架构；确需调整时先提交方案并取得用户确认。
 
 ## 5. 每个模块的"主动找茬"清单（至少覆盖）
 

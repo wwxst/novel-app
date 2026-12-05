@@ -1,5 +1,7 @@
 # 实现计划（implementation-plan）：可派发任务拆分
 
+> **历史计划（2026-11-23）**：本文是开发前的任务拆分方案，T01–T23 是当时的计划编号，不是当前待办清单，也不能据此判断任务仍未开始。当前进度与下一步以 [PROJECT-STATUS](../docs/PROJECT-STATUS.md) 和 [OPEN-ISSUES-FINAL](../issues/OPEN-ISSUES-FINAL.md) 为准。当前技术路线为 Android 原生 Kotlin。
+
 - **任务**：task-6 / P3-I（子项 7：按模块拆分可并行任务 + 依赖 + 复杂度）
 - **负责人**：architect（I 组）
 - **时间**：2026-11-23

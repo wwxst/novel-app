@@ -1,5 +1,7 @@
 # 第一阶段：并行研究计划与团队编制
 
+> **历史研究计划（2026-11-23）**：本文记录第一阶段的初始团队分工与研究波次。不要再按本文派发任务或把「待启动」当作当前状态；研究产物已沉淀到 `research/`、`design-spec/`、`architecture/`，当前开发状态见 [PROJECT-STATUS](../docs/PROJECT-STATUS.md)。
+
 > 依据：`reports/environment-baseline.md` 的实测环境 + `docs/RESEARCH-CONVENTIONS.md` 的协作纪律。
 > 本文件是任务分配的权威说明；实时状态以 Team Task Board 为准。
 

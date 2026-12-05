@@ -1,11 +1,13 @@
 # 复刻架构（ARCHITECTURE）
 
+> **当前有效范围（2026-12-05）**：本文件是 Android 原生 Kotlin 工程的架构依据。Flutter 已退出产品路线；iOS / Web 暂不属于当前实施范围。多端方案分析仅作历史研究，不得覆盖本决策。当前项目状态见 [PROJECT-STATUS](../docs/PROJECT-STATUS.md)。
+
 - **任务**：task-6 / P3-I（子项 3、4、5 的架构侧）
 - **负责人**：architect（I 组）
 - **时间**：2026-11-23
 - **证据范围**：同 `options-comparison.md` §证据范围（A/B/C/E/G 组报告 + 环境基线）。本文件**不新增逆向**。
 - **覆盖边界**：只定义"复刻工程"的架构与模块边界；不定义实现细节（见 `implementation-plan.md`）、不定义表结构（见 `data-schema.md`）、不定义分页算法（见 `reader-engine-design.md`）。
-- **未解决项**：D/F/H 三组未返回，相关处标「待 D/F/H」。
+- **历史备注**：文档创建时 D/F/H 组尚未返回；这些标记不是当前任务状态。当前未完成项以 `issues/OPEN-ISSUES-FINAL.md` 的最新汇总为准。
 
 > 标记：`[A:]`=apk-analysis，`[B:]`=product-map/page-inventory，`[C:]`=design-spec，`[E:]`=reader-mechanics，`[G:]`=reverse-engineering，`[Env:]`=reports/environment-baseline.md。
 > 「设计选择」= 本文件新增决策，后附它依据的观察事实编号。

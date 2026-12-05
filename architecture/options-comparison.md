@@ -1,5 +1,7 @@
 # 技术方案比较与裁决（options-comparison）
 
+> **文档状态**：这是 Android 应用内部的 UI 技术选型记录，当前仍以 Kotlin + View + 自绘阅读器为正式架构。它不是 iOS / Web / Flutter 的跨平台路线决策；跨平台旧评审已归档，见 [文档索引](../docs/DOCUMENT-INDEX.md)。
+
 - **任务**：task-6 / P3-I 技术架构选型与实现计划（子项 1、2）
 - **负责人**：architect（I 组）
 - **时间**：2026-11-23

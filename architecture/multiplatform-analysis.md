@@ -1,5 +1,7 @@
 # 三端方案分析：Android / H5 / iOS（全页面）
 
+> **历史研究，不是当前实施方案（2026-12-05）**：本文讨论过 Android / H5 / iOS 的组合路线，文中 H5 独立开发等建议已不代表当前计划。当前正式开发继续使用 Android 原生 Kotlin；Flutter 不做产品实现，iOS / Web 暂不进入当前实施范围。请以 [PROJECT-DECISIONS](../docs/PROJECT-DECISIONS.md) 为准。
+
 - **任务**：把现有复刻 App 的**全部页面**做到 H5 与 iOS
 - **时间**：2026-11-23
 - **前置**：`architecture/options-comparison.md`（当时只在 Android 内部比较 View/Compose/WebView/混合；跨平台栈未入候选，本文补上）

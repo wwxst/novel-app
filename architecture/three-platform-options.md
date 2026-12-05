@@ -1,11 +1,8 @@
 # 三端架构候选方案（供反方质疑与独立裁决）
 
-> **状态：已被裁决修正，保留作质疑输入。最终结论见 `reports/three-platform-review.md`（推荐方案 A：三端原生 + 共享契约）。**
-> 裁决推翻的三个假设：
-> ① 方案 B 首期是 **3 套 UI**（Kotlin/Dart/TS），不是本文 §1/§3 写的 2 套；
-> ② 按同口径 B 是 522–1,062 人日（本文 §2 的 500–750 取的是"低于乐观下界~中位"，不能用）；
-> ③ "未来可迁移"期权未定价，回收期 8–27 年、EV 边缘为负，不能作为推荐理由。
-> 另：§0/§4 的 Web 原型数字已过期（冷分页现为 37.7ms，见 `prototypes/web-reader/out/measure.json` 快照 20:53:56；段距额外为 50）。
+> **文档状态：历史候选方案（2026-11-23）**。本文只记录当时的多端候选与质疑，不是当前开发指令。
+> **当前决策（2026-12-05）**：继续开发 Android 原生 Kotlin；Flutter 不再作为产品路线。iOS / Web 暂不纳入当前实施范围。本文中「最终结论」等历史表述不得覆盖当前决策。
+> 原型与评审证据保留供追溯，不代表需要继续开发或集成。
 
 > 输入：`research/three-platform-review/phase1-facts.md`、`reports/android-expert-audit.md`、`prototypes/web-reader/`、`prototypes/flutter_reader/`
 > 本文由主控汇总，只做"提出方案"，不代表最终裁决。反方 A/B 与独立验收专家见 `reports/three-platform-review.md`。

@@ -1,5 +1,7 @@
 # 番茄小说 APK 逆向研究与高保真复刻 — 最终报告
 
+> **历史验收快照（2026-11-23）**：本文记录 P25 冻结包的最终验收结果，是当时的证据快照，不是当前实时进度，也不代表仓库 HEAD 已在本次整理中重新构建。后续开发状态请看 [PROJECT-STATUS](../docs/PROJECT-STATUS.md)，遗留问题看 [OPEN-ISSUES-FINAL](../issues/OPEN-ISSUES-FINAL.md)。
+
 日期：2026-11-23　目标：`com.dragon.read.oversea.gp` 7.4.3.32（XAPK，332,382,470 B，SHA-256 `37BFBDAF…470A`）
 方法：REA 6.7.0（CLI）静态分析 + MuMu Android 15 实机动态研究 + 多专家子 Agent + 三组独立质疑 + 独立验收。
 
