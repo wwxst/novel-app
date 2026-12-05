@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  设计 Token · 字号（T05）
-  依据 visual-spec.md §2：主干 12/14/16 + 18/20 + 完整榜单大标题 32sp；
+  设计 Token · 字号
+  依据 ：主干 12/14/16 + 18/20 + 完整榜单大标题 32sp；
   阅读器正文默认 24sp（可在 13–44sp 的 19 档内调整，见 core:model ReaderSettings）。
 -->
 <resources>

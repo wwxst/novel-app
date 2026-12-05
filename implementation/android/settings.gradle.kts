@@ -14,10 +14,10 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "novel-replica"
+rootProject.name = "novel-app"
 
-// 13 个模块，与 architecture/ARCHITECTURE.md §3/§4 的模块图一一对应。
-// 依赖硬规则见 ARCHITECTURE.md §3.1（feature→core/app-shell；core 单向；model/util 零项目依赖）。
+// 13 个模块，与 §4 的模块图一一对应。
+// 依赖硬规则见 （feature→core/app-shell；core 单向；model/util 零项目依赖）。
 include(":app")
 include(":app-shell")
 include(":core:model")

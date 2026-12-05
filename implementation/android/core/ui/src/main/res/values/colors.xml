@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  设计 Token · 颜色（T05）
-  依据 design-spec/original/visual-spec.md §1/§1.1 与 research/apk-analysis/design-tokens.md §2/§3。
-  规则：颜色只在 :core:ui 定义；feature 不得新增同名资源（ARCHITECTURE.md §5）。
+  设计 Token · 颜色
+  依据 §1.1 与 §3。
+  规则：颜色只在 :core:ui 定义；feature 不得新增同名资源。
 -->
 <resources>
     <!-- ===== 全局（visual-spec §1） ===== -->
@@ -53,7 +53,7 @@
     <color name="token_reader_highlight_blue">#3D85CC</color>
     <color name="token_reader_highlight_black">#99FA6725</color>
 
-    <!-- ===== 阅读器控件底（实测米黄主题） ===== -->
+    <!-- ===== 阅读器控件底（量取米黄主题） ===== -->
     <color name="token_reader_menu_bg_yellow">#E8E3CE</color>
     <color name="token_reader_track">#DAD6C1</color>
     <color name="token_reader_pill_bg">#DAD6C1</color>

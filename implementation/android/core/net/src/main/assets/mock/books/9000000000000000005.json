@@ -24,12 +24,12 @@
     {
       "category_id": 1060,
       "name": "都市",
-      "schema": "replica://categorySearch?categoryId=1060&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1060&genreType=0"
     },
     {
       "category_id": 1061,
       "name": "治愈",
-      "schema": "replica://categorySearch?categoryId=1061&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1061&genreType=0"
     }
   ],
   "catalog_summary": {

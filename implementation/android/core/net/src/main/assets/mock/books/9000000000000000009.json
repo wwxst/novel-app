@@ -24,12 +24,12 @@
     {
       "category_id": 1100,
       "name": "古言",
-      "schema": "replica://categorySearch?categoryId=1100&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1100&genreType=0"
     },
     {
       "category_id": 1101,
       "name": "山水",
-      "schema": "replica://categorySearch?categoryId=1101&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1101&genreType=0"
     }
   ],
   "catalog_summary": {

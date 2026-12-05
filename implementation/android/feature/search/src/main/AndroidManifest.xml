@@ -3,8 +3,8 @@
   搜索模块 AndroidManifest（library 清单，合并进 :app）。
 
   SearchActivity 在此注册，:app 无需再声明；路由由 `:app-shell` 的
-  `RootNavigator.openSearch()` 反射候选类名 `com.example.novelreplica.feature.search.SearchActivity` 打开
-  （见 app-shell/nav/ReplicaNavigator.kt ActivityNames.SEARCH）。
+  `RootNavigator.openSearch()` 反射候选类名 `com.example.novel.feature.search.SearchActivity` 打开
+  （见 app-shell/nav/NovelNavigator.kt ActivityNames.SEARCH）。
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
@@ -13,7 +13,7 @@
         <activity
             android:name=".SearchActivity"
             android:exported="false"
-            android:theme="@style/Theme.Replica.Root"
+            android:theme="@style/Theme.Novel.Root"
             android:windowSoftInputMode="adjustResize" />
 
     </application>

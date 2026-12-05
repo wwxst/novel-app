@@ -24,12 +24,12 @@
     {
       "category_id": 1050,
       "name": "悬疑",
-      "schema": "replica://categorySearch?categoryId=1050&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1050&genreType=0"
     },
     {
       "category_id": 1051,
       "name": "列车",
-      "schema": "replica://categorySearch?categoryId=1051&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1051&genreType=0"
     }
   ],
   "catalog_summary": {

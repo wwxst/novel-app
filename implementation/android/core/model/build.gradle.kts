@@ -1,5 +1,5 @@
 plugins {
-    // 纯 Kotlin/JVM：从构建层保证 core:model 不可能 import android.*（ARCHITECTURE.md §3.1 规则 4）
+    // 纯 Kotlin/JVM：从构建层保证 core:model 不可能 import android.*（规则 4）
     alias(libs.plugins.kotlin.jvm)
 }
 

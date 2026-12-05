@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  设计 Token · 尺寸/间距/圆角（T05）
-  依据 visual-spec.md §3/§4/§5/§7、design-tokens.md §4/§6/§7。
+  设计 Token · 尺寸/间距/圆角
+  依据 §4/§5/§7、§6/§7。
   统一 4dp 栅格；页面水平边距两档：首页 12dp、列表页 16dp。
   所有测量值为 px@420dpi 换算 dp，四舍五入到 dp 或保留 0.5dp（偏差见注释）。
 -->
@@ -31,9 +31,9 @@
     <dimen name="height_bottom_tab">44dp</dimen>
     <dimen name="height_tool_bar">44dp</dimen>
     <dimen name="height_reader_top_bar">44dp</dimen>
-    <!-- 资源口径 44dp（fqreader_reader_bottom_bar_height） -->
+    <!-- 资源口径 44dp -->
     <dimen name="height_reader_bottom_bar">44dp</dimen>
-    <!-- 视觉实测口径 37dp（visual-spec §7） -->
+    <!-- 视觉量取口径 37dp（visual-spec §7） -->
     <dimen name="height_reader_footer">37dp</dimen>
     <dimen name="height_reader_menu_progress">58dp</dimen>
     <dimen name="height_reader_menu_icon_row">46.5dp</dimen>

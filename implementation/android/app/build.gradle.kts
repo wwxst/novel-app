@@ -4,12 +4,12 @@ plugins {
 }
 
 android {
-    namespace = "com.example.novelreplica"
+    namespace = "com.example.novel"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.novelreplica"
-        // 架构基线：minSdk 26 / target 35 / compile 35（ARCHITECTURE.md §1、T01 验收 5）
+        applicationId = "com.example.novel"
+        // 架构基线：minSdk 26 / target 35 / compile 35（验收 5）
         minSdk = 26
         targetSdk = 35
         versionCode = 1
@@ -36,13 +36,13 @@ android {
     }
 
     testOptions {
-        // Q2 P1-05 / P0-01 验收测试：Robolectric 需要合并后的资源与 Manifest。
+        // P0-01 验收测试：Robolectric 需要合并后的资源与 Manifest。
         unitTests.isIncludeAndroidResources = true
     }
 }
 
 dependencies {
-    // :app 是装配层：依赖全部模块（ARCHITECTURE.md §3 模块图）。
+    // :app 是装配层：依赖全部模块（模块图）。
     implementation(project(":app-shell"))
     implementation(project(":feature:home"))
     implementation(project(":feature:detail"))

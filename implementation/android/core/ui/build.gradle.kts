@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.novelreplica.core.ui"
+    namespace = "com.example.novel.core.ui"
     compileSdk = 35
 
     defaultConfig {
@@ -24,7 +24,7 @@ android {
 }
 
 dependencies {
-    // 依赖方向：core:ui → core:model, core:util（ARCHITECTURE.md §3.1 规则 2）
+    // 依赖方向：core:ui → core:model, core:util（规则 2）
     api(project(":core:model"))
     implementation(project(":core:util"))
 
@@ -39,5 +39,5 @@ dependencies {
 // Token 单测直接解析 res/values/<file>.xml（方案见 T05：无 Robolectric，纯 JVM 读文件）。
 tasks.withType<org.gradle.api.tasks.testing.Test>().configureEach {
     workingDir = project.projectDir
-    systemProperty("replica.module.dir", project.projectDir.absolutePath)
+    systemProperty("novel.module.dir", project.projectDir.absolutePath)
 }

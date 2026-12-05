@@ -24,12 +24,12 @@
     {
       "category_id": 1080,
       "name": "武侠",
-      "schema": "replica://categorySearch?categoryId=1080&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1080&genreType=0"
     },
     {
       "category_id": 1081,
       "name": "江湖",
-      "schema": "replica://categorySearch?categoryId=1081&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1081&genreType=0"
     }
   ],
   "catalog_summary": {

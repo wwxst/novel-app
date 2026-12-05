@@ -24,12 +24,12 @@
     {
       "category_id": 1110,
       "name": "都市",
-      "schema": "replica://categorySearch?categoryId=1110&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1110&genreType=0"
     },
     {
       "category_id": 1111,
       "name": "美食",
-      "schema": "replica://categorySearch?categoryId=1111&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1111&genreType=0"
     }
   ],
   "catalog_summary": {

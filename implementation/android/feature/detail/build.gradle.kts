@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.novelreplica.feature.detail"
+    namespace = "com.example.novel.feature.detail"
     compileSdk = 35
 
     defaultConfig {
@@ -24,7 +24,7 @@ android {
 }
 
 dependencies {
-    // feature 只能依赖 core + app-shell（ARCHITECTURE.md §3.1 规则 1）
+    // feature 只能依赖 core + app-shell（规则 1）
     implementation(project(":app-shell"))
     implementation(project(":core:ui"))
     implementation(project(":core:data"))

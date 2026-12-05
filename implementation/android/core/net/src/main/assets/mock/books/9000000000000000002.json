@@ -24,12 +24,12 @@
     {
       "category_id": 1030,
       "name": "都市",
-      "schema": "replica://categorySearch?categoryId=1030&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1030&genreType=0"
     },
     {
       "category_id": 1031,
       "name": "现实",
-      "schema": "replica://categorySearch?categoryId=1031&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1031&genreType=0"
     }
   ],
   "catalog_summary": {

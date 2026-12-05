@@ -2,9 +2,9 @@
 <!--
   :feature:detail 的 AndroidManifest（library 清单，合并进 :app）。
 
-  BookDetailActivity = 原版「阅读器扉页」的等价页，在此注册；
-  对外入口由 `:app-shell` 的 `ReplicaNavigator.openDetail(bookId)` 反射类名
-  `com.example.novelreplica.feature.detail.BookDetailActivity` 打开。
+  BookDetailActivity = 设计稿「阅读器扉页」的等价页，在此注册；
+  对外入口由 `:app-shell` 的 `NovelNavigator.openDetail(bookId)` 反射类名
+  `com.example.novel.feature.detail.BookDetailActivity` 打开。
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
@@ -13,7 +13,7 @@
         <activity
             android:name=".BookDetailActivity"
             android:exported="false"
-            android:theme="@style/Theme.Replica.Root"
+            android:theme="@style/Theme.Novel.Root"
             android:windowSoftInputMode="adjustResize" />
 
     </application>

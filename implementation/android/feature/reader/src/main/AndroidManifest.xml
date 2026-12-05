@@ -13,7 +13,7 @@
             android:name=".ui.ReaderActivity"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
             android:exported="false"
-            android:theme="@style/Theme.Replica.Root"
+            android:theme="@style/Theme.Novel.Root"
             android:windowSoftInputMode="adjustResize" />
 
     </application>

@@ -24,12 +24,12 @@
     {
       "category_id": 1120,
       "name": "悬疑",
-      "schema": "replica://categorySearch?categoryId=1120&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1120&genreType=0"
     },
     {
       "category_id": 1121,
       "name": "都市",
-      "schema": "replica://categorySearch?categoryId=1121&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1121&genreType=0"
     }
   ],
   "catalog_summary": {

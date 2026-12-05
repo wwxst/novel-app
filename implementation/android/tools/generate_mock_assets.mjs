@@ -2,8 +2,8 @@
 /**
  * 生成 core/net/src/main/assets/mock/** 的模拟后端数据。
  *
- * 版权约束（docs/RESEARCH-CONVENTIONS.md §6 / data-schema.md §6.1）：
- * - 所有书名/作者/简介/章节正文均为**本脚本内自写的虚构文本**，不含任何原版或第三方版权正文；
+ * 版权约束（/）：
+ * - 所有书名/作者/简介/章节正文均为**本脚本内自写的虚构文本**，不含任何设计稿或第三方版权正文；
  * - 正文由自写段落池按章节确定性组合（固定伪随机种子），同一份脚本重复运行输出完全一致；
  * - 封面不生成图片，由 `color_dominate` 纯色块占位（任务要求"封面色块占位"）。
  *
@@ -125,7 +125,7 @@ function charCount(text) {
 const BASE_TIME = 1795417888816; // 2026-11-23 附近的毫秒时间戳（与 data-schema 示例同量级）
 
 function chapterId(bookNo, chapterIndex) {
-  // 19 位定长字符串，模拟原版雪花 ID 的形态（data-schema §2：主键用 TEXT）
+  // 19 位定长字符串，模拟设计稿雪花 ID 的形态（data-schema §2：主键用 TEXT）
   return `91${String(bookNo).padStart(2, '0')}${'0'.repeat(11)}${String(chapterIndex + 1).padStart(4, '0')}`;
 }
 
@@ -144,7 +144,7 @@ function buildChapter(book, bookNo, chapterIndex) {
     body.push(PARAGRAPHS[(offset + i) % PARAGRAPHS.length]);
   }
   const blocks = [{ type: 'paragraph', text: lead }];
-  // Q2 P2-06：每本书首章都放一个引言块（quote 样式在真机首屏即可达）。
+  //每本书首章都放一个引言块（quote 样式在真机首屏即可达）。
   if (chapterIndex === 0) {
     blocks.push({ type: 'quote', text: QUOTES[bookNo % QUOTES.length] });
   }
@@ -152,14 +152,14 @@ function buildChapter(book, bookNo, chapterIndex) {
     if (i === Math.floor(body.length / 3) && chapterIndex % 5 === 4) {
       blocks.push({ type: 'quote', text: QUOTES[(chapterIndex + bookNo) % QUOTES.length] });
     }
-    // Q2 P2-06：默认书（first book）首章放一个图片块，保证「图片页」在首屏可达、
+    //默认书（first book）首章放一个图片块，保证「图片页」在首屏可达、
     // 可被 ReaderPaginator（break-before/after 独占页）与 ReaderPageView（等比占位）走到。
     if (i === 2 && book.id === '9000000000000000001' && chapterIndex === 0) {
       blocks.push({
         type: 'image',
         src: 'mock://images/shanhai-01.svg',
-        // task-36 / ACC-012 ②：alt 会作为占位图内的可见文案渲染给最终用户，
-        // 不得出现「自建占位图，非原版素材」这类工程内部说明（旧缺陷：页面可见内部术语）。
+        //  ②：alt 会作为占位图内的可见文案渲染给最终用户，
+        // 不得出现「自建占位图，非设计稿素材」这类工程内部说明（旧缺陷：页面可见内部术语）。
         alt: '雨夜山道示意图'
       });
     }
@@ -269,7 +269,7 @@ BOOKS.forEach((book, bookIndexPosition) => {
     category_schema: book.category.split('·').map((name, i) => ({
       category_id: 1010 + bookNo * 10 + i,
       name,
-      schema: `replica://categorySearch?categoryId=${1010 + bookNo * 10 + i}&genreType=0`
+      schema: `novel://categorySearch?categoryId=${1010 + bookNo * 10 + i}&genreType=0`
     })),
     catalog_summary: { total_chapters: chapters.length, is_finish: book.isFinish }
   });
@@ -343,7 +343,7 @@ writeJson('manifest.json', {
   version: 1,
   generated_at: '2026-11-23',
   generator: 'tools/generate_mock_assets.mjs',
-  text_policy: '全部正文为本脚本内自写测试文本，不含任何原版或第三方版权正文',
+  text_policy: '全部正文为本脚本内自写测试文本，不含任何第三方版权正文',
   book_count: BOOKS.length,
   chapter_file_count: chapterFileCount,
   rank_tab_count: RANK_TABS.length,

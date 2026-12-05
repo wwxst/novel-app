@@ -2,9 +2,9 @@
 <!--
   :feature:home 的 AndroidManifest（library 清单，合并进 :app）。
 
-  RankFullActivity 在此注册（`:app` 不集中声明 feature Activity，见 WAVE1-STATUS.md §8-6）；
-  对外入口由 `:app-shell` 的 `ReplicaNavigator.openRankFull(tabId)` 反射类名
-  `com.example.novelreplica.feature.home.RankFullActivity` 打开。
+  RankFullActivity 在此注册（`:app` 不集中声明 feature Activity，见  §8-6）；
+  对外入口由 `:app-shell` 的 `NovelNavigator.openRankFull(tabId)` 反射类名
+  `com.example.novel.feature.home.RankFullActivity` 打开。
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
@@ -13,7 +13,7 @@
         <activity
             android:name=".RankFullActivity"
             android:exported="false"
-            android:theme="@style/Theme.Replica.Root" />
+            android:theme="@style/Theme.Novel.Root" />
 
     </application>
 

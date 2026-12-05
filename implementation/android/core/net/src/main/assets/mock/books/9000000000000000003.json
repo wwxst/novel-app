@@ -25,12 +25,12 @@
     {
       "category_id": 1040,
       "name": "玄幻",
-      "schema": "replica://categorySearch?categoryId=1040&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1040&genreType=0"
     },
     {
       "category_id": 1041,
       "name": "东方",
-      "schema": "replica://categorySearch?categoryId=1041&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1041&genreType=0"
     }
   ],
   "catalog_summary": {

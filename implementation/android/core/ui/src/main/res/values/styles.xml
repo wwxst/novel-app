@@ -1,60 +1,60 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  设计 Token · 文本样式（T05）
+  设计 Token · 文本样式
   只在这里组合"字号 + 颜色 + 字重"，feature 页面直接引用样式，禁止硬编码 sp/hex。
 -->
 <resources>
 
-    <style name="TextAppearance.Replica.Body" parent="TextAppearance.AppCompat">
+    <style name="TextAppearance.Novel.Body" parent="TextAppearance.AppCompat">
         <item name="android:textSize">@dimen/text_size_14</item>
         <item name="android:textColor">@color/token_text_primary</item>
     </style>
 
-    <style name="TextAppearance.Replica.Caption" parent="TextAppearance.AppCompat">
+    <style name="TextAppearance.Novel.Caption" parent="TextAppearance.AppCompat">
         <item name="android:textSize">@dimen/text_size_12</item>
         <item name="android:textColor">@color/token_text_secondary</item>
     </style>
 
-    <style name="TextAppearance.Replica.Title" parent="TextAppearance.AppCompat">
+    <style name="TextAppearance.Novel.Title" parent="TextAppearance.AppCompat">
         <item name="android:textSize">@dimen/text_size_18</item>
         <item name="android:textStyle">bold</item>
         <item name="android:textColor">@color/token_text_primary</item>
     </style>
 
-    <style name="TextAppearance.Replica.ScreenTitle" parent="TextAppearance.AppCompat">
+    <style name="TextAppearance.Novel.ScreenTitle" parent="TextAppearance.AppCompat">
         <item name="android:textSize">@dimen/text_size_32</item>
         <item name="android:textStyle">bold</item>
         <item name="android:textColor">@color/token_rank_title_ink</item>
     </style>
 
-    <style name="TextAppearance.Replica.TabSelected" parent="TextAppearance.AppCompat">
+    <style name="TextAppearance.Novel.TabSelected" parent="TextAppearance.AppCompat">
         <item name="android:textSize">@dimen/text_size_16</item>
         <item name="android:textStyle">bold</item>
         <item name="android:textColor">@color/token_text_primary</item>
     </style>
 
-    <style name="TextAppearance.Replica.TabUnselected" parent="TextAppearance.AppCompat">
+    <style name="TextAppearance.Novel.TabUnselected" parent="TextAppearance.AppCompat">
         <item name="android:textSize">@dimen/text_size_16</item>
         <item name="android:textColor">@color/token_text_secondary</item>
     </style>
 
-    <style name="TextAppearance.Replica.BrandButton" parent="TextAppearance.AppCompat">
+    <style name="TextAppearance.Novel.BrandButton" parent="TextAppearance.AppCompat">
         <item name="android:textSize">@dimen/text_size_16</item>
         <item name="android:textColor">@color/token_brand_orange</item>
     </style>
 
-    <style name="TextAppearance.Replica.EmptyState" parent="TextAppearance.AppCompat">
+    <style name="TextAppearance.Novel.EmptyState" parent="TextAppearance.AppCompat">
         <item name="android:textSize">@dimen/text_size_14</item>
         <item name="android:textColor">@color/token_text_secondary</item>
     </style>
 
     <!-- ===== 通用控件样式（圆角/胶囊只引用 token） ===== -->
-    <!-- parent="" 显式断开 "Widget.Replica" 的隐式父样式推断（AAPT 会按名字层级找父样式） -->
-    <style name="Widget.Replica.Card" parent="">
+    <!-- parent="" 显式断开 "Widget.Novel" 的隐式父样式推断（AAPT 会按名字层级找父样式） -->
+    <style name="Widget.Novel.Card" parent="">
         <item name="android:background">@color/token_bg_card</item>
     </style>
 
-    <style name="Widget.Replica.BottomSheet" parent="">
+    <style name="Widget.Novel.BottomSheet" parent="">
         <item name="android:background">@color/token_bg_card</item>
     </style>
 

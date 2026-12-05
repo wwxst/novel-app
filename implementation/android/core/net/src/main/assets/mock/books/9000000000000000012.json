@@ -24,12 +24,12 @@
     {
       "category_id": 1130,
       "name": "实验",
-      "schema": "replica://categorySearch?categoryId=1130&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1130&genreType=0"
     },
     {
       "category_id": 1131,
       "name": "留白",
-      "schema": "replica://categorySearch?categoryId=1131&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1131&genreType=0"
     }
   ],
   "catalog_summary": {

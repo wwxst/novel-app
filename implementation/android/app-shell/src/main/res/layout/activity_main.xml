@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  主框架骨架（T07 + task-23 悬浮球层）：
+  主框架骨架（+  悬浮球层）：
   - FrameLayout 根层 = 内容/底栏 + 悬浮球覆盖层；
   - 内容容器与 Tab 栏在 Kotlin 侧按 Tokens 设定尺寸/样式（BottomTextTabBar）；
   - 背景色引用 core:ui 的 token。
@@ -23,13 +23,13 @@
             android:layout_height="0dp"
             android:layout_weight="1" />
 
-        <com.example.novelreplica.shell.ui.BottomTextTabBar
+        <com.example.novel.shell.ui.BottomTextTabBar
             android:id="@+id/shell_bottom_tab"
             android:layout_width="match_parent"
             android:layout_height="wrap_content" />
     </LinearLayout>
 
-    <com.example.novelreplica.shell.ui.ContinueReadingBall
+    <com.example.novel.shell.ui.ContinueReadingBall
         android:id="@+id/shell_continue_ball"
         android:layout_width="44dp"
         android:layout_height="44dp"

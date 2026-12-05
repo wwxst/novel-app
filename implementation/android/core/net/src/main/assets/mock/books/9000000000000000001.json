@@ -24,12 +24,12 @@
     {
       "category_id": 1020,
       "name": "悬疑",
-      "schema": "replica://categorySearch?categoryId=1020&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1020&genreType=0"
     },
     {
       "category_id": 1021,
       "name": "寻宝",
-      "schema": "replica://categorySearch?categoryId=1021&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1021&genreType=0"
     }
   ],
   "catalog_summary": {

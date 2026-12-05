@@ -24,12 +24,12 @@
     {
       "category_id": 1070,
       "name": "悬疑",
-      "schema": "replica://categorySearch?categoryId=1070&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1070&genreType=0"
     },
     {
       "category_id": 1071,
       "name": "海岛",
-      "schema": "replica://categorySearch?categoryId=1071&genreType=0"
+      "schema": "novel://categorySearch?categoryId=1071&genreType=0"
     }
   ],
   "catalog_summary": {

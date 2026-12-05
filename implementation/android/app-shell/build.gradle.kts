@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.novelreplica.shell"
+    namespace = "com.example.novel.shell"
     compileSdk = 35
 
     defaultConfig {
@@ -22,16 +22,16 @@ android {
         viewBinding = true
     }
     testOptions {
-        // Q2 P1-05：`ShellFragmentResolver` 解析失败会 `Log.e`（响亮降级）；
+        //`ShellFragmentResolver` 解析失败会 `Log.e`（响亮降级）；
         // JVM 单测里 android.util.Log 默认抛 "not mocked"，这里返回默认值，不影响生产日志。
         unitTests.isReturnDefaultValues = true
-        // task-24 / ACC-005：Robolectric UI 断言（全局夜间皮肤真实作用到外壳控件）。
+        //Robolectric UI 断言（全局夜间皮肤真实作用到外壳控件）。
         unitTests.isIncludeAndroidResources = true
     }
 }
 
 dependencies {
-    // :app-shell 依赖全部 core（ARCHITECTURE.md §3 模块图）
+    // :app-shell 依赖全部 core（模块图）
     implementation(project(":core:ui"))
     implementation(project(":core:data"))
     implementation(project(":core:net"))
@@ -49,6 +49,6 @@ dependencies {
     implementation(libs.kotlinx.coroutines.android)
 
     testImplementation(libs.junit)
-    // task-24 / ACC-005：外壳控件的日夜色板 Robolectric 断言（同 feature:reader 固定版本）。
+    //外壳控件的日夜色板 Robolectric 断言（同 feature:reader 固定版本）。
     testImplementation("org.robolectric:robolectric:4.13")
 }
