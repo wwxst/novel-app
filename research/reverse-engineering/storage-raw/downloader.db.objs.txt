@@ -1,3 +1,0 @@
-TABLE|android_metadata
-TABLE|downloader
-TABLE|segments

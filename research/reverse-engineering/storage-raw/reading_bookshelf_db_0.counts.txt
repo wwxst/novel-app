@@ -1,6 +1,0 @@
-t_bookshelf_v2|0
-t_bookshelf_server|0
-t_local_book_sync|0
-t_video_coll_detail_cache|0
-t_video_coll_lite_cache|0
-t_video_coll_pending_operation|0

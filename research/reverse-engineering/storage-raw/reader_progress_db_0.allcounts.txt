@@ -1,7 +1,0 @@
-android_metadata|1
-room_master_table|1
-t_chapter_listen_progress|0
-t_chapter_read_progress|0
-t_read_chapter_progress_upload_record|0
-t_recent_book_listen_progress|0
-t_recent_book_read_progress|0

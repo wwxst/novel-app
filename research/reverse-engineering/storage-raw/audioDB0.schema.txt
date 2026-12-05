@@ -1,7 +1,0 @@
-Parse error near line 1: near ".": syntax error
-  ﻿.headers on .mode list SELECT '### '||type||' | '||name||' | '||tbl_name;
-     ^--- error here
-CREATE TABLE android_metadata (locale TEXT)
-CREATE TABLE room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)
-CREATE TABLE `t_audio_parent_tone` (`tone_id` INTEGER NOT NULL, `parent_tone_id` INTEGER NOT NULL, PRIMARY KEY(`tone_id`, `parent_tone_id`))
-CREATE TABLE `t_tone_base` (`tone_id` INTEGER NOT NULL, `is_multi_role` INTEGER NOT NULL, PRIMARY KEY(`tone_id`))

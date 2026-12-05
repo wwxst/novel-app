@@ -1,4 +1,0 @@
-android_metadata|1
-room_master_table|1
-t_audio_parent_tone|0
-t_tone_base|0

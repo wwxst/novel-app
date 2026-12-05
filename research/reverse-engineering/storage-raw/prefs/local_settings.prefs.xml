@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
-<map>
-    <boolean name="polaris_first_start" value="false" />
-    <int name="private_show_count" value="1" />
-    <boolean name="enter_reader_key" value="true" />
-    <boolean name="key_entry_post_invite_code" value="false" />
-</map>

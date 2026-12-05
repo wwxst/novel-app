@@ -1,3 +1,0 @@
-android_metadata|1
-downloader|43
-segments|0
